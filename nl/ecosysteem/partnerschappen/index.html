@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.classList.add('js')</script>
+<!-- Google Tag Manager -->
+<!-- End Google Tag Manager -->
+<!-- Google Analytics 4 runs inside the GTM container (with CookieScript consent), not as a separate gtag snippet -->
+<!-- Hotjar: loaded only once CookieScript reports consent for the performance category.
+     CookieScript itself arrives through the GTM container above, so we wait for it to
+     appear and then read its state. No consent, no Hotjar: if the visitor never chooses,
+     or CookieScript fails to load, the snippet below never runs. -->
+<script>
+(function (w, d) {
+  var CATEGORY = 'performance';
+  var started = false;
+
+  function startHotjar() {
+    if (started) { return; }
+    started = true;
+    w.hj = w.hj || function () { (w.hj.q = w.hj.q || []).push(arguments); };
+    w._hjSettings = { hjid: 6572685, hjsv: 5 };
+    var head = d.getElementsByTagName('head')[0];
+    var s = d.createElement('script');
+    s.async = 1;
+    s.src = 'https://static.hotjar.com/c/hotjar-' + w._hjSettings.hjid + '.js?sv=' + w._hjSettings.hjsv;
+    head.appendChild(s);
+  }
+
+  function allowed() {
+    try {
+      var state = w.CookieScript && w.CookieScript.instance && w.CookieScript.instance.currentState();
+      if (state && state.categories) {
+        return state.categories.indexOf(CATEGORY) !== -1;
+      }
+    } catch (e) { /* fall through to the cookie */ }
+    var m = d.cookie.match(/(?:^|;\s*)CookieScriptConsent=([^;]*)/);
+    if (!m) { return false; }
+    try {
+      var saved = JSON.parse(decodeURIComponent(m[1]));
+      return Array.isArray(saved.categories)
+        ? saved.categories.indexOf(CATEGORY) !== -1
+        : String(saved.categories || '').indexOf(CATEGORY) !== -1;
+    } catch (e) { return false; }
+  }
+
+  if (allowed()) { startHotjar(); return; }
+
+  // CookieScript arrives with GTM and the visitor still has to choose, so keep looking
+  // for the whole pageview: someone who reads for five minutes and only then accepts
+  // should be counted from that moment, not ignored until their next page. Polling
+  // rather than CookieScript's events, because this container dispatches none
+  // (instance.dispatchEventNames is empty) - there is nothing to listen to. The banner
+  // is normally answered in the first seconds, so the frequent poll backs off after two
+  // minutes instead of stopping.
+  var start = Date.now();
+  var slowed = false;
+  var timer = setInterval(tick, 400);
+
+  function tick() {
+    if (allowed()) { clearInterval(timer); startHotjar(); return; }
+    if (!slowed && Date.now() - start > 120000) {
+      slowed = true;
+      clearInterval(timer);
+      timer = setInterval(tick, 2000);
+    }
+  }
+
+  // a backgrounded tab gets throttled, so re-check the moment it comes back
+  d.addEventListener('visibilitychange', function () { if (!d.hidden) { tick(); } });
+})(window, document);
+</script><title>Samenwerkingen en partners | iSHARE</title>
+<meta name="description" content="De organisaties waarmee iSHARE werkt: EDWG, DSSC en CEN/CENELEC aan open-source software, begeleiding en standaarden, en de partners van iSHARE."><link rel="canonical" href="https://ishare.eu/nl/ecosysteem/partnerschappen/"><link rel="alternate" hreflang="en" href="https://ishare.eu/ecosystem/collaborators-and-partners/">
+<link rel="alternate" hreflang="nl" href="https://ishare.eu/nl/ecosysteem/partnerschappen/">
+<link rel="alternate" hreflang="x-default" href="https://ishare.eu/ecosystem/collaborators-and-partners/"><meta property="og:site_name" content="iSHARE Foundation">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="nl_NL">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:title" content="Samenwerkingen en partners">
+<meta property="og:description" content="De organisaties waarmee iSHARE werkt: EDWG, DSSC en CEN/CENELEC aan open-source software, begeleiding en standaarden, en de partners van iSHARE."><meta property="og:url" content="https://ishare.eu/nl/ecosysteem/partnerschappen/"><meta property="og:image" content="https://ishare.eu/assets/og/nl-ecosysteem-partnerschappen-641c5513.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Samenwerkingen en partners"><meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Samenwerkingen en partners">
+<meta name="twitter:description" content="De organisaties waarmee iSHARE werkt: EDWG, DSSC en CEN/CENELEC aan open-source software, begeleiding en standaarden, en de partners van iSHARE."><meta name="twitter:image" content="https://ishare.eu/assets/og/nl-ecosysteem-partnerschappen-641c5513.jpg">
+<meta name="twitter:image:alt" content="Samenwerkingen en partners"><meta name="theme-color" content="#61265E">
+<link rel="icon" href="/ishare-preview/assets/brand/assets/favicon/favicon.ico" sizes="48x48">
+<link rel="icon" href="/ishare-preview/assets/brand/assets/favicon/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/ishare-preview/assets/brand/assets/favicon/apple-touch-icon.png">
+<link rel="manifest" href="/ishare-preview/assets/site.webmanifest">
+<link rel="preload" href="/ishare-preview/assets/fonts/lato-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/ishare-preview/assets/fonts/lato-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/ishare-preview/assets/fonts/montserrat-variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/ishare-preview/assets/fonts/montserrat-variable-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/ishare-preview/assets/css/site.46ab486743.css">
+<script src="/ishare-preview/assets/js/site.0a43c02a4f.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://ishare.eu/#organization","name":"iSHARE Foundation","url":"https://ishare.eu/","description":"iSHARE is a set of agreements that lets partners, software services and AI agents access your data on your terms.","sameAs":["https://www.linkedin.com/company/isharefoundation/","https://www.youtube.com/channel/UCqkg3BorfgAjKISoOuNs25w","https://github.com/iSHAREScheme","https://x.com/ishare_works"],"email":"info@ishare.eu","logo":{"@type":"ImageObject","url":"https://ishare.eu/assets/og/ishare-logo.png"},"address":{"@type":"PostalAddress","streetAddress":"Villapark 7","addressCountry":"NL","postalCode":"3051 BP","addressLocality":"Rotterdam"}},{"@type":"WebSite","@id":"https://ishare.eu/#website","url":"https://ishare.eu/","name":"iSHARE Foundation","publisher":{"@id":"https://ishare.eu/#organization"},"inLanguage":["en","nl"]},{"@type":"WebPage","@id":"https://ishare.eu/nl/ecosysteem/partnerschappen/","url":"https://ishare.eu/nl/ecosysteem/partnerschappen/","name":"Samenwerkingen en partners","inLanguage":"nl","isPartOf":{"@id":"https://ishare.eu/#website"},"description":"De organisaties waarmee iSHARE werkt: EDWG, DSSC en CEN/CENELEC aan open-source software, begeleiding en standaarden, en de partners van iSHARE."},{"@type":"BreadcrumbList","@id":"https://ishare.eu/nl/ecosysteem/partnerschappen/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ishare.eu/nl/"},{"@type":"ListItem","position":2,"name":"Ecosysteem","item":"https://ishare.eu/nl/ecosysteem/"},{"@type":"ListItem","position":3,"name":"Samenwerkingen en partners","item":"https://ishare.eu/nl/ecosysteem/partnerschappen/"}]}]}</script></head>
+<body class="is-page">
+<!-- Google Tag Manager (noscript) -->
+<!-- End Google Tag Manager (noscript) --><a class="skip" href="#main">Naar de inhoud</a>
+
+<header class="site-header" data-header>
+  <div class="wrap header-inner">
+    <a class="brand" href="/ishare-preview/nl/" aria-label="iSHARE Home"><picture><source media="(min-width: 1024px) and (max-width: 1199.98px)" srcset="/ishare-preview/assets/brand/assets/logo/ishare-logomark-color.svg" width="56" height="60"><img class="brand-logo" src="/ishare-preview/assets/brand/assets/logo/ishare-logo-horizontal-color.svg" alt="iSHARE" width="199" height="68" decoding="async" loading="eager"></picture>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-menu-toggle>
+      <span class="menu-toggle-bars" aria-hidden="true"></span><span class="sr">Menu</span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Hoofdmenu" data-nav>
+      <ul class="nav-list">
+        <li class="nav-item has-sub">
+          <div class="nav-row">
+            <a class="nav-link" href="/ishare-preview/nl/wat-is-ishare/">Wat is iSHARE?</a>
+            <button class="sub-toggle" type="button" aria-expanded="false" aria-label="Wat is iSHARE? submenu" aria-controls="sub-1" data-sub-toggle>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+          </div>
+          <div class="sub sub-wide" id="sub-1">
+            <ul class="sub-list">
+              <li><a href="/ishare-preview/nl/wat-is-ishare/"><span class="sub-label">iSHARE in het kort</span><span class="sub-text">Wat iSHARE is en hoe een verzoek verloopt.</span></a></li>
+              <li><a href="/ishare-preview/nl/over-ons/gedelegeerde-toegang/"><span class="sub-label">Zo werkt gedelegeerde toegang</span><span class="sub-text">Hoe u bepaalt wie uw data mag gebruiken, en waarvoor.</span></a></li>
+              <li><a href="/ishare-preview/nl/over-ons/framework/"><span class="sub-label">Het Trust Framework</span><span class="sub-text">De afspraken, rollen en controles achter iSHARE.</span></a></li>
+              <li><a href="/ishare-preview/nl/toepassingen/"><span class="sub-label">Toepassingen</span><span class="sub-text">Voorbeelden uit de data spaces en projecten die iSHARE gebruiken.</span></a></li>
+              <li><a href="/ishare-preview/nl/over-ons/standaarden/"><span class="sub-label">iSHARE en andere standaarden</span><span class="sub-text">Hoe iSHARE zich verhoudt tot IDSA, Gaia-X, eIDAS en andere.</span></a></li>
+              <li><a href="/ishare-preview/nl/begrippen/"><span class="sub-label">Begrippen</span><span class="sub-text">De begrippen op deze site, elk in één zin.</span></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="nav-item has-sub">
+          <div class="nav-row">
+            <a class="nav-link" href="/ishare-preview/nl/voor/">Vind uw rol</a>
+            <button class="sub-toggle" type="button" aria-expanded="false" aria-label="Vind uw rol submenu" aria-controls="sub-2" data-sub-toggle>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+          </div>
+          <div class="sub sub-wide" id="sub-2">
+            <ul class="sub-list">
+              <li><a href="/ishare-preview/nl/voor/datarechthebbenden/"><span class="sub-label">Organisaties die data delen</span><span class="sub-text">Voor organisaties met data waar anderen om vragen: wat u doet en waar u begint.</span></a></li>
+              <li><a href="/ishare-preview/nl/voor/data-spaces/"><span class="sub-label">Data space-initiatieven</span><span class="sub-text">Wat een data space-initiatief krijgt, zelf doet en betaalt.</span></a></li>
+              <li><a href="/ishare-preview/nl/voor/dienstverleners/"><span class="sub-label">Dienstverleners en softwareleveranciers</span><span class="sub-text">Welke rol uw product speelt, en de stappen naar livegang.</span></a></li>
+              <li><a href="/ishare-preview/nl/lidmaatschap/certified-party-dutch/"><span class="sub-label">Issuers</span><span class="sub-text">Word Certified Party en geef iSHARE-credentials uit.</span></a></li>
+              <li><a href="/ishare-preview/nl/voor/overheden/"><span class="sub-label">Overheden</span><span class="sub-text">Europese regels, publieke data spaces en wie iSHARE bestuurt.</span></a></li>
+              <li><a href="/ishare-preview/nl/voor/ontwikkelaars/"><span class="sub-label">Ontwikkelaars</span><span class="sub-text">Rollen, het verloop van een verzoek, de specificaties en de testomgeving.</span></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="nav-item has-sub">
+          <div class="nav-row">
+            <a class="nav-link is-current" href="/ishare-preview/nl/ecosysteem/" aria-current="true">Ecosysteem</a>
+            <button class="sub-toggle" type="button" aria-expanded="false" aria-label="Ecosysteem submenu" aria-controls="sub-3" data-sub-toggle>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+          </div>
+          <div class="sub" id="sub-3">
+            <ul class="sub-list">
+              <li><a href="/ishare-preview/nl/ecosysteem/data-spaces/"><span class="sub-label">Data spaces</span><span class="sub-text">De data spaces en projecten die iSHARE gebruiken.</span></a></li>
+              <li><a href="/ishare-preview/nl/ecosysteem/partnerschappen/" aria-current="page"><span class="sub-label">Samenwerkingen en partners</span><span class="sub-text">De organisaties waarmee iSHARE samenwerkt.</span></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="nav-item has-sub sub-end">
+          <div class="nav-row">
+            <a class="nav-link" href="/ishare-preview/nl/lidmaatschap/">Deelnemen</a>
+            <button class="sub-toggle" type="button" aria-expanded="false" aria-label="Deelnemen submenu" aria-controls="sub-4" data-sub-toggle>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+          </div>
+          <div class="sub sub-wide" id="sub-4">
+            <ul class="sub-list">
+              <li><a href="/ishare-preview/nl/lidmaatschap/"><span class="sub-label">Lidmaatschappen en tarieven</span><span class="sub-text">Welk lidmaatschap bij u past, en wat het kost.</span></a></li>
+              <li><a href="/ishare-preview/nl/lidmaatschap/certified-party-dutch/"><span class="sub-label">Certified Party-lidmaatschap</span><span class="sub-text">Stappen, eisen en tarieven voor issuers.</span></a></li>
+              <li><a href="/ishare-preview/nl/lidmaatschap/data-space-dutch/"><span class="sub-label">Data Space-lidmaatschap</span><span class="sub-text">Het jaartarief, de stappen en het formulier voor een Data Space Authority.</span></a></li>
+              <li><a href="/ishare-preview/nl/lidmaatschap/hub-dutch/"><span class="sub-label">Hub-lidmaatschap</span><span class="sub-text">Voor industriehubs, incubators en techcommunity&#39;s.</span></a></li>
+              <li><a href="/ishare-preview/nl/lidmaatschap/mission-partner-dutch/"><span class="sub-label">Mission Partner-lidmaatschap</span><span class="sub-text">Voor organisaties die iSHARE steunen zonder data space en zonder credentials uit te geven.</span></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="nav-item has-sub sub-end">
+          <div class="nav-row">
+            <a class="nav-link" href="/ishare-preview/nl/kennisbank/">Kennis</a>
+            <button class="sub-toggle" type="button" aria-expanded="false" aria-label="Kennis submenu" aria-controls="sub-5" data-sub-toggle>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+          </div>
+          <div class="sub sub-wide" id="sub-5">
+            <ul class="sub-list">
+              <li><a href="/ishare-preview/nl/kennisbank/"><span class="sub-label">Kennisbank</span><span class="sub-text">Handleidingen, sjablonen en documentatie.</span></a></li>
+              <li><a href="/ishare-preview/nl/kennisbank/cookbook-dutch/"><span class="sub-label">Cookbook</span><span class="sub-text">Een data space bouwen, uitgelegd zonder vakjargon.</span></a></li>
+              <li><a href="https://dev.ishare.eu/"><span class="sub-label">Developer Portal<span class="ext" aria-hidden="true">↗</span><span class="sr"> (andere website)</span></span><span class="sub-text">Specificaties, testomgeving en code (Engelstalig).</span></a></li>
+              <li><a href="https://docs.ishare.eu/"><span class="sub-label">Framework-documentatie<span class="ext" aria-hidden="true">↗</span><span class="sr"> (andere website)</span></span><span class="sub-text">De documentatiehub voor het stelsel en de tools (Engelstalig).</span></a></li>
+              <li><a href="https://licenses.ishare.eu/"><span class="sub-label">Licenties<span class="ext" aria-hidden="true">↗</span><span class="sr"> (andere website)</span></span><span class="sub-text">Standaardlicenties voor de voorwaarden van datagebruik.</span></a></li>
+              <li><a href="/ishare-preview/nl/media/nieuws/"><span class="sub-label">Nieuws</span><span class="sub-text">Berichten van iSHARE en partners.</span></a></li>
+              <li><a href="/ishare-preview/nl/evenementen/"><span class="sub-label">Evenementen</span><span class="sub-text">Webinars en congressen waar iSHARE spreekt of aanwezig is.</span></a></li>
+              <li><a href="/ishare-preview/nl/media/videos/"><span class="sub-label">Video&#39;s</span><span class="sub-text">Korte uitlegvideo&#39;s en opgenomen presentaties.</span></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="nav-item has-sub sub-end">
+          <div class="nav-row">
+            <a class="nav-link" href="/ishare-preview/nl/over-ons/">Over ons</a>
+            <button class="sub-toggle" type="button" aria-expanded="false" aria-label="Over ons submenu" aria-controls="sub-6" data-sub-toggle>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+          </div>
+          <div class="sub sub-wide" id="sub-6">
+            <ul class="sub-list">
+              <li><a href="/ishare-preview/nl/over-ons/foundation/"><span class="sub-label">Onze stichting</span><span class="sub-text">Wie we zijn en hoe iSHARE wordt bestuurd.</span></a></li>
+              <li><a href="/ishare-preview/nl/over-ons/foundation/manifest/"><span class="sub-label">Manifest</span><span class="sub-text">Waar de stichting voor staat.</span></a></li>
+              <li><a href="/ishare-preview/nl/over-ons/careers/"><span class="sub-label">Werken bij</span><span class="sub-text">Vacatures en open sollicitaties.</span></a></li>
+              <li><a href="/ishare-preview/nl/pers/"><span class="sub-label">Pers</span><span class="sub-text">iSHARE in één alinea, kerngegevens en perscontact.</span></a></li>
+              <li><a href="/ishare-preview/nl/contact/"><span class="sub-label">Contact</span><span class="sub-text">Mail, telefoon, het contactformulier en de supportdesk.</span></a></li>
+            </ul>
+          </div>
+        </li>
+      </ul>
+      <div class="nav-actions">
+        <a class="lang" href="/ishare-preview/ecosystem/collaborators-and-partners/" hreflang="en" lang="en" title="English" aria-label="EN: English">EN</a><a class="btn btn-sm" href="/ishare-preview/nl/contact/">Contact</a>      </div>
+    </nav><button class="search-toggle" type="button" aria-haspopup="dialog" aria-controls="site-search" data-search-open hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span class="sr">Zoeken</span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+<nav class="crumbs" aria-label="Kruimelpad">
+  <div class="wrap"><ol><li><a href="/ishare-preview/nl/">Home</a></li><li><a href="/ishare-preview/nl/ecosysteem/">Ecosysteem</a></li><li><span aria-current="page">Samenwerkingen en partners</span></li></ol></div>
+</nav>
+  <section class="hero hero-plain has-aside has-visual">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div class="hero-text">
+          <h1>Samenwerkingen en partners</h1><div class="lead"><p>iSHARE werkt samen met internationale initiatieven rond gefedereerde <a class="term" href="/ishare-preview/nl/begrippen/#data-space" data-def="Een groep organisaties die gezamenlijke regels en techniek afspreken om data te delen voor een gezamenlijk doel." title="Een groep organisaties die gezamenlijke regels en techniek afspreken om data te delen voor een gezamenlijk doel.">data spaces</a>. Op deze pagina staan de belangrijkste samenwerkingen, op het gebied van open-source software, begeleiding en standaarden, en de partners die met iSHARE werken.</p></div>        </div><div class="hero-aside"><ul class="logos logos-kit" id="logos" style="--per:6;--per-t:4">
+  <li class="is-mono"><a href="https://dataspace.eclipse.org/" rel="noopener" target="_blank"><img src="/ishare-preview/assets/img/stack-white-rgb-3a226c.webp" alt="Eclipse Dataspace Working Group (EDWG)" width="1542" height="1051" data-logo style="--ar:1.467;--k:0.826" srcset="/ishare-preview/assets/img/stack-white-rgb-3a226c-128.webp 128w, /ishare-preview/assets/img/stack-white-rgb-3a226c-256.webp 256w, /ishare-preview/assets/img/stack-white-rgb-3a226c-512.webp 512w, /ishare-preview/assets/img/stack-white-rgb-3a226c-800.webp 800w, /ishare-preview/assets/img/stack-white-rgb-3a226c.webp 1542w" sizes="(max-width: 700px) 40vw, 200px" decoding="async" loading="lazy"></a></li>
+  <li class="is-mono"><a href="https://dssc.eu/" rel="noopener" target="_blank"><img src="/ishare-preview/assets/img/dssc-logo-white-scaled-20340e.webp" alt="Data Spaces Support Centre (DSSC)" width="1600" height="932" data-logo style="--ar:1.717;--k:0.763" srcset="/ishare-preview/assets/img/dssc-logo-white-scaled-20340e-128.webp 128w, /ishare-preview/assets/img/dssc-logo-white-scaled-20340e-256.webp 256w, /ishare-preview/assets/img/dssc-logo-white-scaled-20340e-512.webp 512w, /ishare-preview/assets/img/dssc-logo-white-scaled-20340e-800.webp 800w, /ishare-preview/assets/img/dssc-logo-white-scaled-20340e.webp 1600w" sizes="(max-width: 700px) 40vw, 200px" decoding="async" loading="lazy"></a></li>
+  <li class=""><a href="https://www.cencenelec.eu/" rel="noopener" target="_blank"><img src="/ishare-preview/assets/img/logo-cen-cenelec-1-df1fa8.webp" alt="CEN/CENELEC" width="589" height="177" data-logo style="--ar:3.328;--k:0.548" srcset="/ishare-preview/assets/img/logo-cen-cenelec-1-df1fa8-128.webp 128w, /ishare-preview/assets/img/logo-cen-cenelec-1-df1fa8-256.webp 256w, /ishare-preview/assets/img/logo-cen-cenelec-1-df1fa8-512.webp 512w, /ishare-preview/assets/img/logo-cen-cenelec-1-df1fa8.webp 589w" sizes="(max-width: 700px) 40vw, 200px" decoding="async" loading="lazy"></a></li>
+</ul>
+
+
+</div>      </div>
+    </div>
+  </section>  <section class="section layout-stack">    <div class="wrap">
+      <div class="plain">
+      <div class="stack"><h2 class="h2">Samenwerkingen</h2>
+
+<div class="tabs" data-tabs id="tabs">
+  <div class="tab-list" role="tablist" aria-label="Samenwerkingen">
+<button type="button" role="tab" id="tab-edwg" aria-controls="edwg" aria-selected="true">EDWG</button><button type="button" role="tab" id="tab-dssc" aria-controls="dssc" aria-selected="false">DSSC</button><button type="button" role="tab" id="tab-cen-cenelec" aria-controls="cen-cenelec" aria-selected="false">CEN/CENELEC</button>  </div>
+  <h3 class="tab-acc"><button type="button" id="acc-edwg" aria-expanded="true" aria-controls="edwg" data-tab-acc>EDWG</button></h3>
+  <div class="tab-panel" role="tabpanel" id="edwg" aria-labelledby="tab-edwg">
+    <div class="tab-cols"><div class="tab-side">
+    <div class="tab-head">
+      <h3 class="tab-title">EDWG</h3>
+    </div>
+    </div>
+    <div class="stack"><div class="prose"><p>De Eclipse Dataspace Working Group ontwikkelt, onder de Eclipse Foundation, open-source software en technische standaarden waarmee data spaces met elkaar kunnen samenwerken.</p></div>
+<details class="disclosure">
+  <summary><span class="dc-more">Meer detail</span><span class="dc-less">Minder detail</span></summary>
+  <div class="dc-body prose"><p>Data delen tussen organisaties is net zo goed een technische als een bestuurlijke vraag, en daarin vullen iSHARE en de Eclipse Dataspace Working Group (EDWG) elkaar aan. EDWG valt onder de Eclipse Foundation, een internationale organisatie zonder winstoogmerk die een leveranciersneutrale omgeving biedt voor open-source software. EDWG ontwikkelt de open-source software en technische standaarden waarmee data spaces met elkaar kunnen samenwerken.</p><p>De samenwerking moet data spaces helpen de stap te zetten van ontwerpkeuzes naar technische uitvoering, en van standaarden naar gebruik.</p></div>
+</details>
+
+
+<div class="btn-row"><a class="btn" href="https://dataspace.eclipse.org/" rel="noopener" target="_blank">Website van EDWG<span class="ext" aria-hidden="true">↗</span><span class="sr"> (andere website)</span></a></div>
+</div></div>
+  </div>
+  <h3 class="tab-acc"><button type="button" id="acc-dssc" aria-expanded="false" aria-controls="dssc" data-tab-acc>DSSC</button></h3>
+  <div class="tab-panel" role="tabpanel" id="dssc" aria-labelledby="tab-dssc" data-hidden>
+    <div class="tab-cols"><div class="tab-side">
+    <div class="tab-head">
+      <h3 class="tab-title">DSSC</h3>
+    </div>
+    </div>
+    <div class="stack"><div class="prose"><p>Het Data Spaces Support Centre wordt gefinancierd door de Europese Commissie en heeft 12 consortiumpartners. In de tweede fase is iSHARE lid van het consortium.</p></div>
+<details class="disclosure">
+  <summary><span class="dc-more">Meer detail</span><span class="dc-less">Minder detail</span></summary>
+  <div class="dc-body prose"><p>Het DSSC wordt gefinancierd door de Europese Commissie, binnen het Digital Europe Programme, om de ontwikkeling van Europese data spaces te ondersteunen. De 12 consortiumpartners helpen publieke en private organisaties bij het opzetten van data spaces met een reeks <a href="https://blueprint.dssc.eu/" rel="noopener" target="_blank">hulpmiddelen<span class="ext" aria-hidden="true">↗</span><span class="sr"> (andere website)</span></a>: de Blueprint, Toolbox, Data Spaces Radar, Glossary, Design Principles, Co-Creation Method en het Maturity Model.</p><p>In de tweede fase is iSHARE lid van het consortium. iSHARE helpt de DSSC Toolbox te verbeteren, zodat de hulpmiddelen van het DSSC als één geheel worden aangeboden, en geeft value coaching: persoonlijke begeleiding van Europese data spaces.</p></div>
+</details>
+
+
+<div class="btn-row"><a class="btn" href="https://dssc.eu/" rel="noopener" target="_blank">Website van DSSC<span class="ext" aria-hidden="true">↗</span><span class="sr"> (andere website)</span></a></div>
+</div></div>
+  </div>
+  <h3 class="tab-acc"><button type="button" id="acc-cen-cenelec" aria-expanded="false" aria-controls="cen-cenelec" data-tab-acc>CEN/CENELEC</button></h3>
+  <div class="tab-panel" role="tabpanel" id="cen-cenelec" aria-labelledby="tab-cen-cenelec" data-hidden>
+    <div class="tab-cols"><div class="tab-side">
+    <div class="tab-head">
+      <h3 class="tab-title">CEN/CENELEC</h3>
+    </div>
+    </div>
+    <div class="stack"><div class="prose"><p>De officiële Europese normalisatie-instellingen. iSHARE heeft bijgedragen aan CWA 18125; dit werk is inmiddels meegenomen in JTC 25, voor de EU Data Act.</p></div>
+<details class="disclosure">
+  <summary><span class="dc-more">Meer detail</span><span class="dc-less">Minder detail</span></summary>
+  <div class="dc-body prose"><p>CEN en CENELEC zijn de officiële Europese normalisatie-instellingen. Zij ontwikkelen Europese normen en CEN Workshop Agreements (CWA's). iSHARE is op senior niveau vertegenwoordigd in het Europese normalisatiewerk rond data spaces en trust frameworks. Samen met brancheorganisaties en de Europese Commissie heeft iSHARE bijgedragen aan CWA 18125 en de opvolgers daarvan, waarop het European Trusted Data Framework in ontwikkeling steunt. Dit werk is inmiddels meegenomen in Joint Technical Committee 25 (JTC 25) van CEN/CENELEC, dat geharmoniseerde normen ontwikkelt ter ondersteuning van de EU Data Act.</p></div>
+</details>
+
+
+<div class="btn-row"><a class="btn" href="https://www.cencenelec.eu/" rel="noopener" target="_blank">Website van CEN/CENELEC<span class="ext" aria-hidden="true">↗</span><span class="sr"> (andere website)</span></a></div>
+</div></div>
+  </div>
+</div>
+</div>
+      </div>
+    </div>
+  </section>
+  <section class="section layout-stack">    <div class="wrap">
+      <div class="panel">
+      <div class="stack"><h2 class="h2">Partners</h2>
+
+<div class="prose"><p>iSHARE werkt met technologieleveranciers, adviesbureaus en experts uit de praktijk. Zij brengen de technische kennis, het integratiewerk en de vakkennis in die nodig zijn om data delen in data spaces in de praktijk te brengen.</p></div>
+<ul class="logos logos-kit logos-swipe" id="logos-2" style="--per:8;--per-t:5" tabindex="0" aria-label="Logo&#39;s">
+  <li class=""><a href="https://bdva.eu/" rel="noopener" target="_blank"><img src="/ishare-preview/assets/img/01-bdv-78acaf.webp" alt="BDVA" width="1600" height="1600" data-logo data-trim style="--cx:0.5;--cy:0.5;--wf:0.991;--hf:0.343;--ar:2.889;--k:0.588;--w:1.1" srcset="/ishare-preview/assets/img/01-bdv-78acaf-128.webp 128w, /ishare-preview/assets/img/01-bdv-78acaf-256.webp 256w, /ishare-preview/assets/img/01-bdv-78acaf-512.webp 512w, /ishare-preview/assets/img/01-bdv-78acaf-800.webp 800w, /ishare-preview/assets/img/01-bdv-78acaf.webp 1600w" sizes="(max-width: 700px) 40vw, 200px" decoding="async" loading="lazy"></a></li>
+  <li class=""><a href="https://www.capgemini.com/" rel="noopener" target="_blank"><img src="/ishare-preview/assets/img/02-capgemini-4f72ef.webp" alt="Capgemini" width="1600" height="1600" data-logo data-trim style="--cx:0.5;--cy:0.5;--wf:0.952;--hf:0.241;--ar:3.950;--k:0.503;--w:0.96" srcset="/ishare-preview/assets/img/02-capgemini-4f72ef-128.webp 128w, /ishare-preview/assets/img/02-capgemini-4f72ef-256.webp 256w, /ishare-preview/assets/img/02-capgemini-4f72ef-512.webp 512w, /ishare-preview/assets/img/02-capgemini-4f72ef-800.webp 800w, /ishare-preview/assets/img/02-capgemini-4f72ef.webp 1600w" sizes="(max-width: 700px) 40vw, 200px" decoding="async" loading="lazy"></a></li>
+  <li class=""><a href="https://www.linkedin.com/company/capillarit/" rel="noopener" target="_blank"><img src="/ishare-preview/assets/img/03-capillar-it-37dad6.webp" alt="Capillar IT" width="1600" height="1600" data-logo data-trim style="--cx:0.5;--cy:0.5;--wf:0.983;--hf:0.327;--ar:3.006;--k:0.577" srcset="/ishare-preview/assets/img/03-capillar-it-37dad6-128.webp 128w, /ishare-preview/assets/img/03-capillar-it-37dad6-256.webp 256w, /ishare-preview/assets/img/03-capillar-it-37dad6-512.webp 512w, /ishare-preview/assets/img/03-capillar-it-37dad6-800.webp 800w, /ishare-preview/assets/img/03-capillar-it-37dad6.webp 1600w" sizes="(max-width: 700px) 40vw, 200px" decoding="async" loading="lazy"></a></li>
+  <li class=""><a href="https://internationaldataspaces.org/data-space-adoption-forum/" rel="noopener" target="_blank"><img src="/ishare-preview/assets/img/04-data-spaces-adoption-forum-9f7081.webp" alt="Data Spaces Adoption Forum" width="1600" height="1600" data-logo data-trim style="--cx:0.502;--cy:0.5;--wf:0.971;--hf:0.288;--ar:3.372;--k:0.545;--w:0.83" srcset="/ishare-preview/assets/img/04-data-spaces-adoption-forum-9f7081-128.webp 128w, /ishare-preview/assets/img/04-data-spaces-adoption-forum-9f7081-256.webp 256w, /ishare-preview/assets/img/04-data-spaces-adoption-forum-9f7081-512.webp 512w, /ishare-preview/assets/img/04-data-spaces-adoption-forum-9f7081-800.webp 800w, /ishare-preview/assets/img/04-data-spaces-adoption-forum-9f7081.webp 1600w" sizes="(max-width: 700px) 40vw, 200px" decoding="async" loading="lazy"></a></li>
+  <li class=""><a href="https://dexes.eu/en" rel="noopener" target="_blank"><img src="/ishare-preview/assets/img/05-dexes-c22798.webp" alt="DeXes" width="1600" height="1600" data-logo data-wide data-trim style="--cx:0.514;--cy:0.494;--wf:0.971;--hf:0.198;--ar:4.904;--k:0.452;--w:0.87" srcset="/ishare-preview/assets/img/05-dexes-c22798-128.webp 128w, /ishare-preview/assets/img/05-dexes-c22798-256.webp 256w, /ishare-preview/assets/img/05-dexes-c22798-512.webp 512w, /ishare-preview/assets/img/05-dexes-c22798-800.webp 800w, /ishare-preview/assets/img/05-dexes-c22798.webp 1600w" sizes="(max-width: 700px) 40vw, 200px" decoding="async" loading="lazy"></a></li>
+  <li class=""><a href="https://dataintelligence.at/" rel="noopener" target="_blank"><img src="/ishare-preview/assets/img/06-dio-fc496e.webp" alt="DIO" width="1600" height="1600" data-logo data-wide data-trim style="--cx:0.521;--cy:0.533;--wf:0.932;--hf:0.167;--ar:5.581;--k:0.423;--w:1.26" srcset="/ishare-preview/assets/img/06-dio-fc496e-128.webp 128w, /ishare-preview/assets/img/06-dio-fc496e-256.webp 256w, /ishare-preview/assets/img/06-dio-fc496e-512.webp 512w, /ishare-preview/assets/img/06-dio-fc496e-800.webp 800w, /ishare-preview/assets/img/06-dio-fc496e.webp 1600w" sizes="(max-width: 700px) 40vw, 200px" decoding="async" loading="lazy"></a></li>
+  <li class=""><a href="https://www.douane.nl/" rel="noopener" target="_blank"><img src="/ishare-preview/assets/img/07-douane-belastingdienst-b81a89.webp" alt="Douane en Belastingdienst" width="1600" height="1600" data-logo data-trim style="--cx:0.463;--cy:0.5;--wf:0.854;--hf:0.514;--ar:1.661;--k:0.776;--w:0.83" srcset="/ishare-preview/assets/img/07-douane-belastingdienst-b81a89-128.webp 128w, /ishare-preview/assets/img/07-douane-belastingdienst-b81a89-256.webp 256w, /ishare-preview/assets/img/07-douane-belastingdienst-b81a89-512.webp 512w, /ishare-preview/assets/img/07-douane-belastingdienst-b81a89-800.webp 800w, /ishare-preview/assets/img/07-douane-belastingdienst-b81a89.webp 1600w" sizes="(max-width: 700px) 40vw, 200px" decoding="async" loading="lazy"></a></li>
+  <li class=""><a href="https://www.eherkenning.nl/nl" rel="noopener" target="_blank"><img src="/ishare-preview/assets/img/08-e-herkenning-ac968c.webp" alt="eHerkenning" width="1600" height="1600" data-logo data-wide data-trim style="--cx:0.5;--cy:0.5;--wf:0.983;--hf:0.202;--ar:4.866;--k:0.453;--w:0.92" srcset="/ishare-preview/assets/img/08-e-herkenning-ac968c-128.webp 128w, /ishare-preview/assets/img/08-e-herkenning-ac968c-256.webp 256w, /ishare-preview/assets/img/08-e-herkenning-ac968c-512.webp 512w, /ishare-preview/assets/img/08-e-herkenning-ac968c-800.webp 800w, /ishare-preview/assets/img/08-e-herkenning-ac968c.webp 1600w" sizes="(max-width: 700px) 40vw, 200px" decoding="async" loading="lazy"></a></li>
+  <li class=""><a href="https://ilvo.vlaanderen.be/nl/" rel="noopener" target="_blank"><img src="/ishare-preview/assets/img/09-ilvo-6707d8.webp" alt="ILVO" width="1600" height="1600" data-logo data-trim style="--cx:0.502;--cy:0.486;--wf:0.917;--hf:0.479;--ar:1.914;--k:0.723" srcset="/ishare-preview/assets/img/09-ilvo-6707d8-128.webp 128w, /ishare-preview/assets/img/09-ilvo-6707d8-256.webp 256w, /ishare-preview/assets/img/09-ilvo-6707d8-512.webp 512w, /ishare-preview/assets/img/09-ilvo-6707d8-800.webp 800w, /ishare-preview/assets/img/09-ilvo-6707d8.webp 1600w" sizes="(max-width: 700px) 40vw, 200px" decoding="async" loading="lazy"></a></li>
+  <li class=""><a href="https://global.fujitsu/en-benelux" rel="noopener" target="_blank"><img src="/ishare-preview/assets/img/10-fujitsu-a37985.webp" alt="Fujitsu" width="1600" height="1600" data-logo data-trim style="--cx:0.5;--cy:0.5;--wf:0.983;--hf:0.499;--ar:1.970;--k:0.712" srcset="/ishare-preview/assets/img/10-fujitsu-a37985-128.webp 128w, /ishare-preview/assets/img/10-fujitsu-a37985-256.webp 256w, /ishare-preview/assets/img/10-fujitsu-a37985-512.webp 512w, /ishare-preview/assets/img/10-fujitsu-a37985-800.webp 800w, /ishare-preview/assets/img/10-fujitsu-a37985.webp 1600w" sizes="(max-width: 700px) 40vw, 200px" decoding="async" loading="lazy"></a></li>
+  <li class=""><a href="https://gaia-x.eu/" rel="noopener" target="_blank"><img src="/ishare-preview/assets/img/11-gaia-x-a81f46.webp" alt="Gaia-X" width="1600" height="1600" data-logo data-trim style="--cx:0.5;--cy:0.5;--wf:0.944;--hf:0.546;--ar:1.729;--k:0.761;--w:1.35" srcset="/ishare-preview/assets/img/11-gaia-x-a81f46-128.webp 128w, /ishare-preview/assets/img/11-gaia-x-a81f46-256.webp 256w, /ishare-preview/assets/img/11-gaia-x-a81f46-512.webp 512w, /ishare-preview/assets/img/11-gaia-x-a81f46-800.webp 800w, /ishare-preview/assets/img/11-gaia-x-a81f46.webp 1600w" sizes="(max-width: 700px) 40vw, 200px" decoding="async" loading="lazy"></a></li>
+  <li class=""><a href="https://gs1.eu/" rel="noopener" target="_blank"><img src="/ishare-preview/assets/img/12-gs1-in-europe-17daae.webp" alt="GS1 in Europe" width="1600" height="1600" data-logo data-trim style="--cx:0.502;--cy:0.5;--wf:0.956;--hf:0.499;--ar:1.916;--k:0.722;--w:0.8" srcset="/ishare-preview/assets/img/12-gs1-in-europe-17daae-128.webp 128w, /ishare-preview/assets/img/12-gs1-in-europe-17daae-256.webp 256w, /ishare-preview/assets/img/12-gs1-in-europe-17daae-512.webp 512w, /ishare-preview/assets/img/12-gs1-in-europe-17daae-800.webp 800w, /ishare-preview/assets/img/12-gs1-in-europe-17daae.webp 1600w" sizes="(max-width: 700px) 40vw, 200px" decoding="async" loading="lazy"></a></li>
+  <li class=""><a href="https://www.idc.com/" rel="noopener" target="_blank"><img src="/ishare-preview/assets/img/13-idc-a60c16.webp" alt="IDC" width="1600" height="1600" data-logo data-trim style="--cx:0.498;--cy:0.5;--wf:0.979;--hf:0.319;--ar:3.069;--k:0.571;--w:0.86" srcset="/ishare-preview/assets/img/13-idc-a60c16-128.webp 128w, /ishare-preview/assets/img/13-idc-a60c16-256.webp 256w, /ishare-preview/assets/img/13-idc-a60c16-512.webp 512w, /ishare-preview/assets/img/13-idc-a60c16-800.webp 800w, /ishare-preview/assets/img/13-idc-a60c16.webp 1600w" sizes="(max-width: 700px) 40vw, 200px" decoding="async" loading="lazy"></a></li>
+  <li class=""><a href="https://internationaldataspaces.org/" rel="noopener" target="_blank"><img src="/ishare-preview/assets/img/14-idsa-35053f.webp" alt="IDSA" width="1600" height="1600" data-logo data-trim style="--cx:0.498;--cy:0.506;--wf:0.932;--hf:0.3;--ar:3.107;--k:0.567" srcset="/ishare-preview/assets/img/14-idsa-35053f-128.webp 128w, /ishare-preview/assets/img/14-idsa-35053f-256.webp 256w, /ishare-preview/assets/img/14-idsa-35053f-512.webp 512w, /ishare-preview/assets/img/14-idsa-35053f-800.webp 800w, /ishare-preview/assets/img/14-idsa-35053f.webp 1600w" sizes="(max-width: 700px) 40vw, 200px" decoding="async" loading="lazy"></a></li>
+  <li class=""><a href="https://www.linkedin.com/company/innopay/" rel="noopener" target="_blank"><img src="/ishare-preview/assets/img/15-innopay-41d6b1.webp" alt="Innopay" width="1600" height="1600" data-logo data-wide data-trim style="--cx:0.5;--cy:0.494;--wf:0.975;--hf:0.198;--ar:4.924;--k:0.451;--w:0.8" srcset="/ishare-preview/assets/img/15-innopay-41d6b1-128.webp 128w, /ishare-preview/assets/img/15-innopay-41d6b1-256.webp 256w, /ishare-preview/assets/img/15-innopay-41d6b1-512.webp 512w, /ishare-preview/assets/img/15-innopay-41d6b1-800.webp 800w, /ishare-preview/assets/img/15-innopay-41d6b1.webp 1600w" sizes="(max-width: 700px) 40vw, 200px" decoding="async" loading="lazy"></a></li>
+  <li class=""><a href="https://www.kpn.com/" rel="noopener" target="_blank"><img src="/ishare-preview/assets/img/16-kpn-b5629e.webp" alt="KPN" width="1600" height="1600" data-logo data-trim style="--cx:0.484;--cy:0.463;--wf:0.936;--hf:0.378;--ar:2.476;--k:0.635" srcset="/ishare-preview/assets/img/16-kpn-b5629e-128.webp 128w, /ishare-preview/assets/img/16-kpn-b5629e-256.webp 256w, /ishare-preview/assets/img/16-kpn-b5629e-512.webp 512w, /ishare-preview/assets/img/16-kpn-b5629e-800.webp 800w, /ishare-preview/assets/img/16-kpn-b5629e.webp 1600w" sizes="(max-width: 700px) 40vw, 200px" decoding="async" loading="lazy"></a></li>
+  <li class=""><a href="https://www.kuleuven.be/kuleuven" rel="noopener" target="_blank"><img src="/ishare-preview/assets/img/17-ku-leuven-2a18c7.webp" alt="KU Leuven" width="1600" height="1600" data-logo data-trim style="--cx:0.498;--cy:0.504;--wf:0.917;--hf:0.319;--ar:2.875;--k:0.590;--w:0.8" srcset="/ishare-preview/assets/img/17-ku-leuven-2a18c7-128.webp 128w, /ishare-preview/assets/img/17-ku-leuven-2a18c7-256.webp 256w, /ishare-preview/assets/img/17-ku-leuven-2a18c7-512.webp 512w, /ishare-preview/assets/img/17-ku-leuven-2a18c7-800.webp 800w, /ishare-preview/assets/img/17-ku-leuven-2a18c7.webp 1600w" sizes="(max-width: 700px) 40vw, 200px" decoding="async" loading="lazy"></a></li>
+  <li class=""><a href="https://www.lnds.lu/" rel="noopener" target="_blank"><img src="/ishare-preview/assets/img/18-lnds-83fc56.webp" alt="LNDS" width="1600" height="1600" data-logo data-trim style="--cx:0.5;--cy:0.5;--wf:0.999;--hf:0.288;--ar:3.469;--k:0.537;--w:1.1" srcset="/ishare-preview/assets/img/18-lnds-83fc56-128.webp 128w, /ishare-preview/assets/img/18-lnds-83fc56-256.webp 256w, /ishare-preview/assets/img/18-lnds-83fc56-512.webp 512w, /ishare-preview/assets/img/18-lnds-83fc56-800.webp 800w, /ishare-preview/assets/img/18-lnds-83fc56.webp 1600w" sizes="(max-width: 700px) 40vw, 200px" decoding="async" loading="lazy"></a></li>
+  <li class=""><a href="https://www.mffbas.nl/" rel="noopener" target="_blank"><img src="/ishare-preview/assets/img/19-mffbas-b1d579.webp" alt="MFFBAS" width="1600" height="1600" data-logo data-trim style="--cx:0.5;--cy:0.5;--wf:0.96;--hf:0.491;--ar:1.955;--k:0.715;--w:0.96" srcset="/ishare-preview/assets/img/19-mffbas-b1d579-128.webp 128w, /ishare-preview/assets/img/19-mffbas-b1d579-256.webp 256w, /ishare-preview/assets/img/19-mffbas-b1d579-512.webp 512w, /ishare-preview/assets/img/19-mffbas-b1d579-800.webp 800w, /ishare-preview/assets/img/19-mffbas-b1d579.webp 1600w" sizes="(max-width: 700px) 40vw, 200px" decoding="async" loading="lazy"></a></li>
+  <li class=""><a href="https://www.microsoft.com/nl-nl" rel="noopener" target="_blank"><img src="/ishare-preview/assets/img/20-microsoft-9636e8.webp" alt="Microsoft" width="1600" height="1600" data-logo data-trim style="--cx:0.5;--cy:0.496;--wf:0.858;--hf:0.546;--ar:1.571;--k:0.798" srcset="/ishare-preview/assets/img/20-microsoft-9636e8-128.webp 128w, /ishare-preview/assets/img/20-microsoft-9636e8-256.webp 256w, /ishare-preview/assets/img/20-microsoft-9636e8-512.webp 512w, /ishare-preview/assets/img/20-microsoft-9636e8-800.webp 800w, /ishare-preview/assets/img/20-microsoft-9636e8.webp 1600w" sizes="(max-width: 700px) 40vw, 200px" decoding="async" loading="lazy"></a></li>
+  <li class=""><a href="https://www.nttdata.com/global/en/" rel="noopener" target="_blank"><img src="/ishare-preview/assets/img/21-ntt-data-caa7b9.webp" alt="NTT Data" width="1600" height="1600" data-logo data-wide data-trim style="--cx:0.494;--cy:0.502;--wf:0.925;--hf:0.214;--ar:4.322;--k:0.481;--w:0.94" srcset="/ishare-preview/assets/img/21-ntt-data-caa7b9-128.webp 128w, /ishare-preview/assets/img/21-ntt-data-caa7b9-256.webp 256w, /ishare-preview/assets/img/21-ntt-data-caa7b9-512.webp 512w, /ishare-preview/assets/img/21-ntt-data-caa7b9-800.webp 800w, /ishare-preview/assets/img/21-ntt-data-caa7b9.webp 1600w" sizes="(max-width: 700px) 40vw, 200px" decoding="async" loading="lazy"></a></li>
+  <li class=""><a href="https://www.orange-business.com/nl-en" rel="noopener" target="_blank"><img src="/ishare-preview/assets/img/22-orange-business-services-obs-a1bd9e.webp" alt="Orange Business Services" width="1600" height="1600" data-logo data-trim style="--cx:0.5;--cy:0.492;--wf:0.952;--hf:0.421;--ar:2.261;--k:0.665;--w:0.86" srcset="/ishare-preview/assets/img/22-orange-business-services-obs-a1bd9e-128.webp 128w, /ishare-preview/assets/img/22-orange-business-services-obs-a1bd9e-256.webp 256w, /ishare-preview/assets/img/22-orange-business-services-obs-a1bd9e-512.webp 512w, /ishare-preview/assets/img/22-orange-business-services-obs-a1bd9e-800.webp 800w, /ishare-preview/assets/img/22-orange-business-services-obs-a1bd9e.webp 1600w" sizes="(max-width: 700px) 40vw, 200px" decoding="async" loading="lazy"></a></li>
+  <li class=""><a href="https://poort8.nl/" rel="noopener" target="_blank"><img src="/ishare-preview/assets/img/23-poort8-028ccc.webp" alt="Poort8" width="1600" height="1600" data-logo data-trim style="--cx:0.5;--cy:0.5;--wf:0.983;--hf:0.28;--ar:3.511;--k:0.534;--w:0.8" srcset="/ishare-preview/assets/img/23-poort8-028ccc-128.webp 128w, /ishare-preview/assets/img/23-poort8-028ccc-256.webp 256w, /ishare-preview/assets/img/23-poort8-028ccc-512.webp 512w, /ishare-preview/assets/img/23-poort8-028ccc-800.webp 800w, /ishare-preview/assets/img/23-poort8-028ccc.webp 1600w" sizes="(max-width: 700px) 40vw, 200px" decoding="async" loading="lazy"></a></li>
+  <li class=""><a href="https://www.portofamsterdam.com/nl" rel="noopener" target="_blank"><img src="/ishare-preview/assets/img/24-port-of-amsterdam-b896a0.webp" alt="Port of Amsterdam" width="1600" height="1600" data-logo data-trim style="--cx:0.502;--cy:0.496;--wf:0.94;--hf:0.257;--ar:3.658;--k:0.523;--w:0.96" srcset="/ishare-preview/assets/img/24-port-of-amsterdam-b896a0-128.webp 128w, /ishare-preview/assets/img/24-port-of-amsterdam-b896a0-256.webp 256w, /ishare-preview/assets/img/24-port-of-amsterdam-b896a0-512.webp 512w, /ishare-preview/assets/img/24-port-of-amsterdam-b896a0-800.webp 800w, /ishare-preview/assets/img/24-port-of-amsterdam-b896a0.webp 1600w" sizes="(max-width: 700px) 40vw, 200px" decoding="async" loading="lazy"></a></li>
+  <li class=""><a href="https://www.portbase.com/en/" rel="noopener" target="_blank"><img src="/ishare-preview/assets/img/25-portbase-036baa.webp" alt="Portbase" width="1600" height="1600" data-logo data-trim style="--cx:0.498;--cy:0.502;--wf:0.956;--hf:0.26;--ar:3.677;--k:0.522;--w:0.83" srcset="/ishare-preview/assets/img/25-portbase-036baa-128.webp 128w, /ishare-preview/assets/img/25-portbase-036baa-256.webp 256w, /ishare-preview/assets/img/25-portbase-036baa-512.webp 512w, /ishare-preview/assets/img/25-portbase-036baa-800.webp 800w, /ishare-preview/assets/img/25-portbase-036baa.webp 1600w" sizes="(max-width: 700px) 40vw, 200px" decoding="async" loading="lazy"></a></li>
+  <li class=""><a href="https://www.rijksoverheid.nl/" rel="noopener" target="_blank"><img src="/ishare-preview/assets/img/26-rijksoverheid-616d76.webp" alt="Rijksoverheid" width="1600" height="1600" data-logo data-trim style="--cx:0.475;--cy:0.5;--wf:0.948;--hf:0.585;--ar:1.621;--k:0.786;--w:0.83" srcset="/ishare-preview/assets/img/26-rijksoverheid-616d76-128.webp 128w, /ishare-preview/assets/img/26-rijksoverheid-616d76-256.webp 256w, /ishare-preview/assets/img/26-rijksoverheid-616d76-512.webp 512w, /ishare-preview/assets/img/26-rijksoverheid-616d76-800.webp 800w, /ishare-preview/assets/img/26-rijksoverheid-616d76.webp 1600w" sizes="(max-width: 700px) 40vw, 200px" decoding="async" loading="lazy"></a></li>
+  <li class=""><a href="https://www.rijkswaterstaat.nl/en" rel="noopener" target="_blank"><img src="/ishare-preview/assets/img/27-rijkswaterstaat-a97ac4.webp" alt="Rijkswaterstaat" width="1600" height="1600" data-logo data-trim style="--cx:0.473;--cy:0.5;--wf:0.928;--hf:0.405;--ar:2.291;--k:0.661" srcset="/ishare-preview/assets/img/27-rijkswaterstaat-a97ac4-128.webp 128w, /ishare-preview/assets/img/27-rijkswaterstaat-a97ac4-256.webp 256w, /ishare-preview/assets/img/27-rijkswaterstaat-a97ac4-512.webp 512w, /ishare-preview/assets/img/27-rijkswaterstaat-a97ac4-800.webp 800w, /ishare-preview/assets/img/27-rijkswaterstaat-a97ac4.webp 1600w" sizes="(max-width: 700px) 40vw, 200px" decoding="async" loading="lazy"></a></li>
+  <li class=""><a href="https://www.rvo.nl/" rel="noopener" target="_blank"><img src="/ishare-preview/assets/img/28-rvo-734853.webp" alt="RVO" width="1600" height="1600" data-logo data-trim style="--cx:0.484;--cy:0.5;--wf:0.968;--hf:0.413;--ar:2.344;--k:0.653" srcset="/ishare-preview/assets/img/28-rvo-734853-128.webp 128w, /ishare-preview/assets/img/28-rvo-734853-256.webp 256w, /ishare-preview/assets/img/28-rvo-734853-512.webp 512w, /ishare-preview/assets/img/28-rvo-734853-800.webp 800w, /ishare-preview/assets/img/28-rvo-734853.webp 1600w" sizes="(max-width: 700px) 40vw, 200px" decoding="async" loading="lazy"></a></li>
+  <li class=""><a href="https://www.schiphol.nl/en/" rel="noopener" target="_blank"><img src="/ishare-preview/assets/img/29-schiphol-63a687.webp" alt="Schiphol" width="1600" height="1600" data-logo data-trim style="--cx:0.484;--cy:0.5;--wf:0.905;--hf:0.46;--ar:1.967;--k:0.713;--w:1.23" srcset="/ishare-preview/assets/img/29-schiphol-63a687-128.webp 128w, /ishare-preview/assets/img/29-schiphol-63a687-256.webp 256w, /ishare-preview/assets/img/29-schiphol-63a687-512.webp 512w, /ishare-preview/assets/img/29-schiphol-63a687-800.webp 800w, /ishare-preview/assets/img/29-schiphol-63a687.webp 1600w" sizes="(max-width: 700px) 40vw, 200px" decoding="async" loading="lazy"></a></li>
+  <li class=""><a href="https://www.wur.nl/" rel="noopener" target="_blank"><img src="/ishare-preview/assets/img/30-stichting-wageningen-research-wr-1a55a0.webp" alt="Wageningen Research" width="1600" height="1600" data-logo data-wide data-trim style="--cx:0.498;--cy:0.518;--wf:0.979;--hf:0.214;--ar:4.575;--k:0.468" srcset="/ishare-preview/assets/img/30-stichting-wageningen-research-wr-1a55a0-128.webp 128w, /ishare-preview/assets/img/30-stichting-wageningen-research-wr-1a55a0-256.webp 256w, /ishare-preview/assets/img/30-stichting-wageningen-research-wr-1a55a0-512.webp 512w, /ishare-preview/assets/img/30-stichting-wageningen-research-wr-1a55a0-800.webp 800w, /ishare-preview/assets/img/30-stichting-wageningen-research-wr-1a55a0.webp 1600w" sizes="(max-width: 700px) 40vw, 200px" decoding="async" loading="lazy"></a></li>
+  <li class=""><a href="https://www.tno.nl/en" rel="noopener" target="_blank"><img src="/ishare-preview/assets/img/31-tno-af7f6d.webp" alt="TNO" width="1600" height="1600" data-logo data-trim style="--cx:0.492;--cy:0.502;--wf:0.928;--hf:0.346;--ar:2.682;--k:0.611;--w:0.8" srcset="/ishare-preview/assets/img/31-tno-af7f6d-128.webp 128w, /ishare-preview/assets/img/31-tno-af7f6d-256.webp 256w, /ishare-preview/assets/img/31-tno-af7f6d-512.webp 512w, /ishare-preview/assets/img/31-tno-af7f6d-800.webp 800w, /ishare-preview/assets/img/31-tno-af7f6d.webp 1600w" sizes="(max-width: 700px) 40vw, 200px" decoding="async" loading="lazy"></a></li>
+  <li class=""><a href="https://www.tudelft.nl/" rel="noopener" target="_blank"><img src="/ishare-preview/assets/img/32-tu-delft-5968b4.webp" alt="TU Delft" width="1600" height="1600" data-logo data-trim style="--cx:0.5;--cy:0.5;--wf:0.983;--hf:0.405;--ar:2.427;--k:0.642;--w:0.92" srcset="/ishare-preview/assets/img/32-tu-delft-5968b4-128.webp 128w, /ishare-preview/assets/img/32-tu-delft-5968b4-256.webp 256w, /ishare-preview/assets/img/32-tu-delft-5968b4-512.webp 512w, /ishare-preview/assets/img/32-tu-delft-5968b4-800.webp 800w, /ishare-preview/assets/img/32-tu-delft-5968b4.webp 1600w" sizes="(max-width: 700px) 40vw, 200px" decoding="async" loading="lazy"></a></li>
+  <li class=""><a href="https://dauphine.psl.eu/" rel="noopener" target="_blank"><img src="/ishare-preview/assets/img/33-universite-paris-dauphine-dauphine-42faf7.webp" alt="Université Paris Dauphine" width="1600" height="1600" data-logo data-trim style="--cx:0.5;--cy:0.5;--wf:0.944;--hf:0.389;--ar:2.427;--k:0.642;--w:1.17" srcset="/ishare-preview/assets/img/33-universite-paris-dauphine-dauphine-42faf7-128.webp 128w, /ishare-preview/assets/img/33-universite-paris-dauphine-dauphine-42faf7-256.webp 256w, /ishare-preview/assets/img/33-universite-paris-dauphine-dauphine-42faf7-512.webp 512w, /ishare-preview/assets/img/33-universite-paris-dauphine-dauphine-42faf7-800.webp 800w, /ishare-preview/assets/img/33-universite-paris-dauphine-dauphine-42faf7.webp 1600w" sizes="(max-width: 700px) 40vw, 200px" decoding="async" loading="lazy"></a></li>
+  <li class=""><a href="https://www.uva.nl/" rel="noopener" target="_blank"><img src="/ishare-preview/assets/img/34-universiteit-van-amsterdam-2d8b85.webp" alt="Universiteit van Amsterdam" width="1600" height="1600" data-logo data-trim style="--cx:0.5;--cy:0.516;--wf:0.819;--hf:0.811;--ar:1.010;--k:0.995;--w:0.8" srcset="/ishare-preview/assets/img/34-universiteit-van-amsterdam-2d8b85-128.webp 128w, /ishare-preview/assets/img/34-universiteit-van-amsterdam-2d8b85-256.webp 256w, /ishare-preview/assets/img/34-universiteit-van-amsterdam-2d8b85-512.webp 512w, /ishare-preview/assets/img/34-universiteit-van-amsterdam-2d8b85-800.webp 800w, /ishare-preview/assets/img/34-universiteit-van-amsterdam-2d8b85.webp 1600w" sizes="(max-width: 700px) 40vw, 200px" decoding="async" loading="lazy"></a></li>
+  <li class=""><a href="https://www.visma.com/" rel="noopener" target="_blank"><img src="/ishare-preview/assets/img/35-visma-d72d1e.webp" alt="Visma" width="1600" height="1600" data-logo data-wide data-trim style="--cx:0.492;--cy:0.506;--wf:0.913;--hf:0.198;--ar:4.611;--k:0.466;--w:0.8" srcset="/ishare-preview/assets/img/35-visma-d72d1e-128.webp 128w, /ishare-preview/assets/img/35-visma-d72d1e-256.webp 256w, /ishare-preview/assets/img/35-visma-d72d1e-512.webp 512w, /ishare-preview/assets/img/35-visma-d72d1e-800.webp 800w, /ishare-preview/assets/img/35-visma-d72d1e.webp 1600w" sizes="(max-width: 700px) 40vw, 200px" decoding="async" loading="lazy"></a></li>
+  <li class=""><a href="https://www.vlaanderen.be/organisaties/administratieve-diensten-van-de-vlaamse-overheid/beleidsdomein-werk-economie-wetenschap-innovatie-landbouw-en-sociale-economie/instituut-voor-landbouw-visserij-en-voedingsonderzoek" rel="noopener" target="_blank"><img src="/ishare-preview/assets/img/36-vlaamse-gewest-vo-ilvo-72ab38.webp" alt="Vlaamse overheid (ILVO)" width="1600" height="1600" data-logo data-trim style="--cx:0.496;--cy:0.5;--wf:0.905;--hf:0.436;--ar:2.076;--k:0.694;--w:1.15" srcset="/ishare-preview/assets/img/36-vlaamse-gewest-vo-ilvo-72ab38-128.webp 128w, /ishare-preview/assets/img/36-vlaamse-gewest-vo-ilvo-72ab38-256.webp 256w, /ishare-preview/assets/img/36-vlaamse-gewest-vo-ilvo-72ab38-512.webp 512w, /ishare-preview/assets/img/36-vlaamse-gewest-vo-ilvo-72ab38-800.webp 800w, /ishare-preview/assets/img/36-vlaamse-gewest-vo-ilvo-72ab38.webp 1600w" sizes="(max-width: 700px) 40vw, 200px" decoding="async" loading="lazy"></a></li>
+  <li class=""><a href="https://www.vttresearch.com/en" rel="noopener" target="_blank"><img src="/ishare-preview/assets/img/37-vtt-a0e378.webp" alt="VTT" width="1600" height="1600" data-logo data-trim style="--cx:0.5;--cy:0.502;--wf:0.882;--hf:0.385;--ar:2.291;--k:0.661;--w:0.8" srcset="/ishare-preview/assets/img/37-vtt-a0e378-128.webp 128w, /ishare-preview/assets/img/37-vtt-a0e378-256.webp 256w, /ishare-preview/assets/img/37-vtt-a0e378-512.webp 512w, /ishare-preview/assets/img/37-vtt-a0e378-800.webp 800w, /ishare-preview/assets/img/37-vtt-a0e378.webp 1600w" sizes="(max-width: 700px) 40vw, 200px" decoding="async" loading="lazy"></a></li>
+  <li class=""><a href="https://www.wecity.nl/nl" rel="noopener" target="_blank"><img src="/ishare-preview/assets/img/38-wecity-6e96a7.webp" alt="WeCity" width="1600" height="1600" data-logo data-trim style="--cx:0.506;--cy:0.508;--wf:0.932;--hf:0.249;--ar:3.743;--k:0.517;--w:0.9" srcset="/ishare-preview/assets/img/38-wecity-6e96a7-128.webp 128w, /ishare-preview/assets/img/38-wecity-6e96a7-256.webp 256w, /ishare-preview/assets/img/38-wecity-6e96a7-512.webp 512w, /ishare-preview/assets/img/38-wecity-6e96a7-800.webp 800w, /ishare-preview/assets/img/38-wecity-6e96a7.webp 1600w" sizes="(max-width: 700px) 40vw, 200px" decoding="async" loading="lazy"></a></li>
+</ul>
+
+
+</div>
+      </div>
+    </div>
+  </section>
+<section class="section layout-next">
+    <div class="wrap"><div class="plain"><div class="stack"><div class="next">
+  <h2 class="next-title">Volgende stap</h2>
+  <ul class="next-list">
+    <li class="next-item is-primary"><a href="/ishare-preview/nl/contact/"><span class="next-label">Bespreek uw plannen met ons</span><span class="next-text">Wil uw organisatie met iSHARE samenwerken? Vertel ons wat u voor ogen hebt.</span><span class="next-arrow" aria-hidden="true">→</span></a></li>
+    <li class="next-item"><a href="/ishare-preview/nl/ecosysteem/data-spaces/"><span class="next-label">Data spaces</span><span class="next-text">De data spaces en projecten die iSHARE gebruiken.</span><span class="next-arrow" aria-hidden="true">→</span></a></li>
+    <li class="next-item"><a href="/ishare-preview/nl/voor/"><span class="next-label">Vind uw rol</span><span class="next-text">Kies de beschrijving die bij u past en lees wat u doet, wat het kost en waar u begint.</span><span class="next-arrow" aria-hidden="true">→</span></a></li>
+  </ul>
+</div>
+</div></div></div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <span class="ishare-rainbow-bar" aria-hidden="true"></span>
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <img class="footer-logo" src="/ishare-preview/assets/brand/assets/logo/ishare-logo-vertical-white.svg" alt="iSHARE" width="140" height="140" decoding="async" loading="lazy">
+      <p>Het open trust framework zonder winstoogmerk voor gedelegeerde toegang tot data.</p>
+      <p class="footer-h">Contact</p>
+      <p><a href="mailto:info@ishare.eu">info@ishare.eu</a></p>
+      <p class="footer-h">Adres</p>
+      <address>Villapark 7<br>3051 BP Rotterdam<br>Nederland<br></address>
+      <ul class="social">
+<li><a href="https://www.linkedin.com/company/isharefoundation/" rel="noopener" target="_blank" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a></li><li><a href="https://www.youtube.com/channel/UCqkg3BorfgAjKISoOuNs25w" rel="noopener" target="_blank" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg></a></li><li><a href="https://github.com/iSHAREScheme" rel="noopener" target="_blank" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2 0-.4-.5-1.6.2-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.7 1.6.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg></a></li><li><a href="https://x.com/ishare_works" rel="noopener" target="_blank" aria-label="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.9 1.2h3.7l-8 9.2L24 22.8h-7.4l-5.8-7.6-6.6 7.6H.5L9 13 0 1.2h7.6l5.2 6.9 6.1-6.9zm-1.3 19.4h2L6.5 3.2H4.3l13.3 17.4z"/></svg></a></li>      </ul>
+    </div><nav class="footer-nav" aria-label="Footermenu">
+      <div class="footer-col">
+        <p class="footer-h"><a href="/ishare-preview/nl/wat-is-ishare/">Wat is iSHARE?</a></p>
+        <ul><li><a href="/ishare-preview/nl/over-ons/gedelegeerde-toegang/">Zo werkt gedelegeerde toegang</a></li><li><a href="/ishare-preview/nl/over-ons/framework/">Het Trust Framework</a></li><li><a href="/ishare-preview/nl/toepassingen/">Toepassingen</a></li><li><a href="/ishare-preview/nl/over-ons/standaarden/">iSHARE en andere standaarden</a></li><li><a href="/ishare-preview/nl/begrippen/">Begrippen</a></li></ul>
+      </div>
+      <div class="footer-col">
+        <p class="footer-h"><a href="/ishare-preview/nl/voor/">Vind uw rol</a></p>
+        <ul><li><a href="/ishare-preview/nl/voor/datarechthebbenden/">Organisaties die data delen</a></li><li><a href="/ishare-preview/nl/voor/data-spaces/">Data space-initiatieven</a></li><li><a href="/ishare-preview/nl/voor/dienstverleners/">Dienstverleners en softwareleveranciers</a></li><li><a href="/ishare-preview/nl/lidmaatschap/certified-party-dutch/">Issuers</a></li><li><a href="/ishare-preview/nl/voor/overheden/">Overheden</a></li><li><a href="/ishare-preview/nl/voor/ontwikkelaars/">Ontwikkelaars</a></li></ul>
+      </div>
+      <div class="footer-col">
+        <p class="footer-h"><a href="/ishare-preview/nl/lidmaatschap/">Deelnemen</a></p>
+        <ul><li><a href="/ishare-preview/nl/lidmaatschap/certified-party-dutch/">Certified Party-lidmaatschap</a></li><li><a href="/ishare-preview/nl/lidmaatschap/data-space-dutch/">Data Space-lidmaatschap</a></li><li><a href="/ishare-preview/nl/lidmaatschap/hub-dutch/">Hub-lidmaatschap</a></li><li><a href="/ishare-preview/nl/lidmaatschap/mission-partner-dutch/">Mission Partner-lidmaatschap</a></li></ul>
+      </div>
+      <div class="footer-col">
+        <p class="footer-h"><a href="/ishare-preview/nl/kennisbank/">Kennis</a></p>
+        <ul><li><a href="/ishare-preview/nl/kennisbank/cookbook-dutch/">Cookbook</a></li><li><a href="https://dev.ishare.eu/">Developer Portal<span class="ext" aria-hidden="true">↗</span><span class="sr"> (andere website)</span></a></li><li><a href="https://docs.ishare.eu/">Framework-documentatie<span class="ext" aria-hidden="true">↗</span><span class="sr"> (andere website)</span></a></li><li><a href="https://licenses.ishare.eu/">Licenties<span class="ext" aria-hidden="true">↗</span><span class="sr"> (andere website)</span></a></li><li><a href="/ishare-preview/nl/media/nieuws/">Nieuws</a></li><li><a href="/ishare-preview/nl/evenementen/">Evenementen</a></li><li><a href="/ishare-preview/nl/media/videos/">Video&#39;s</a></li></ul>
+      </div>
+      <div class="footer-col">
+        <p class="footer-h"><a href="/ishare-preview/nl/over-ons/">Over ons</a></p>
+        <ul><li><a href="/ishare-preview/nl/over-ons/foundation/">Onze stichting</a></li><li><a href="/ishare-preview/nl/over-ons/foundation/manifest/">Manifest</a></li><li><a href="/ishare-preview/nl/over-ons/careers/">Werken bij</a></li><li><a href="/ishare-preview/nl/pers/">Pers</a></li><li><a href="/ishare-preview/nl/contact/">Contact</a></li></ul>
+      </div>
+    </nav>
+  </div>
+  <div class="wrap footer-bottom">
+    <p class="footer-copy">©2026 iSHARE Foundation</p>
+    <ul><li><a href="/ishare-preview/nl/privacybeleid/">Privacybeleid</a></li><li><a href="/ishare-preview/nl/cookiesbeleid/">Cookiebeleid</a></li><li><a href="https://ishare.trust.site/" rel="noopener">ISO 27001 gecertificeerd<span class="ext" aria-hidden="true">↗</span><span class="sr"> (andere website)</span></a></li><li><a href="/ishare-preview/nl/colofon/">Colofon</a></li><li hidden data-cookie-settings><button type="button" class="cookie-btn">Cookie-instellingen</button></li></ul>
+    <div class="footer-eu">
+      <img src="/ishare-preview/assets/img/8b831cbb6a493605b34168e5b43710791f9363a6-300x120-df2685.webp" alt="Gefinancierd door de Europese Unie" width="150" height="60" srcset="/ishare-preview/assets/img/8b831cbb6a493605b34168e5b43710791f9363a6-300x120-df2685-128.webp 128w, /ishare-preview/assets/img/8b831cbb6a493605b34168e5b43710791f9363a6-300x120-df2685-256.webp 256w, /ishare-preview/assets/img/8b831cbb6a493605b34168e5b43710791f9363a6-300x120-df2685.webp 300w" sizes="150px" decoding="async" loading="lazy">
+    </div>
+  </div>
+</footer>
+
+<dialog class="search" id="site-search" aria-labelledby="site-search-title" data-search data-index="/ishare-preview/assets/search-nl.json"
+  data-text='{"count": "{n} resultaten", "error": "Zoeken is nu niet beschikbaar.", "hint": "Typ minstens twee letters.", "links": [{"href": "/nl/voor/", "label": "Vind uw rol"}, {"href": "/nl/wat-is-ishare/", "label": "Wat is iSHARE?"}, {"href": "/nl/ecosysteem/data-spaces/", "label": "Data spaces"}, {"href": "/nl/lidmaatschap/", "label": "Lidmaatschappen en tarieven"}, {"href": "/nl/contact/", "label": "Contact"}], "loading": "Laden\u2026", "news": "Nieuws", "none": "Geen resultaten. Probeer een ander woord.", "one": "1 resultaat", "suggest": "Of begin bij een van deze pagina\u0027s:"}'>
+  <div class="search-box">
+    <div class="search-head">
+      <h2 class="search-title" id="site-search-title">Zoeken op deze site</h2>
+      <button type="button" class="search-close" data-search-close><span aria-hidden="true">×</span><span class="sr">Sluiten</span></button>
+    </div>
+    <form class="search-form" role="search" data-search-form>
+      <label class="sr" for="site-search-input">Zoeken op deze site</label>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+      <input id="site-search-input" type="search" autocomplete="off" spellcheck="false" enterkeyhint="go" aria-describedby="site-search-status" aria-controls="site-search-results">
+    </form>
+    <p class="search-status" id="site-search-status" role="status">Typ minstens twee letters.</p>
+    <ul class="search-results" id="site-search-results" data-search-results></ul>
+  </div>
+</dialog>
+</body>
+</html>

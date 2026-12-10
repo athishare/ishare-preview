@@ -1,0 +1,584 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.classList.add('js')</script>
+<!-- Google Tag Manager -->
+<!-- End Google Tag Manager -->
+<!-- Google Analytics 4 runs inside the GTM container (with CookieScript consent), not as a separate gtag snippet -->
+<!-- Hotjar: loaded only once CookieScript reports consent for the performance category.
+     CookieScript itself arrives through the GTM container above, so we wait for it to
+     appear and then read its state. No consent, no Hotjar: if the visitor never chooses,
+     or CookieScript fails to load, the snippet below never runs. -->
+<script>
+(function (w, d) {
+  var CATEGORY = 'performance';
+  var started = false;
+
+  function startHotjar() {
+    if (started) { return; }
+    started = true;
+    w.hj = w.hj || function () { (w.hj.q = w.hj.q || []).push(arguments); };
+    w._hjSettings = { hjid: 6572685, hjsv: 5 };
+    var head = d.getElementsByTagName('head')[0];
+    var s = d.createElement('script');
+    s.async = 1;
+    s.src = 'https://static.hotjar.com/c/hotjar-' + w._hjSettings.hjid + '.js?sv=' + w._hjSettings.hjsv;
+    head.appendChild(s);
+  }
+
+  function allowed() {
+    try {
+      var state = w.CookieScript && w.CookieScript.instance && w.CookieScript.instance.currentState();
+      if (state && state.categories) {
+        return state.categories.indexOf(CATEGORY) !== -1;
+      }
+    } catch (e) { /* fall through to the cookie */ }
+    var m = d.cookie.match(/(?:^|;\s*)CookieScriptConsent=([^;]*)/);
+    if (!m) { return false; }
+    try {
+      var saved = JSON.parse(decodeURIComponent(m[1]));
+      return Array.isArray(saved.categories)
+        ? saved.categories.indexOf(CATEGORY) !== -1
+        : String(saved.categories || '').indexOf(CATEGORY) !== -1;
+    } catch (e) { return false; }
+  }
+
+  if (allowed()) { startHotjar(); return; }
+
+  // CookieScript arrives with GTM and the visitor still has to choose, so keep looking
+  // for the whole pageview: someone who reads for five minutes and only then accepts
+  // should be counted from that moment, not ignored until their next page. Polling
+  // rather than CookieScript's events, because this container dispatches none
+  // (instance.dispatchEventNames is empty) - there is nothing to listen to. The banner
+  // is normally answered in the first seconds, so the frequent poll backs off after two
+  // minutes instead of stopping.
+  var start = Date.now();
+  var slowed = false;
+  var timer = setInterval(tick, 400);
+
+  function tick() {
+    if (allowed()) { clearInterval(timer); startHotjar(); return; }
+    if (!slowed && Date.now() - start > 120000) {
+      slowed = true;
+      clearInterval(timer);
+      timer = setInterval(tick, 2000);
+    }
+  }
+
+  // a backgrounded tab gets throttled, so re-check the moment it comes back
+  d.addEventListener('visibilitychange', function () { if (!d.hidden) { tick(); } });
+})(window, document);
+</script><title>Begrippenlijst van iSHARE: de termen op deze site | iSHARE</title>
+<meta name="description" content="Alle iSHARE-begrippen in één duidelijke zin, van datarechthebbende en gedelegeerde toegang tot issuer, credential en data space."><link rel="canonical" href="https://ishare.eu/nl/begrippen/"><link rel="alternate" hreflang="en" href="https://ishare.eu/glossary/">
+<link rel="alternate" hreflang="nl" href="https://ishare.eu/nl/begrippen/">
+<link rel="alternate" hreflang="x-default" href="https://ishare.eu/glossary/"><meta property="og:site_name" content="iSHARE Foundation">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="nl_NL">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:title" content="Begrippenlijst van iSHARE: de termen op deze site | iSHARE">
+<meta property="og:description" content="Alle iSHARE-begrippen in één duidelijke zin, van datarechthebbende en gedelegeerde toegang tot issuer, credential en data space."><meta property="og:url" content="https://ishare.eu/nl/begrippen/"><meta property="og:image" content="https://ishare.eu/assets/og/nl-begrippen-642431b9.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Begrippenlijst van iSHARE"><meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Begrippenlijst van iSHARE: de termen op deze site | iSHARE">
+<meta name="twitter:description" content="Alle iSHARE-begrippen in één duidelijke zin, van datarechthebbende en gedelegeerde toegang tot issuer, credential en data space."><meta name="twitter:image" content="https://ishare.eu/assets/og/nl-begrippen-642431b9.jpg">
+<meta name="twitter:image:alt" content="Begrippenlijst van iSHARE"><meta name="theme-color" content="#61265E">
+<link rel="icon" href="/ishare-preview/assets/brand/assets/favicon/favicon.ico" sizes="48x48">
+<link rel="icon" href="/ishare-preview/assets/brand/assets/favicon/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/ishare-preview/assets/brand/assets/favicon/apple-touch-icon.png">
+<link rel="manifest" href="/ishare-preview/assets/site.webmanifest">
+<link rel="preload" href="/ishare-preview/assets/fonts/lato-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/ishare-preview/assets/fonts/lato-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/ishare-preview/assets/fonts/montserrat-variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/ishare-preview/assets/fonts/montserrat-variable-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/ishare-preview/assets/css/site.46ab486743.css">
+<script src="/ishare-preview/assets/js/site.0a43c02a4f.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://ishare.eu/#organization","name":"iSHARE Foundation","url":"https://ishare.eu/","description":"iSHARE is a set of agreements that lets partners, software services and AI agents access your data on your terms.","sameAs":["https://www.linkedin.com/company/isharefoundation/","https://www.youtube.com/channel/UCqkg3BorfgAjKISoOuNs25w","https://github.com/iSHAREScheme","https://x.com/ishare_works"],"email":"info@ishare.eu","logo":{"@type":"ImageObject","url":"https://ishare.eu/assets/og/ishare-logo.png"},"address":{"@type":"PostalAddress","streetAddress":"Villapark 7","addressCountry":"NL","postalCode":"3051 BP","addressLocality":"Rotterdam"}},{"@type":"WebSite","@id":"https://ishare.eu/#website","url":"https://ishare.eu/","name":"iSHARE Foundation","publisher":{"@id":"https://ishare.eu/#organization"},"inLanguage":["en","nl"]},{"@type":"WebPage","@id":"https://ishare.eu/nl/begrippen/","url":"https://ishare.eu/nl/begrippen/","name":"Begrippen","inLanguage":"nl","isPartOf":{"@id":"https://ishare.eu/#website"},"description":"Alle iSHARE-begrippen in één duidelijke zin, van datarechthebbende en gedelegeerde toegang tot issuer, credential en data space."},{"@type":"BreadcrumbList","@id":"https://ishare.eu/nl/begrippen/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ishare.eu/nl/"},{"@type":"ListItem","position":2,"name":"Wat is iSHARE?","item":"https://ishare.eu/nl/wat-is-ishare/"},{"@type":"ListItem","position":3,"name":"Begrippen","item":"https://ishare.eu/nl/begrippen/"}]},{"@type":"DefinedTermSet","@id":"https://ishare.eu/nl/begrippen/#terms","name":"Begrippen","url":"https://ishare.eu/nl/begrippen/","inLanguage":"nl","hasDefinedTerm":[{"@type":"DefinedTerm","@id":"https://ishare.eu/nl/begrippen/#accession-agreement","name":"Accession Agreement","description":"Het ene contract dat elke deelnemer bij toetreding tekent, zodat iedereen aan dezelfde Terms of Use gebonden is. Het vervangt een apart contract met elke partner; daarom heet het een multilateraal contract.","url":"https://ishare.eu/nl/begrippen/#accession-agreement","inDefinedTermSet":{"@id":"https://ishare.eu/nl/begrippen/#terms"}},{"@type":"DefinedTerm","@id":"https://ishare.eu/nl/begrippen/#authorisation-registry","name":"Authorisation Registry","description":"Het register van wie welke machtiging heeft gekregen, onder welke licentie, met het bewijs daarvan.","url":"https://ishare.eu/nl/begrippen/#authorisation-registry","inDefinedTermSet":{"@id":"https://ishare.eu/nl/begrippen/#terms"}},{"@type":"DefinedTerm","@id":"https://ishare.eu/nl/begrippen/#cab","name":"CAB","description":"Afkorting van Change Advisory Board: de experts die adviseren over wijzigingen in het framework.","url":"https://ishare.eu/nl/begrippen/#cab","inDefinedTermSet":{"@id":"https://ishare.eu/nl/begrippen/#terms"}},{"@type":"DefinedTerm","@id":"https://ishare.eu/nl/begrippen/#certified-party","name":"Certified Party","description":"Een organisatie die iSHARE heeft beoordeeld en goedgekeurd als issuer van iSHARE-credentials. Zij moet voldoen aan het iSHARE Assessment Framework, de toetsingscriteria van iSHARE: beheer van informatiebeveiliging, bewaarbeleid en privacy, en periodieke audits.","url":"https://ishare.eu/nl/begrippen/#certified-party","inDefinedTermSet":{"@id":"https://ishare.eu/nl/begrippen/#terms"}},{"@type":"DefinedTerm","@id":"https://ishare.eu/nl/begrippen/#change-advisory-board","name":"Change Advisory Board","description":"Juridische, operationele, functionele en technische experts, afgevaardigd door de leden, die adviseren over wijzigingen in het framework. Elke partij kan een Request for Change indienen.","url":"https://ishare.eu/nl/begrippen/#change-advisory-board","inDefinedTermSet":{"@id":"https://ishare.eu/nl/begrippen/#terms"}},{"@type":"DefinedTerm","@id":"https://ishare.eu/nl/begrippen/#common-european-data-space","name":"Common European Data Space","description":"Een van de sectorale data spaces binnen de digitale strategie van de Europese Commissie, in gebieden als gezondheid, landbouw, energie, mobiliteit en openbaar bestuur. iSHARE doet aan meerdere mee.","url":"https://ishare.eu/nl/begrippen/#common-european-data-space","inDefinedTermSet":{"@id":"https://ishare.eu/nl/begrippen/#terms"}},{"@type":"DefinedTerm","@id":"https://ishare.eu/nl/begrippen/#council-of-participants","name":"Council of Participants","description":"De groep leden, zoals data spaces, gecertificeerde issuers en implementatiepartners, die vanaf de dag van toetreding meepraat over de ontwikkeling van het framework.","url":"https://ishare.eu/nl/begrippen/#council-of-participants","inDefinedTermSet":{"@id":"https://ishare.eu/nl/begrippen/#terms"}},{"@type":"DefinedTerm","@id":"https://ishare.eu/nl/begrippen/#credential","name":"Credential","description":"Een digitaal bewijs van een feit over een partij, zoals wie zij is of wat zij mag.","url":"https://ishare.eu/nl/begrippen/#credential","inDefinedTermSet":{"@id":"https://ishare.eu/nl/begrippen/#terms"}},{"@type":"DefinedTerm","@id":"https://ishare.eu/nl/begrippen/#ctt","name":"CTT (Conformance Testing Tool)","description":"Een geautomatiseerde controle of uw systeem de technische regels volgt. Het halen van de conformiteitstest is een van de eisen om toe te treden.","url":"https://ishare.eu/nl/begrippen/#ctt","inDefinedTermSet":{"@id":"https://ishare.eu/nl/begrippen/#terms"}},{"@type":"DefinedTerm","@id":"https://ishare.eu/nl/begrippen/#data-act","name":"Data Act","description":"Een Europese wet over hoe data toegankelijk wordt gemaakt en gedeeld. iSHARE wil helpen de principes van de wet toe te passen: datarechthebbenden delegeren toegang onder juridisch bindende licenties en houden de controle.","url":"https://ishare.eu/nl/begrippen/#data-act","inDefinedTermSet":{"@id":"https://ishare.eu/nl/begrippen/#terms"}},{"@type":"DefinedTerm","@id":"https://ishare.eu/nl/begrippen/#data-rights-credential","name":"Data rights credential","description":"Draagt wat een datarechthebbende heeft gedelegeerd, samen met de bijbehorende gebruikslicentie.","url":"https://ishare.eu/nl/begrippen/#data-rights-credential","inDefinedTermSet":{"@id":"https://ishare.eu/nl/begrippen/#terms"}},{"@type":"DefinedTerm","@id":"https://ishare.eu/nl/begrippen/#data-space","name":"Data space","description":"Een groep organisaties die gezamenlijke regels en techniek afspreken om data te delen voor een gezamenlijk doel. Data spaces die iSHARE gebruiken, zijn gebouwd op het Trust Framework plus de regels van hun eigen sector.","url":"https://ishare.eu/nl/begrippen/#data-space","inDefinedTermSet":{"@id":"https://ishare.eu/nl/begrippen/#terms"}},{"@type":"DefinedTerm","@id":"https://ishare.eu/nl/begrippen/#data-space-authority","name":"Data Space Authority","description":"De organisatie die een data space leidt en het Data Space-lidmaatschap van iSHARE heeft. Het lidmaatschap is bedoeld voor een consortium of groep organisaties die een data space wil starten of laten groeien.","url":"https://ishare.eu/nl/begrippen/#data-space-authority","inDefinedTermSet":{"@id":"https://ishare.eu/nl/begrippen/#terms"}},{"@type":"DefinedTerm","@id":"https://ishare.eu/nl/begrippen/#data-space-participant-credential","name":"Data space participant credential","description":"Toont dat een partij is toegelaten tot een data space.","url":"https://ishare.eu/nl/begrippen/#data-space-participant-credential","inDefinedTermSet":{"@id":"https://ishare.eu/nl/begrippen/#terms"}},{"@type":"DefinedTerm","@id":"https://ishare.eu/nl/begrippen/#data-sharing","name":"Datadelen","description":"Een organisatie laat een andere organisatie een deel van haar data gebruiken, voor een afgesproken doel.","url":"https://ishare.eu/nl/begrippen/#data-sharing","inDefinedTermSet":{"@id":"https://ishare.eu/nl/begrippen/#terms"}},{"@type":"DefinedTerm","@id":"https://ishare.eu/nl/begrippen/#data-provider","name":"Dataleverancier","description":"Een andere naam voor de service provider: het systeem dat de data bewaart en elk verzoek controleert voordat het antwoordt (data provider).","url":"https://ishare.eu/nl/begrippen/#data-provider","inDefinedTermSet":{"@id":"https://ishare.eu/nl/begrippen/#terms"}},{"@type":"DefinedTerm","@id":"https://ishare.eu/nl/begrippen/#data-rights-holder","name":"Datarechthebbende","description":"De organisatie of persoon die mag beslissen wie een bepaald stuk data mag gebruiken. In de documentatie van het framework heet deze rol \"Entitled Party\".","url":"https://ishare.eu/nl/begrippen/#data-rights-holder","inDefinedTermSet":{"@id":"https://ishare.eu/nl/begrippen/#terms"}},{"@type":"DefinedTerm","@id":"https://ishare.eu/nl/begrippen/#data-sovereignty","name":"Datasoevereiniteit","description":"De controle houden over uw eigen data: u bepaalt wie ze mag gebruiken, waarvoor en onder welke voorwaarden.","url":"https://ishare.eu/nl/begrippen/#data-sovereignty","inDefinedTermSet":{"@id":"https://ishare.eu/nl/begrippen/#terms"}},{"@type":"DefinedTerm","@id":"https://ishare.eu/nl/begrippen/#dataspace-protocol","name":"Dataspace Protocol (IDSA)","description":"Een standaard voor hoe connectoren aanbod vinden, een contract afspreken en data overdragen. iSHARE voegt toe wie de partijen zijn en welke rechten zijn gedelegeerd; beide werken samen.","url":"https://ishare.eu/nl/begrippen/#dataspace-protocol","inDefinedTermSet":{"@id":"https://ishare.eu/nl/begrippen/#terms"}},{"@type":"DefinedTerm","@id":"https://ishare.eu/nl/begrippen/#dcp","name":"DCP (Decentralized Claims Protocol)","description":"Een standaard voor hoe systemen credentials aan elkaar uitgeven, bewaren en tonen. De endpoints van iSHARE volgen DCP 1.0.","url":"https://ishare.eu/nl/begrippen/#dcp","inDefinedTermSet":{"@id":"https://ishare.eu/nl/begrippen/#terms"}},{"@type":"DefinedTerm","@id":"https://ishare.eu/nl/begrippen/#delegation","name":"Delegatie (machtiging)","description":"Een ander, zoals een partner, een dienst of een AI-agent, toestemming geven om bepaalde data voor u op te halen, onder uw voorwaarden (delegation).","url":"https://ishare.eu/nl/begrippen/#delegation","inDefinedTermSet":{"@id":"https://ishare.eu/nl/begrippen/#terms"}},{"@type":"DefinedTerm","@id":"https://ishare.eu/nl/begrippen/#dsa","name":"DSA","description":"Afkorting van Data Space Authority: de organisatie die een data space leidt.","url":"https://ishare.eu/nl/begrippen/#dsa","inDefinedTermSet":{"@id":"https://ishare.eu/nl/begrippen/#terms"}},{"@type":"DefinedTerm","@id":"https://ishare.eu/nl/begrippen/#dssc","name":"DSSC (Data Spaces Support Centre)","description":"Het door de Europese Commissie gefinancierde centrum dat data space-initiatieven begeleiding, tools en een gedeelde woordenschat biedt. iSHARE is partner in het consortium, en de twee registers van iSHARE maken deel uit van de Toolbox.","url":"https://ishare.eu/nl/begrippen/#dssc","inDefinedTermSet":{"@id":"https://ishare.eu/nl/begrippen/#terms"}},{"@type":"DefinedTerm","@id":"https://ishare.eu/nl/begrippen/#eherkenning","name":"eHerkenning","description":"Een Nederlands middel voor elektronische identificatie waarmee personen namens een organisatie inloggen. iSHARE accepteert het als erkende manier om personen te identificeren.","url":"https://ishare.eu/nl/begrippen/#eherkenning","inDefinedTermSet":{"@id":"https://ishare.eu/nl/begrippen/#terms"}},{"@type":"DefinedTerm","@id":"https://ishare.eu/nl/begrippen/#eidas","name":"eIDAS","description":"De EU-regels voor wettelijk erkende elektronische identiteit, zegels en handtekeningen. iSHARE bouwt erop voort: organisaties identificeren zich met een eIDAS-gekwalificeerd certificaat (een elektronisch zegel) of via een gecertificeerde identity provider.","url":"https://ishare.eu/nl/begrippen/#eidas","inDefinedTermSet":{"@id":"https://ishare.eu/nl/begrippen/#terms"}},{"@type":"DefinedTerm","@id":"https://ishare.eu/nl/begrippen/#eudi-wallet","name":"EUDI-wallet","description":"De Europese Digital Identity Wallet: een digitale portemonnee waarin personen en organisaties hun credentials bewaren en tonen. iSHARE-credentials zijn gemaakt om uit te wisselen met de protocollen die deze wallets gebruiken.","url":"https://ishare.eu/nl/begrippen/#eudi-wallet","inDefinedTermSet":{"@id":"https://ishare.eu/nl/begrippen/#terms"}},{"@type":"DefinedTerm","@id":"https://ishare.eu/nl/begrippen/#framework-compliance-credential","name":"Framework compliance credential","description":"Toont dat een partij voldoet aan het iSHARE Trust Framework.","url":"https://ishare.eu/nl/begrippen/#framework-compliance-credential","inDefinedTermSet":{"@id":"https://ishare.eu/nl/begrippen/#terms"}},{"@type":"DefinedTerm","@id":"https://ishare.eu/nl/begrippen/#gaia-x","name":"Gaia-X","description":"Een set regels voor betrouwbare cloud- en datadiensten, aangetoond met labels. iSHARE voegt vertrouwen toe in de partijen die data uitwisselen en in hun datarechten.","url":"https://ishare.eu/nl/begrippen/#gaia-x","inDefinedTermSet":{"@id":"https://ishare.eu/nl/begrippen/#terms"}},{"@type":"DefinedTerm","@id":"https://ishare.eu/nl/begrippen/#delegated-access","name":"Gedelegeerde toegang","description":"Een andere partij namens u uw data laten ophalen, terwijl u de controle houdt. De machtiging wordt bij elk verzoek gecontroleerd en gaat altijd vergezeld van een licentie (delegated access).","url":"https://ishare.eu/nl/begrippen/#delegated-access","inDefinedTermSet":{"@id":"https://ishare.eu/nl/begrippen/#terms"}},{"@type":"DefinedTerm","@id":"https://ishare.eu/nl/begrippen/#hub","name":"Hub","description":"Een bestaande industriehub, incubator, accelerator of techcommunity die een iSHARE Hub wordt om iSHARE bij haar leden te introduceren.","url":"https://ishare.eu/nl/begrippen/#hub","inDefinedTermSet":{"@id":"https://ishare.eu/nl/begrippen/#terms"}},{"@type":"DefinedTerm","@id":"https://ishare.eu/nl/begrippen/#identity-provider","name":"Identity provider","description":"Een dienst die bevestigt wie een persoon is wanneer een persoon, en niet een systeem, om data vraagt.","url":"https://ishare.eu/nl/begrippen/#identity-provider","inDefinedTermSet":{"@id":"https://ishare.eu/nl/begrippen/#terms"}},{"@type":"DefinedTerm","@id":"https://ishare.eu/nl/begrippen/#issuer","name":"Issuer","description":"Een organisatie die digitale bewijzen uitgeeft, credentials genoemd, die anderen kunnen controleren. De iSHARE Foundation certificeert issuers; commerciële partijen doen meestal de uitgifte.","url":"https://ishare.eu/nl/begrippen/#issuer","inDefinedTermSet":{"@id":"https://ishare.eu/nl/begrippen/#terms"}},{"@type":"DefinedTerm","@id":"https://ishare.eu/nl/begrippen/#legal-credential","name":"Legal credential","description":"Bewijst dat een partij de iSHARE Accession Agreement heeft getekend en aan de Terms of Use gebonden is. Het kan ook voor andere juridische contracten dienen.","url":"https://ishare.eu/nl/begrippen/#legal-credential","inDefinedTermSet":{"@id":"https://ishare.eu/nl/begrippen/#terms"}},{"@type":"DefinedTerm","@id":"https://ishare.eu/nl/begrippen/#licence","name":"Licentie","description":"De afspraken die bij een machtiging horen: wat de ontvangende partij met de data mag doen, voor welk doel en onder welke voorwaarden. iSHARE-licenties (licences) zijn juridisch bindend voor alle deelnemers.","url":"https://ishare.eu/nl/begrippen/#licence","inDefinedTermSet":{"@id":"https://ishare.eu/nl/begrippen/#terms"}},{"@type":"DefinedTerm","@id":"https://ishare.eu/nl/begrippen/#mission-partner","name":"Mission Partner","description":"Een organisatie die de missie van iSHARE steunt, bijvoorbeeld met financiering, belangenbehartiging of kennisdeling, zonder zelf een data space te beheren of gecertificeerde diensten aan te bieden.","url":"https://ishare.eu/nl/begrippen/#mission-partner","inDefinedTermSet":{"@id":"https://ishare.eu/nl/begrippen/#terms"}},{"@type":"DefinedTerm","@id":"https://ishare.eu/nl/begrippen/#odrl","name":"ODRL","description":"Een manier om gebruiksvoorwaarden zo op te schrijven dat computers ze kunnen lezen. iSHARE-licenties geven zulke voorwaarden juridische kracht.","url":"https://ishare.eu/nl/begrippen/#odrl","inDefinedTermSet":{"@id":"https://ishare.eu/nl/begrippen/#terms"}},{"@type":"DefinedTerm","@id":"https://ishare.eu/nl/begrippen/#participant-registry","name":"Participant Registry","description":"Het register dat deelnemers toelaat en bijhoudt wie erbij hoort, zodat iedereen kan nagaan of een partij is toegelaten.","url":"https://ishare.eu/nl/begrippen/#participant-registry","inDefinedTermSet":{"@id":"https://ishare.eu/nl/begrippen/#terms"}},{"@type":"DefinedTerm","@id":"https://ishare.eu/nl/begrippen/#party-credential","name":"Party credential","description":"Bewijst wie een organisatie is, voortbouwend op een identiteit die zij al heeft.","url":"https://ishare.eu/nl/begrippen/#party-credential","inDefinedTermSet":{"@id":"https://ishare.eu/nl/begrippen/#terms"}},{"@type":"DefinedTerm","@id":"https://ishare.eu/nl/begrippen/#party-identifier","name":"Party identifier","description":"De unieke identificatie waaronder een organisatie bij iSHARE bekend is. U hebt een geldige nodig om toe te treden.","url":"https://ishare.eu/nl/begrippen/#party-identifier","inDefinedTermSet":{"@id":"https://ishare.eu/nl/begrippen/#terms"}},{"@type":"DefinedTerm","@id":"https://ishare.eu/nl/begrippen/#scheme-owner","name":"Scheme Owner (stelseleigenaar)","description":"De iSHARE Foundation in haar rol als beheerder van het regelwerk: zij onderhoudt het framework en laat Certified Parties toe.","url":"https://ishare.eu/nl/begrippen/#scheme-owner","inDefinedTermSet":{"@id":"https://ishare.eu/nl/begrippen/#terms"}},{"@type":"DefinedTerm","@id":"https://ishare.eu/nl/begrippen/#service-consumer","name":"Service consumer","description":"De partij die data of een dienst vraagt voor een bepaald doel. Dat kan een persoon, een systeem of een AI-agent zijn die namens een organisatie handelt.","url":"https://ishare.eu/nl/begrippen/#service-consumer","inDefinedTermSet":{"@id":"https://ishare.eu/nl/begrippen/#terms"}},{"@type":"DefinedTerm","@id":"https://ishare.eu/nl/begrippen/#service-provider","name":"Service provider","description":"De partij die data of een dienst aanbiedt en verzoeken beantwoordt. Software- en platformbedrijven nemen deze rol vaak op zich.","url":"https://ishare.eu/nl/begrippen/#service-provider","inDefinedTermSet":{"@id":"https://ishare.eu/nl/begrippen/#terms"}},{"@type":"DefinedTerm","@id":"https://ishare.eu/nl/begrippen/#trust-framework","name":"Trust framework","description":"Het iSHARE Trust Framework is een gedeelde set juridische, operationele, functionele en technische afspraken waarmee organisaties die elkaar niet kennen toch data kunnen delen en op elkaars identiteit en rechten kunnen vertrouwen. Het is open en wordt onderhouden door de iSHARE Foundation.","url":"https://ishare.eu/nl/begrippen/#trust-framework","inDefinedTermSet":{"@id":"https://ishare.eu/nl/begrippen/#terms"}},{"@type":"DefinedTerm","@id":"https://ishare.eu/nl/begrippen/#trusted-list","name":"Trusted list","description":"De openbare lijst van gecertificeerde issuers, zodat iedereen kan nagaan of een issuer is goedgekeurd.","url":"https://ishare.eu/nl/begrippen/#trusted-list","inDefinedTermSet":{"@id":"https://ishare.eu/nl/begrippen/#terms"}},{"@type":"DefinedTerm","@id":"https://ishare.eu/nl/begrippen/#verifiable-credential","name":"Verifiable Credential","description":"Een digitaal bewijs waarvan iedereen de echtheid kan controleren zonder telkens de issuer te raadplegen. iSHARE-credentials volgen daarvoor de W3C-standaard.","url":"https://ishare.eu/nl/begrippen/#verifiable-credential","inDefinedTermSet":{"@id":"https://ishare.eu/nl/begrippen/#terms"}}]}]}</script></head>
+<body class="is-page">
+<!-- Google Tag Manager (noscript) -->
+<!-- End Google Tag Manager (noscript) --><a class="skip" href="#main">Naar de inhoud</a>
+
+<header class="site-header" data-header>
+  <div class="wrap header-inner">
+    <a class="brand" href="/ishare-preview/nl/" aria-label="iSHARE Home"><picture><source media="(min-width: 1024px) and (max-width: 1199.98px)" srcset="/ishare-preview/assets/brand/assets/logo/ishare-logomark-color.svg" width="56" height="60"><img class="brand-logo" src="/ishare-preview/assets/brand/assets/logo/ishare-logo-horizontal-color.svg" alt="iSHARE" width="199" height="68" decoding="async" loading="eager"></picture>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-menu-toggle>
+      <span class="menu-toggle-bars" aria-hidden="true"></span><span class="sr">Menu</span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Hoofdmenu" data-nav>
+      <ul class="nav-list">
+        <li class="nav-item has-sub">
+          <div class="nav-row">
+            <a class="nav-link is-current" href="/ishare-preview/nl/wat-is-ishare/" aria-current="true">Wat is iSHARE?</a>
+            <button class="sub-toggle" type="button" aria-expanded="false" aria-label="Wat is iSHARE? submenu" aria-controls="sub-1" data-sub-toggle>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+          </div>
+          <div class="sub sub-wide" id="sub-1">
+            <ul class="sub-list">
+              <li><a href="/ishare-preview/nl/wat-is-ishare/"><span class="sub-label">iSHARE in het kort</span><span class="sub-text">Wat iSHARE is en hoe een verzoek verloopt.</span></a></li>
+              <li><a href="/ishare-preview/nl/over-ons/gedelegeerde-toegang/"><span class="sub-label">Zo werkt gedelegeerde toegang</span><span class="sub-text">Hoe u bepaalt wie uw data mag gebruiken, en waarvoor.</span></a></li>
+              <li><a href="/ishare-preview/nl/over-ons/framework/"><span class="sub-label">Het Trust Framework</span><span class="sub-text">De afspraken, rollen en controles achter iSHARE.</span></a></li>
+              <li><a href="/ishare-preview/nl/toepassingen/"><span class="sub-label">Toepassingen</span><span class="sub-text">Voorbeelden uit de data spaces en projecten die iSHARE gebruiken.</span></a></li>
+              <li><a href="/ishare-preview/nl/over-ons/standaarden/"><span class="sub-label">iSHARE en andere standaarden</span><span class="sub-text">Hoe iSHARE zich verhoudt tot IDSA, Gaia-X, eIDAS en andere.</span></a></li>
+              <li><a href="/ishare-preview/nl/begrippen/" aria-current="page"><span class="sub-label">Begrippen</span><span class="sub-text">De begrippen op deze site, elk in één zin.</span></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="nav-item has-sub">
+          <div class="nav-row">
+            <a class="nav-link" href="/ishare-preview/nl/voor/">Vind uw rol</a>
+            <button class="sub-toggle" type="button" aria-expanded="false" aria-label="Vind uw rol submenu" aria-controls="sub-2" data-sub-toggle>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+          </div>
+          <div class="sub sub-wide" id="sub-2">
+            <ul class="sub-list">
+              <li><a href="/ishare-preview/nl/voor/datarechthebbenden/"><span class="sub-label">Organisaties die data delen</span><span class="sub-text">Voor organisaties met data waar anderen om vragen: wat u doet en waar u begint.</span></a></li>
+              <li><a href="/ishare-preview/nl/voor/data-spaces/"><span class="sub-label">Data space-initiatieven</span><span class="sub-text">Wat een data space-initiatief krijgt, zelf doet en betaalt.</span></a></li>
+              <li><a href="/ishare-preview/nl/voor/dienstverleners/"><span class="sub-label">Dienstverleners en softwareleveranciers</span><span class="sub-text">Welke rol uw product speelt, en de stappen naar livegang.</span></a></li>
+              <li><a href="/ishare-preview/nl/lidmaatschap/certified-party-dutch/"><span class="sub-label">Issuers</span><span class="sub-text">Word Certified Party en geef iSHARE-credentials uit.</span></a></li>
+              <li><a href="/ishare-preview/nl/voor/overheden/"><span class="sub-label">Overheden</span><span class="sub-text">Europese regels, publieke data spaces en wie iSHARE bestuurt.</span></a></li>
+              <li><a href="/ishare-preview/nl/voor/ontwikkelaars/"><span class="sub-label">Ontwikkelaars</span><span class="sub-text">Rollen, het verloop van een verzoek, de specificaties en de testomgeving.</span></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="nav-item has-sub">
+          <div class="nav-row">
+            <a class="nav-link" href="/ishare-preview/nl/ecosysteem/">Ecosysteem</a>
+            <button class="sub-toggle" type="button" aria-expanded="false" aria-label="Ecosysteem submenu" aria-controls="sub-3" data-sub-toggle>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+          </div>
+          <div class="sub" id="sub-3">
+            <ul class="sub-list">
+              <li><a href="/ishare-preview/nl/ecosysteem/data-spaces/"><span class="sub-label">Data spaces</span><span class="sub-text">De data spaces en projecten die iSHARE gebruiken.</span></a></li>
+              <li><a href="/ishare-preview/nl/ecosysteem/partnerschappen/"><span class="sub-label">Samenwerkingen en partners</span><span class="sub-text">De organisaties waarmee iSHARE samenwerkt.</span></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="nav-item has-sub sub-end">
+          <div class="nav-row">
+            <a class="nav-link" href="/ishare-preview/nl/lidmaatschap/">Deelnemen</a>
+            <button class="sub-toggle" type="button" aria-expanded="false" aria-label="Deelnemen submenu" aria-controls="sub-4" data-sub-toggle>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+          </div>
+          <div class="sub sub-wide" id="sub-4">
+            <ul class="sub-list">
+              <li><a href="/ishare-preview/nl/lidmaatschap/"><span class="sub-label">Lidmaatschappen en tarieven</span><span class="sub-text">Welk lidmaatschap bij u past, en wat het kost.</span></a></li>
+              <li><a href="/ishare-preview/nl/lidmaatschap/certified-party-dutch/"><span class="sub-label">Certified Party-lidmaatschap</span><span class="sub-text">Stappen, eisen en tarieven voor issuers.</span></a></li>
+              <li><a href="/ishare-preview/nl/lidmaatschap/data-space-dutch/"><span class="sub-label">Data Space-lidmaatschap</span><span class="sub-text">Het jaartarief, de stappen en het formulier voor een Data Space Authority.</span></a></li>
+              <li><a href="/ishare-preview/nl/lidmaatschap/hub-dutch/"><span class="sub-label">Hub-lidmaatschap</span><span class="sub-text">Voor industriehubs, incubators en techcommunity&#39;s.</span></a></li>
+              <li><a href="/ishare-preview/nl/lidmaatschap/mission-partner-dutch/"><span class="sub-label">Mission Partner-lidmaatschap</span><span class="sub-text">Voor organisaties die iSHARE steunen zonder data space en zonder credentials uit te geven.</span></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="nav-item has-sub sub-end">
+          <div class="nav-row">
+            <a class="nav-link" href="/ishare-preview/nl/kennisbank/">Kennis</a>
+            <button class="sub-toggle" type="button" aria-expanded="false" aria-label="Kennis submenu" aria-controls="sub-5" data-sub-toggle>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+          </div>
+          <div class="sub sub-wide" id="sub-5">
+            <ul class="sub-list">
+              <li><a href="/ishare-preview/nl/kennisbank/"><span class="sub-label">Kennisbank</span><span class="sub-text">Handleidingen, sjablonen en documentatie.</span></a></li>
+              <li><a href="/ishare-preview/nl/kennisbank/cookbook-dutch/"><span class="sub-label">Cookbook</span><span class="sub-text">Een data space bouwen, uitgelegd zonder vakjargon.</span></a></li>
+              <li><a href="https://dev.ishare.eu/"><span class="sub-label">Developer Portal<span class="ext" aria-hidden="true">↗</span><span class="sr"> (andere website)</span></span><span class="sub-text">Specificaties, testomgeving en code (Engelstalig).</span></a></li>
+              <li><a href="https://docs.ishare.eu/"><span class="sub-label">Framework-documentatie<span class="ext" aria-hidden="true">↗</span><span class="sr"> (andere website)</span></span><span class="sub-text">De documentatiehub voor het stelsel en de tools (Engelstalig).</span></a></li>
+              <li><a href="https://licenses.ishare.eu/"><span class="sub-label">Licenties<span class="ext" aria-hidden="true">↗</span><span class="sr"> (andere website)</span></span><span class="sub-text">Standaardlicenties voor de voorwaarden van datagebruik.</span></a></li>
+              <li><a href="/ishare-preview/nl/media/nieuws/"><span class="sub-label">Nieuws</span><span class="sub-text">Berichten van iSHARE en partners.</span></a></li>
+              <li><a href="/ishare-preview/nl/evenementen/"><span class="sub-label">Evenementen</span><span class="sub-text">Webinars en congressen waar iSHARE spreekt of aanwezig is.</span></a></li>
+              <li><a href="/ishare-preview/nl/media/videos/"><span class="sub-label">Video&#39;s</span><span class="sub-text">Korte uitlegvideo&#39;s en opgenomen presentaties.</span></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="nav-item has-sub sub-end">
+          <div class="nav-row">
+            <a class="nav-link" href="/ishare-preview/nl/over-ons/">Over ons</a>
+            <button class="sub-toggle" type="button" aria-expanded="false" aria-label="Over ons submenu" aria-controls="sub-6" data-sub-toggle>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+          </div>
+          <div class="sub sub-wide" id="sub-6">
+            <ul class="sub-list">
+              <li><a href="/ishare-preview/nl/over-ons/foundation/"><span class="sub-label">Onze stichting</span><span class="sub-text">Wie we zijn en hoe iSHARE wordt bestuurd.</span></a></li>
+              <li><a href="/ishare-preview/nl/over-ons/foundation/manifest/"><span class="sub-label">Manifest</span><span class="sub-text">Waar de stichting voor staat.</span></a></li>
+              <li><a href="/ishare-preview/nl/over-ons/careers/"><span class="sub-label">Werken bij</span><span class="sub-text">Vacatures en open sollicitaties.</span></a></li>
+              <li><a href="/ishare-preview/nl/pers/"><span class="sub-label">Pers</span><span class="sub-text">iSHARE in één alinea, kerngegevens en perscontact.</span></a></li>
+              <li><a href="/ishare-preview/nl/contact/"><span class="sub-label">Contact</span><span class="sub-text">Mail, telefoon, het contactformulier en de supportdesk.</span></a></li>
+            </ul>
+          </div>
+        </li>
+      </ul>
+      <div class="nav-actions">
+        <a class="lang" href="/ishare-preview/glossary/" hreflang="en" lang="en" title="English" aria-label="EN: English">EN</a><a class="btn btn-sm" href="/ishare-preview/nl/contact/">Contact</a>      </div>
+    </nav><button class="search-toggle" type="button" aria-haspopup="dialog" aria-controls="site-search" data-search-open hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span class="sr">Zoeken</span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+<nav class="crumbs" aria-label="Kruimelpad">
+  <div class="wrap"><ol><li><a href="/ishare-preview/nl/">Home</a></li><li><a href="/ishare-preview/nl/wat-is-ishare/">Wat is iSHARE?</a></li><li><span aria-current="page">Begrippen</span></li></ol></div>
+</nav>
+  <section class="hero hero-plain has-aside">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div class="hero-text">
+          <h1>Begrippenlijst <span class="accent">van iSHARE</span></h1><div class="lead"><p>Alle begrippen die op deze site voorkomen, in één duidelijke zin uitgelegd, met een link naar de pagina met de beste uitleg.</p></div>        </div><div class="hero-aside"><div class="gl-tool"><div class="glossary-filter" data-glossary-filter hidden>
+    <label for="glossary-filter">Begrippen filteren</label>
+    <input id="glossary-filter" type="search" autocomplete="off" spellcheck="false" aria-describedby="glossary-count">
+    <p class="glossary-count" id="glossary-count" role="status"></p>
+  </div>
+  <nav class="glossary-index" aria-label="Begrippen per letter">
+    <ul><li><a href="#letter-a">A</a></li><li><a href="#letter-c">C</a></li><li><a href="#letter-d">D</a></li><li><a href="#letter-e">E</a></li><li><a href="#letter-f">F</a></li><li><a href="#letter-g">G</a></li><li><a href="#letter-h">H</a></li><li><a href="#letter-i">I</a></li><li><a href="#letter-l">L</a></li><li><a href="#letter-m">M</a></li><li><a href="#letter-o">O</a></li><li><a href="#letter-p">P</a></li><li><a href="#letter-s">S</a></li><li><a href="#letter-t">T</a></li><li><a href="#letter-v">V</a></li></ul>
+  </nav>
+</div>
+</div>      </div>
+    </div>
+  </section>  <section class="section layout-stack">    <div class="wrap">
+      <div class="plain">
+      <div class="stack"><div class="glossary" data-glossary data-count-text="{n} begrippen getoond" data-count-one="1 begrip getoond">
+  <section class="glossary-group" aria-labelledby="letter-a" data-glossary-group>
+    <h2 class="glossary-letter" id="letter-a">A</h2>
+    <dl class="glossary-list">
+      <div class="glossary-item" id="accession-agreement" data-glossary-item>
+        <dt>Accession Agreement</dt>
+        <dd><div class="prose"><p>Het ene contract dat elke deelnemer bij toetreding tekent, zodat iedereen aan dezelfde Terms of Use gebonden is. Het vervangt een apart contract met elke partner; daarom heet het een multilateraal contract.</p></div><a class="link-arrow" href="/ishare-preview/nl/over-ons/gedelegeerde-toegang/">Lees meer: Zo werkt gedelegeerde toegang<span class="sr"> (Accession Agreement)</span></a></dd>
+      </div>
+      <div class="glossary-item" id="authorisation-registry" data-glossary-item>
+        <dt>Authorisation Registry</dt>
+        <dd><div class="prose"><p>Het register van wie welke machtiging heeft gekregen, onder welke licentie, met het bewijs daarvan.</p></div><a class="link-arrow" href="/ishare-preview/nl/over-ons/gedelegeerde-toegang/">Lees meer: Zo werkt gedelegeerde toegang<span class="sr"> (Authorisation Registry)</span></a></dd>
+      </div>
+    </dl>
+  </section>
+  <section class="glossary-group" aria-labelledby="letter-c" data-glossary-group>
+    <h2 class="glossary-letter" id="letter-c">C</h2>
+    <dl class="glossary-list">
+      <div class="glossary-item" id="cab" data-glossary-item>
+        <dt>CAB</dt>
+        <dd><div class="prose"><p>Afkorting van Change Advisory Board: de experts die adviseren over wijzigingen in het framework.</p></div><a class="link-arrow" href="/ishare-preview/nl/over-ons/foundation/">Lees meer: Onze stichting<span class="sr"> (CAB)</span></a></dd>
+      </div>
+      <div class="glossary-item" id="certified-party" data-glossary-item>
+        <dt>Certified Party</dt>
+        <dd><div class="prose"><p>Een organisatie die iSHARE heeft beoordeeld en goedgekeurd als issuer van iSHARE-credentials. Zij moet voldoen aan het iSHARE Assessment Framework, de toetsingscriteria van iSHARE: beheer van informatiebeveiliging, bewaarbeleid en privacy, en periodieke audits.</p></div><a class="link-arrow" href="/ishare-preview/nl/lidmaatschap/certified-party-dutch/">Lees meer: Word Certified Party<span class="sr"> (Certified Party)</span></a></dd>
+      </div>
+      <div class="glossary-item" id="change-advisory-board" data-glossary-item>
+        <dt>Change Advisory Board</dt>
+        <dd><div class="prose"><p>Juridische, operationele, functionele en technische experts, afgevaardigd door de leden, die adviseren over wijzigingen in het framework. Elke partij kan een Request for Change indienen.</p></div><a class="link-arrow" href="/ishare-preview/nl/over-ons/foundation/">Lees meer: Onze stichting<span class="sr"> (Change Advisory Board)</span></a></dd>
+      </div>
+      <div class="glossary-item" id="common-european-data-space" data-glossary-item>
+        <dt>Common European Data Space</dt>
+        <dd><div class="prose"><p>Een van de sectorale data spaces binnen de digitale strategie van de Europese Commissie, in gebieden als gezondheid, landbouw, energie, mobiliteit en openbaar bestuur. iSHARE doet aan meerdere mee.</p></div><a class="link-arrow" href="/ishare-preview/nl/ecosysteem/data-spaces/">Lees meer: Data spaces<span class="sr"> (Common European Data Space)</span></a></dd>
+      </div>
+      <div class="glossary-item" id="council-of-participants" data-glossary-item>
+        <dt>Council of Participants</dt>
+        <dd><div class="prose"><p>De groep leden, zoals data spaces, gecertificeerde issuers en implementatiepartners, die vanaf de dag van toetreding meepraat over de ontwikkeling van het framework.</p></div><a class="link-arrow" href="/ishare-preview/nl/over-ons/foundation/">Lees meer: Onze stichting<span class="sr"> (Council of Participants)</span></a></dd>
+      </div>
+      <div class="glossary-item" id="credential" data-glossary-item>
+        <dt>Credential</dt>
+        <dd><div class="prose"><p>Een digitaal bewijs van een feit over een partij, zoals wie zij is of wat zij mag.</p></div><a class="link-arrow" href="/ishare-preview/nl/lidmaatschap/certified-party-dutch/">Lees meer: Word Certified Party<span class="sr"> (Credential)</span></a></dd>
+      </div>
+      <div class="glossary-item" id="ctt" data-glossary-item>
+        <dt>CTT (Conformance Testing Tool)</dt>
+        <dd><div class="prose"><p>Een geautomatiseerde controle of uw systeem de technische regels volgt. Het halen van de conformiteitstest is een van de eisen om toe te treden.</p></div><a class="link-arrow" href="/ishare-preview/nl/voor/ontwikkelaars/">Lees meer: Voor ontwikkelaars en architecten<span class="sr"> (CTT (Conformance Testing Tool))</span></a></dd>
+      </div>
+    </dl>
+  </section>
+  <section class="glossary-group" aria-labelledby="letter-d" data-glossary-group>
+    <h2 class="glossary-letter" id="letter-d">D</h2>
+    <dl class="glossary-list">
+      <div class="glossary-item" id="data-act" data-glossary-item>
+        <dt>Data Act</dt>
+        <dd><div class="prose"><p>Een Europese wet over hoe data toegankelijk wordt gemaakt en gedeeld. iSHARE wil helpen de principes van de wet toe te passen: datarechthebbenden delegeren toegang onder juridisch bindende licenties en houden de controle.</p></div><a class="link-arrow" href="/ishare-preview/nl/voor/overheden/">Lees meer: Voor overheden<span class="sr"> (Data Act)</span></a></dd>
+      </div>
+      <div class="glossary-item" id="data-rights-credential" data-glossary-item>
+        <dt>Data rights credential</dt>
+        <dd><div class="prose"><p>Draagt wat een datarechthebbende heeft gedelegeerd, samen met de bijbehorende gebruikslicentie.</p></div><a class="link-arrow" href="/ishare-preview/nl/lidmaatschap/certified-party-dutch/">Lees meer: Word Certified Party<span class="sr"> (Data rights credential)</span></a></dd>
+      </div>
+      <div class="glossary-item" id="data-space" data-glossary-item>
+        <dt>Data space</dt>
+        <dd><div class="prose"><p>Een groep organisaties die gezamenlijke regels en techniek afspreken om data te delen voor een gezamenlijk doel. Data spaces die iSHARE gebruiken, zijn gebouwd op het Trust Framework plus de regels van hun eigen sector.</p></div><a class="link-arrow" href="/ishare-preview/nl/ecosysteem/data-spaces/">Lees meer: Data spaces<span class="sr"> (Data space)</span></a></dd>
+      </div>
+      <div class="glossary-item" id="data-space-authority" data-glossary-item>
+        <dt>Data Space Authority</dt>
+        <dd><div class="prose"><p>De organisatie die een data space leidt en het Data Space-lidmaatschap van iSHARE heeft. Het lidmaatschap is bedoeld voor een consortium of groep organisaties die een data space wil starten of laten groeien.</p></div><a class="link-arrow" href="/ishare-preview/nl/lidmaatschap/data-space-dutch/">Lees meer: Data Space-lidmaatschap<span class="sr"> (Data Space Authority)</span></a></dd>
+      </div>
+      <div class="glossary-item" id="data-space-participant-credential" data-glossary-item>
+        <dt>Data space participant credential</dt>
+        <dd><div class="prose"><p>Toont dat een partij is toegelaten tot een data space.</p></div><a class="link-arrow" href="/ishare-preview/nl/lidmaatschap/certified-party-dutch/">Lees meer: Word Certified Party<span class="sr"> (Data space participant credential)</span></a></dd>
+      </div>
+      <div class="glossary-item" id="data-sharing" data-glossary-item>
+        <dt>Datadelen</dt>
+        <dd><div class="prose"><p>Een organisatie laat een andere organisatie een deel van haar data gebruiken, voor een afgesproken doel.</p></div><a class="link-arrow" href="/ishare-preview/nl/wat-is-ishare/">Lees meer: Wat is iSHARE?<span class="sr"> (Datadelen)</span></a></dd>
+      </div>
+      <div class="glossary-item" id="data-provider" data-glossary-item>
+        <dt>Dataleverancier</dt>
+        <dd><div class="prose"><p>Een andere naam voor de service provider: het systeem dat de data bewaart en elk verzoek controleert voordat het antwoordt (data provider).</p></div><a class="link-arrow" href="/ishare-preview/nl/over-ons/framework/">Lees meer: Het iSHARE Trust Framework<span class="sr"> (Dataleverancier)</span></a></dd>
+      </div>
+      <div class="glossary-item" id="data-rights-holder" data-glossary-item>
+        <dt>Datarechthebbende</dt>
+        <dd><div class="prose"><p>De organisatie of persoon die mag beslissen wie een bepaald stuk data mag gebruiken. In de documentatie van het framework heet deze rol "Entitled Party".</p></div><a class="link-arrow" href="/ishare-preview/nl/voor/datarechthebbenden/">Lees meer: Voor organisaties die data delen<span class="sr"> (Datarechthebbende)</span></a></dd>
+      </div>
+      <div class="glossary-item" id="data-sovereignty" data-glossary-item>
+        <dt>Datasoevereiniteit</dt>
+        <dd><div class="prose"><p>De controle houden over uw eigen data: u bepaalt wie ze mag gebruiken, waarvoor en onder welke voorwaarden.</p></div><a class="link-arrow" href="/ishare-preview/nl/over-ons/">Lees meer: Over iSHARE<span class="sr"> (Datasoevereiniteit)</span></a></dd>
+      </div>
+      <div class="glossary-item" id="dataspace-protocol" data-glossary-item>
+        <dt>Dataspace Protocol (IDSA)</dt>
+        <dd><div class="prose"><p>Een standaard voor hoe connectoren aanbod vinden, een contract afspreken en data overdragen. iSHARE voegt toe wie de partijen zijn en welke rechten zijn gedelegeerd; beide werken samen.</p></div><a class="link-arrow" href="/ishare-preview/nl/over-ons/standaarden/">Lees meer: iSHARE en andere standaarden<span class="sr"> (Dataspace Protocol (IDSA))</span></a></dd>
+      </div>
+      <div class="glossary-item" id="dcp" data-glossary-item>
+        <dt>DCP (Decentralized Claims Protocol)</dt>
+        <dd><div class="prose"><p>Een standaard voor hoe systemen credentials aan elkaar uitgeven, bewaren en tonen. De endpoints van iSHARE volgen DCP 1.0.</p></div><a class="link-arrow" href="/ishare-preview/nl/over-ons/standaarden/">Lees meer: iSHARE en andere standaarden<span class="sr"> (DCP (Decentralized Claims Protocol))</span></a></dd>
+      </div>
+      <div class="glossary-item" id="delegation" data-glossary-item>
+        <dt>Delegatie (machtiging)</dt>
+        <dd><div class="prose"><p>Een ander, zoals een partner, een dienst of een AI-agent, toestemming geven om bepaalde data voor u op te halen, onder uw voorwaarden (delegation).</p></div><a class="link-arrow" href="/ishare-preview/nl/over-ons/gedelegeerde-toegang/">Lees meer: Zo werkt gedelegeerde toegang<span class="sr"> (Delegatie (machtiging))</span></a></dd>
+      </div>
+      <div class="glossary-item" id="dsa" data-glossary-item>
+        <dt>DSA</dt>
+        <dd><div class="prose"><p>Afkorting van Data Space Authority: de organisatie die een data space leidt.</p></div><a class="link-arrow" href="/ishare-preview/nl/lidmaatschap/data-space-dutch/">Lees meer: Data Space-lidmaatschap<span class="sr"> (DSA)</span></a></dd>
+      </div>
+      <div class="glossary-item" id="dssc" data-glossary-item>
+        <dt>DSSC (Data Spaces Support Centre)</dt>
+        <dd><div class="prose"><p>Het door de Europese Commissie gefinancierde centrum dat data space-initiatieven begeleiding, tools en een gedeelde woordenschat biedt. iSHARE is partner in het consortium, en de twee registers van iSHARE maken deel uit van de Toolbox.</p></div><a class="link-arrow" href="/ishare-preview/nl/ecosysteem/data-spaces/dssc-dutch/">Lees meer: DSSC<span class="sr"> (DSSC (Data Spaces Support Centre))</span></a></dd>
+      </div>
+    </dl>
+  </section>
+  <section class="glossary-group" aria-labelledby="letter-e" data-glossary-group>
+    <h2 class="glossary-letter" id="letter-e">E</h2>
+    <dl class="glossary-list">
+      <div class="glossary-item" id="eherkenning" data-glossary-item>
+        <dt>eHerkenning</dt>
+        <dd><div class="prose"><p>Een Nederlands middel voor elektronische identificatie waarmee personen namens een organisatie inloggen. iSHARE accepteert het als erkende manier om personen te identificeren.</p></div><a class="link-arrow" href="/ishare-preview/nl/over-ons/standaarden/">Lees meer: iSHARE en andere standaarden<span class="sr"> (eHerkenning)</span></a></dd>
+      </div>
+      <div class="glossary-item" id="eidas" data-glossary-item>
+        <dt>eIDAS</dt>
+        <dd><div class="prose"><p>De EU-regels voor wettelijk erkende elektronische identiteit, zegels en handtekeningen. iSHARE bouwt erop voort: organisaties identificeren zich met een eIDAS-gekwalificeerd certificaat (een elektronisch zegel) of via een gecertificeerde identity provider.</p></div><a class="link-arrow" href="/ishare-preview/nl/over-ons/standaarden/">Lees meer: iSHARE en andere standaarden<span class="sr"> (eIDAS)</span></a></dd>
+      </div>
+      <div class="glossary-item" id="eudi-wallet" data-glossary-item>
+        <dt>EUDI-wallet</dt>
+        <dd><div class="prose"><p>De Europese Digital Identity Wallet: een digitale portemonnee waarin personen en organisaties hun credentials bewaren en tonen. iSHARE-credentials zijn gemaakt om uit te wisselen met de protocollen die deze wallets gebruiken.</p></div><a class="link-arrow" href="/ishare-preview/nl/over-ons/standaarden/">Lees meer: iSHARE en andere standaarden<span class="sr"> (EUDI-wallet)</span></a></dd>
+      </div>
+    </dl>
+  </section>
+  <section class="glossary-group" aria-labelledby="letter-f" data-glossary-group>
+    <h2 class="glossary-letter" id="letter-f">F</h2>
+    <dl class="glossary-list">
+      <div class="glossary-item" id="framework-compliance-credential" data-glossary-item>
+        <dt>Framework compliance credential</dt>
+        <dd><div class="prose"><p>Toont dat een partij voldoet aan het iSHARE Trust Framework.</p></div><a class="link-arrow" href="/ishare-preview/nl/lidmaatschap/certified-party-dutch/">Lees meer: Word Certified Party<span class="sr"> (Framework compliance credential)</span></a></dd>
+      </div>
+    </dl>
+  </section>
+  <section class="glossary-group" aria-labelledby="letter-g" data-glossary-group>
+    <h2 class="glossary-letter" id="letter-g">G</h2>
+    <dl class="glossary-list">
+      <div class="glossary-item" id="gaia-x" data-glossary-item>
+        <dt>Gaia-X</dt>
+        <dd><div class="prose"><p>Een set regels voor betrouwbare cloud- en datadiensten, aangetoond met labels. iSHARE voegt vertrouwen toe in de partijen die data uitwisselen en in hun datarechten.</p></div><a class="link-arrow" href="/ishare-preview/nl/over-ons/standaarden/">Lees meer: iSHARE en andere standaarden<span class="sr"> (Gaia-X)</span></a></dd>
+      </div>
+      <div class="glossary-item" id="delegated-access" data-glossary-item>
+        <dt>Gedelegeerde toegang</dt>
+        <dd><div class="prose"><p>Een andere partij namens u uw data laten ophalen, terwijl u de controle houdt. De machtiging wordt bij elk verzoek gecontroleerd en gaat altijd vergezeld van een licentie (delegated access).</p></div><a class="link-arrow" href="/ishare-preview/nl/over-ons/gedelegeerde-toegang/">Lees meer: Zo werkt gedelegeerde toegang<span class="sr"> (Gedelegeerde toegang)</span></a></dd>
+      </div>
+    </dl>
+  </section>
+  <section class="glossary-group" aria-labelledby="letter-h" data-glossary-group>
+    <h2 class="glossary-letter" id="letter-h">H</h2>
+    <dl class="glossary-list">
+      <div class="glossary-item" id="hub" data-glossary-item>
+        <dt>Hub</dt>
+        <dd><div class="prose"><p>Een bestaande industriehub, incubator, accelerator of techcommunity die een iSHARE Hub wordt om iSHARE bij haar leden te introduceren.</p></div><a class="link-arrow" href="/ishare-preview/nl/lidmaatschap/hub-dutch/">Lees meer: Hub-lidmaatschap<span class="sr"> (Hub)</span></a></dd>
+      </div>
+    </dl>
+  </section>
+  <section class="glossary-group" aria-labelledby="letter-i" data-glossary-group>
+    <h2 class="glossary-letter" id="letter-i">I</h2>
+    <dl class="glossary-list">
+      <div class="glossary-item" id="identity-provider" data-glossary-item>
+        <dt>Identity provider</dt>
+        <dd><div class="prose"><p>Een dienst die bevestigt wie een persoon is wanneer een persoon, en niet een systeem, om data vraagt.</p></div><a class="link-arrow" href="/ishare-preview/nl/over-ons/framework/">Lees meer: Het iSHARE Trust Framework<span class="sr"> (Identity provider)</span></a></dd>
+      </div>
+      <div class="glossary-item" id="issuer" data-glossary-item>
+        <dt>Issuer</dt>
+        <dd><div class="prose"><p>Een organisatie die digitale bewijzen uitgeeft, credentials genoemd, die anderen kunnen controleren. De iSHARE Foundation certificeert issuers; commerciële partijen doen meestal de uitgifte.</p></div><a class="link-arrow" href="/ishare-preview/nl/lidmaatschap/certified-party-dutch/">Lees meer: Word Certified Party<span class="sr"> (Issuer)</span></a></dd>
+      </div>
+    </dl>
+  </section>
+  <section class="glossary-group" aria-labelledby="letter-l" data-glossary-group>
+    <h2 class="glossary-letter" id="letter-l">L</h2>
+    <dl class="glossary-list">
+      <div class="glossary-item" id="legal-credential" data-glossary-item>
+        <dt>Legal credential</dt>
+        <dd><div class="prose"><p>Bewijst dat een partij de iSHARE Accession Agreement heeft getekend en aan de Terms of Use gebonden is. Het kan ook voor andere juridische contracten dienen.</p></div><a class="link-arrow" href="/ishare-preview/nl/lidmaatschap/certified-party-dutch/">Lees meer: Word Certified Party<span class="sr"> (Legal credential)</span></a></dd>
+      </div>
+      <div class="glossary-item" id="licence" data-glossary-item>
+        <dt>Licentie</dt>
+        <dd><div class="prose"><p>De afspraken die bij een machtiging horen: wat de ontvangende partij met de data mag doen, voor welk doel en onder welke voorwaarden. iSHARE-licenties (licences) zijn juridisch bindend voor alle deelnemers.</p></div><a class="link-arrow" href="/ishare-preview/nl/over-ons/gedelegeerde-toegang/">Lees meer: Zo werkt gedelegeerde toegang<span class="sr"> (Licentie)</span></a></dd>
+      </div>
+    </dl>
+  </section>
+  <section class="glossary-group" aria-labelledby="letter-m" data-glossary-group>
+    <h2 class="glossary-letter" id="letter-m">M</h2>
+    <dl class="glossary-list">
+      <div class="glossary-item" id="mission-partner" data-glossary-item>
+        <dt>Mission Partner</dt>
+        <dd><div class="prose"><p>Een organisatie die de missie van iSHARE steunt, bijvoorbeeld met financiering, belangenbehartiging of kennisdeling, zonder zelf een data space te beheren of gecertificeerde diensten aan te bieden.</p></div><a class="link-arrow" href="/ishare-preview/nl/lidmaatschap/mission-partner-dutch/">Lees meer: Mission Partner-lidmaatschap<span class="sr"> (Mission Partner)</span></a></dd>
+      </div>
+    </dl>
+  </section>
+  <section class="glossary-group" aria-labelledby="letter-o" data-glossary-group>
+    <h2 class="glossary-letter" id="letter-o">O</h2>
+    <dl class="glossary-list">
+      <div class="glossary-item" id="odrl" data-glossary-item>
+        <dt>ODRL</dt>
+        <dd><div class="prose"><p>Een manier om gebruiksvoorwaarden zo op te schrijven dat computers ze kunnen lezen. iSHARE-licenties geven zulke voorwaarden juridische kracht.</p></div><a class="link-arrow" href="/ishare-preview/nl/over-ons/standaarden/">Lees meer: iSHARE en andere standaarden<span class="sr"> (ODRL)</span></a></dd>
+      </div>
+    </dl>
+  </section>
+  <section class="glossary-group" aria-labelledby="letter-p" data-glossary-group>
+    <h2 class="glossary-letter" id="letter-p">P</h2>
+    <dl class="glossary-list">
+      <div class="glossary-item" id="participant-registry" data-glossary-item>
+        <dt>Participant Registry</dt>
+        <dd><div class="prose"><p>Het register dat deelnemers toelaat en bijhoudt wie erbij hoort, zodat iedereen kan nagaan of een partij is toegelaten.</p></div><a class="link-arrow" href="/ishare-preview/nl/over-ons/framework/">Lees meer: Het iSHARE Trust Framework<span class="sr"> (Participant Registry)</span></a></dd>
+      </div>
+      <div class="glossary-item" id="party-credential" data-glossary-item>
+        <dt>Party credential</dt>
+        <dd><div class="prose"><p>Bewijst wie een organisatie is, voortbouwend op een identiteit die zij al heeft.</p></div><a class="link-arrow" href="/ishare-preview/nl/lidmaatschap/certified-party-dutch/">Lees meer: Word Certified Party<span class="sr"> (Party credential)</span></a></dd>
+      </div>
+      <div class="glossary-item" id="party-identifier" data-glossary-item>
+        <dt>Party identifier</dt>
+        <dd><div class="prose"><p>De unieke identificatie waaronder een organisatie bij iSHARE bekend is. U hebt een geldige nodig om toe te treden.</p></div><a class="link-arrow" href="/ishare-preview/nl/over-ons/framework/">Lees meer: Het iSHARE Trust Framework<span class="sr"> (Party identifier)</span></a></dd>
+      </div>
+    </dl>
+  </section>
+  <section class="glossary-group" aria-labelledby="letter-s" data-glossary-group>
+    <h2 class="glossary-letter" id="letter-s">S</h2>
+    <dl class="glossary-list">
+      <div class="glossary-item" id="scheme-owner" data-glossary-item>
+        <dt>Scheme Owner (stelseleigenaar)</dt>
+        <dd><div class="prose"><p>De iSHARE Foundation in haar rol als beheerder van het regelwerk: zij onderhoudt het framework en laat Certified Parties toe.</p></div><a class="link-arrow" href="/ishare-preview/nl/over-ons/foundation/">Lees meer: Onze stichting<span class="sr"> (Scheme Owner (stelseleigenaar))</span></a></dd>
+      </div>
+      <div class="glossary-item" id="service-consumer" data-glossary-item>
+        <dt>Service consumer</dt>
+        <dd><div class="prose"><p>De partij die data of een dienst vraagt voor een bepaald doel. Dat kan een persoon, een systeem of een AI-agent zijn die namens een organisatie handelt.</p></div><a class="link-arrow" href="/ishare-preview/nl/over-ons/framework/">Lees meer: Het iSHARE Trust Framework<span class="sr"> (Service consumer)</span></a></dd>
+      </div>
+      <div class="glossary-item" id="service-provider" data-glossary-item>
+        <dt>Service provider</dt>
+        <dd><div class="prose"><p>De partij die data of een dienst aanbiedt en verzoeken beantwoordt. Software- en platformbedrijven nemen deze rol vaak op zich.</p></div><a class="link-arrow" href="/ishare-preview/nl/voor/dienstverleners/">Lees meer: Voor leveranciers van diensten en software<span class="sr"> (Service provider)</span></a></dd>
+      </div>
+    </dl>
+  </section>
+  <section class="glossary-group" aria-labelledby="letter-t" data-glossary-group>
+    <h2 class="glossary-letter" id="letter-t">T</h2>
+    <dl class="glossary-list">
+      <div class="glossary-item" id="trust-framework" data-glossary-item>
+        <dt>Trust framework</dt>
+        <dd><div class="prose"><p>Het iSHARE Trust Framework is een gedeelde set juridische, operationele, functionele en technische afspraken waarmee organisaties die elkaar niet kennen toch data kunnen delen en op elkaars identiteit en rechten kunnen vertrouwen. Het is open en wordt onderhouden door de iSHARE Foundation.</p></div><a class="link-arrow" href="/ishare-preview/nl/over-ons/framework/">Lees meer: Het iSHARE Trust Framework<span class="sr"> (Trust framework)</span></a></dd>
+      </div>
+      <div class="glossary-item" id="trusted-list" data-glossary-item>
+        <dt>Trusted list</dt>
+        <dd><div class="prose"><p>De openbare lijst van gecertificeerde issuers, zodat iedereen kan nagaan of een issuer is goedgekeurd.</p></div><a class="link-arrow" href="/ishare-preview/nl/lidmaatschap/certified-party-dutch/">Lees meer: Word Certified Party<span class="sr"> (Trusted list)</span></a></dd>
+      </div>
+    </dl>
+  </section>
+  <section class="glossary-group" aria-labelledby="letter-v" data-glossary-group>
+    <h2 class="glossary-letter" id="letter-v">V</h2>
+    <dl class="glossary-list">
+      <div class="glossary-item" id="verifiable-credential" data-glossary-item>
+        <dt>Verifiable Credential</dt>
+        <dd><div class="prose"><p>Een digitaal bewijs waarvan iedereen de echtheid kan controleren zonder telkens de issuer te raadplegen. iSHARE-credentials volgen daarvoor de W3C-standaard.</p></div><a class="link-arrow" href="/ishare-preview/nl/over-ons/standaarden/">Lees meer: iSHARE en andere standaarden<span class="sr"> (Verifiable Credential)</span></a></dd>
+      </div>
+    </dl>
+  </section>
+  <p class="glossary-none" data-glossary-none hidden>Geen begrip gevonden.</p>
+</div>
+</div>
+      </div>
+    </div>
+  </section>
+<section class="section layout-next">
+    <div class="wrap"><div class="plain"><div class="stack"><div class="next">
+  <h2 class="next-title">Volgende stap</h2>
+  <ul class="next-list">
+    <li class="next-item is-primary"><a href="/ishare-preview/nl/wat-is-ishare/"><span class="next-label">Wat is iSHARE?</span><span class="next-text">Het idee, met een uitgewerkt voorbeeld.</span><span class="next-arrow" aria-hidden="true">→</span></a></li>
+    <li class="next-item"><a href="/ishare-preview/nl/voor/"><span class="next-label">Vind uw rol</span><span class="next-text">Kies de beschrijving die bij u past en lees wat u doet, wat het kost en waar u begint.</span><span class="next-arrow" aria-hidden="true">→</span></a></li>
+    <li class="next-item"><a href="/ishare-preview/nl/voor/ontwikkelaars/"><span class="next-label">Voor ontwikkelaars</span><span class="next-text">Rollen, het verloop van een verzoek, de specificaties en de testomgeving.</span><span class="next-arrow" aria-hidden="true">→</span></a></li>
+  </ul>
+</div>
+</div></div></div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <span class="ishare-rainbow-bar" aria-hidden="true"></span>
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <img class="footer-logo" src="/ishare-preview/assets/brand/assets/logo/ishare-logo-vertical-white.svg" alt="iSHARE" width="140" height="140" decoding="async" loading="lazy">
+      <p>Het open trust framework zonder winstoogmerk voor gedelegeerde toegang tot data.</p>
+      <p class="footer-h">Contact</p>
+      <p><a href="mailto:info@ishare.eu">info@ishare.eu</a></p>
+      <p class="footer-h">Adres</p>
+      <address>Villapark 7<br>3051 BP Rotterdam<br>Nederland<br></address>
+      <ul class="social">
+<li><a href="https://www.linkedin.com/company/isharefoundation/" rel="noopener" target="_blank" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a></li><li><a href="https://www.youtube.com/channel/UCqkg3BorfgAjKISoOuNs25w" rel="noopener" target="_blank" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg></a></li><li><a href="https://github.com/iSHAREScheme" rel="noopener" target="_blank" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2 0-.4-.5-1.6.2-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.7 1.6.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg></a></li><li><a href="https://x.com/ishare_works" rel="noopener" target="_blank" aria-label="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.9 1.2h3.7l-8 9.2L24 22.8h-7.4l-5.8-7.6-6.6 7.6H.5L9 13 0 1.2h7.6l5.2 6.9 6.1-6.9zm-1.3 19.4h2L6.5 3.2H4.3l13.3 17.4z"/></svg></a></li>      </ul>
+    </div><nav class="footer-nav" aria-label="Footermenu">
+      <div class="footer-col">
+        <p class="footer-h"><a href="/ishare-preview/nl/wat-is-ishare/">Wat is iSHARE?</a></p>
+        <ul><li><a href="/ishare-preview/nl/over-ons/gedelegeerde-toegang/">Zo werkt gedelegeerde toegang</a></li><li><a href="/ishare-preview/nl/over-ons/framework/">Het Trust Framework</a></li><li><a href="/ishare-preview/nl/toepassingen/">Toepassingen</a></li><li><a href="/ishare-preview/nl/over-ons/standaarden/">iSHARE en andere standaarden</a></li><li><a href="/ishare-preview/nl/begrippen/">Begrippen</a></li></ul>
+      </div>
+      <div class="footer-col">
+        <p class="footer-h"><a href="/ishare-preview/nl/voor/">Vind uw rol</a></p>
+        <ul><li><a href="/ishare-preview/nl/voor/datarechthebbenden/">Organisaties die data delen</a></li><li><a href="/ishare-preview/nl/voor/data-spaces/">Data space-initiatieven</a></li><li><a href="/ishare-preview/nl/voor/dienstverleners/">Dienstverleners en softwareleveranciers</a></li><li><a href="/ishare-preview/nl/lidmaatschap/certified-party-dutch/">Issuers</a></li><li><a href="/ishare-preview/nl/voor/overheden/">Overheden</a></li><li><a href="/ishare-preview/nl/voor/ontwikkelaars/">Ontwikkelaars</a></li></ul>
+      </div>
+      <div class="footer-col">
+        <p class="footer-h"><a href="/ishare-preview/nl/lidmaatschap/">Deelnemen</a></p>
+        <ul><li><a href="/ishare-preview/nl/lidmaatschap/certified-party-dutch/">Certified Party-lidmaatschap</a></li><li><a href="/ishare-preview/nl/lidmaatschap/data-space-dutch/">Data Space-lidmaatschap</a></li><li><a href="/ishare-preview/nl/lidmaatschap/hub-dutch/">Hub-lidmaatschap</a></li><li><a href="/ishare-preview/nl/lidmaatschap/mission-partner-dutch/">Mission Partner-lidmaatschap</a></li></ul>
+      </div>
+      <div class="footer-col">
+        <p class="footer-h"><a href="/ishare-preview/nl/kennisbank/">Kennis</a></p>
+        <ul><li><a href="/ishare-preview/nl/kennisbank/cookbook-dutch/">Cookbook</a></li><li><a href="https://dev.ishare.eu/">Developer Portal<span class="ext" aria-hidden="true">↗</span><span class="sr"> (andere website)</span></a></li><li><a href="https://docs.ishare.eu/">Framework-documentatie<span class="ext" aria-hidden="true">↗</span><span class="sr"> (andere website)</span></a></li><li><a href="https://licenses.ishare.eu/">Licenties<span class="ext" aria-hidden="true">↗</span><span class="sr"> (andere website)</span></a></li><li><a href="/ishare-preview/nl/media/nieuws/">Nieuws</a></li><li><a href="/ishare-preview/nl/evenementen/">Evenementen</a></li><li><a href="/ishare-preview/nl/media/videos/">Video&#39;s</a></li></ul>
+      </div>
+      <div class="footer-col">
+        <p class="footer-h"><a href="/ishare-preview/nl/over-ons/">Over ons</a></p>
+        <ul><li><a href="/ishare-preview/nl/over-ons/foundation/">Onze stichting</a></li><li><a href="/ishare-preview/nl/over-ons/foundation/manifest/">Manifest</a></li><li><a href="/ishare-preview/nl/over-ons/careers/">Werken bij</a></li><li><a href="/ishare-preview/nl/pers/">Pers</a></li><li><a href="/ishare-preview/nl/contact/">Contact</a></li></ul>
+      </div>
+    </nav>
+  </div>
+  <div class="wrap footer-bottom">
+    <p class="footer-copy">©2026 iSHARE Foundation</p>
+    <ul><li><a href="/ishare-preview/nl/privacybeleid/">Privacybeleid</a></li><li><a href="/ishare-preview/nl/cookiesbeleid/">Cookiebeleid</a></li><li><a href="https://ishare.trust.site/" rel="noopener">ISO 27001 gecertificeerd<span class="ext" aria-hidden="true">↗</span><span class="sr"> (andere website)</span></a></li><li><a href="/ishare-preview/nl/colofon/">Colofon</a></li><li hidden data-cookie-settings><button type="button" class="cookie-btn">Cookie-instellingen</button></li></ul>
+    <div class="footer-eu">
+      <img src="/ishare-preview/assets/img/8b831cbb6a493605b34168e5b43710791f9363a6-300x120-df2685.webp" alt="Gefinancierd door de Europese Unie" width="150" height="60" srcset="/ishare-preview/assets/img/8b831cbb6a493605b34168e5b43710791f9363a6-300x120-df2685-128.webp 128w, /ishare-preview/assets/img/8b831cbb6a493605b34168e5b43710791f9363a6-300x120-df2685-256.webp 256w, /ishare-preview/assets/img/8b831cbb6a493605b34168e5b43710791f9363a6-300x120-df2685.webp 300w" sizes="150px" decoding="async" loading="lazy">
+    </div>
+  </div>
+</footer>
+
+<dialog class="search" id="site-search" aria-labelledby="site-search-title" data-search data-index="/ishare-preview/assets/search-nl.json"
+  data-text='{"count": "{n} resultaten", "error": "Zoeken is nu niet beschikbaar.", "hint": "Typ minstens twee letters.", "links": [{"href": "/nl/voor/", "label": "Vind uw rol"}, {"href": "/nl/wat-is-ishare/", "label": "Wat is iSHARE?"}, {"href": "/nl/ecosysteem/data-spaces/", "label": "Data spaces"}, {"href": "/nl/lidmaatschap/", "label": "Lidmaatschappen en tarieven"}, {"href": "/nl/contact/", "label": "Contact"}], "loading": "Laden\u2026", "news": "Nieuws", "none": "Geen resultaten. Probeer een ander woord.", "one": "1 resultaat", "suggest": "Of begin bij een van deze pagina\u0027s:"}'>
+  <div class="search-box">
+    <div class="search-head">
+      <h2 class="search-title" id="site-search-title">Zoeken op deze site</h2>
+      <button type="button" class="search-close" data-search-close><span aria-hidden="true">×</span><span class="sr">Sluiten</span></button>
+    </div>
+    <form class="search-form" role="search" data-search-form>
+      <label class="sr" for="site-search-input">Zoeken op deze site</label>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+      <input id="site-search-input" type="search" autocomplete="off" spellcheck="false" enterkeyhint="go" aria-describedby="site-search-status" aria-controls="site-search-results">
+    </form>
+    <p class="search-status" id="site-search-status" role="status">Typ minstens twee letters.</p>
+    <ul class="search-results" id="site-search-results" data-search-results></ul>
+  </div>
+</dialog>
+</body>
+</html>

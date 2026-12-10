@@ -1,0 +1,694 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.classList.add('js')</script>
+<!-- Google Tag Manager -->
+<!-- End Google Tag Manager -->
+<!-- Google Analytics 4 runs inside the GTM container (with CookieScript consent), not as a separate gtag snippet -->
+<!-- Hotjar: loaded only once CookieScript reports consent for the performance category.
+     CookieScript itself arrives through the GTM container above, so we wait for it to
+     appear and then read its state. No consent, no Hotjar: if the visitor never chooses,
+     or CookieScript fails to load, the snippet below never runs. -->
+<script>
+(function (w, d) {
+  var CATEGORY = 'performance';
+  var started = false;
+
+  function startHotjar() {
+    if (started) { return; }
+    started = true;
+    w.hj = w.hj || function () { (w.hj.q = w.hj.q || []).push(arguments); };
+    w._hjSettings = { hjid: 6572685, hjsv: 5 };
+    var head = d.getElementsByTagName('head')[0];
+    var s = d.createElement('script');
+    s.async = 1;
+    s.src = 'https://static.hotjar.com/c/hotjar-' + w._hjSettings.hjid + '.js?sv=' + w._hjSettings.hjsv;
+    head.appendChild(s);
+  }
+
+  function allowed() {
+    try {
+      var state = w.CookieScript && w.CookieScript.instance && w.CookieScript.instance.currentState();
+      if (state && state.categories) {
+        return state.categories.indexOf(CATEGORY) !== -1;
+      }
+    } catch (e) { /* fall through to the cookie */ }
+    var m = d.cookie.match(/(?:^|;\s*)CookieScriptConsent=([^;]*)/);
+    if (!m) { return false; }
+    try {
+      var saved = JSON.parse(decodeURIComponent(m[1]));
+      return Array.isArray(saved.categories)
+        ? saved.categories.indexOf(CATEGORY) !== -1
+        : String(saved.categories || '').indexOf(CATEGORY) !== -1;
+    } catch (e) { return false; }
+  }
+
+  if (allowed()) { startHotjar(); return; }
+
+  // CookieScript arrives with GTM and the visitor still has to choose, so keep looking
+  // for the whole pageview: someone who reads for five minutes and only then accepts
+  // should be counted from that moment, not ignored until their next page. Polling
+  // rather than CookieScript's events, because this container dispatches none
+  // (instance.dispatchEventNames is empty) - there is nothing to listen to. The banner
+  // is normally answered in the first seconds, so the frequent poll backs off after two
+  // minutes instead of stopping.
+  var start = Date.now();
+  var slowed = false;
+  var timer = setInterval(tick, 400);
+
+  function tick() {
+    if (allowed()) { clearInterval(timer); startHotjar(); return; }
+    if (!slowed && Date.now() - start > 120000) {
+      slowed = true;
+      clearInterval(timer);
+      timer = setInterval(tick, 2000);
+    }
+  }
+
+  // a backgrounded tab gets throttled, so re-check the moment it comes back
+  d.addEventListener('visibilitychange', function () { if (!d.hidden) { tick(); } });
+})(window, document);
+</script><title>For developers and architects | iSHARE</title>
+<meta name="description" content="The technical picture: the parties in a request, what happens step by step, what to build, and where the specifications and test environment are."><link rel="canonical" href="https://ishare.eu/for/developers/"><link rel="alternate" hreflang="en" href="https://ishare.eu/for/developers/">
+<link rel="alternate" hreflang="nl" href="https://ishare.eu/nl/voor/ontwikkelaars/">
+<link rel="alternate" hreflang="x-default" href="https://ishare.eu/for/developers/"><meta property="og:site_name" content="iSHARE Foundation">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_GB">
+<meta property="og:locale:alternate" content="nl_NL">
+<meta property="og:title" content="For developers and architects | iSHARE">
+<meta property="og:description" content="The technical picture: the parties in a request, what happens step by step, what to build, and where the specifications and test environment are."><meta property="og:url" content="https://ishare.eu/for/developers/"><meta property="og:image" content="https://ishare.eu/assets/og/for-developers-fad74841.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="For developers and architects"><meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="For developers and architects | iSHARE">
+<meta name="twitter:description" content="The technical picture: the parties in a request, what happens step by step, what to build, and where the specifications and test environment are."><meta name="twitter:image" content="https://ishare.eu/assets/og/for-developers-fad74841.jpg">
+<meta name="twitter:image:alt" content="For developers and architects"><meta name="theme-color" content="#61265E">
+<link rel="icon" href="/ishare-preview/assets/brand/assets/favicon/favicon.ico" sizes="48x48">
+<link rel="icon" href="/ishare-preview/assets/brand/assets/favicon/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/ishare-preview/assets/brand/assets/favicon/apple-touch-icon.png">
+<link rel="manifest" href="/ishare-preview/assets/site.webmanifest">
+<link rel="preload" href="/ishare-preview/assets/fonts/lato-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/ishare-preview/assets/fonts/lato-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/ishare-preview/assets/fonts/montserrat-variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/ishare-preview/assets/fonts/montserrat-variable-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/ishare-preview/assets/css/site.46ab486743.css">
+<script src="/ishare-preview/assets/js/site.0a43c02a4f.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://ishare.eu/#organization","name":"iSHARE Foundation","url":"https://ishare.eu/","description":"iSHARE is a set of agreements that lets partners, software services and AI agents access your data on your terms.","sameAs":["https://www.linkedin.com/company/isharefoundation/","https://www.youtube.com/channel/UCqkg3BorfgAjKISoOuNs25w","https://github.com/iSHAREScheme","https://x.com/ishare_works"],"email":"info@ishare.eu","logo":{"@type":"ImageObject","url":"https://ishare.eu/assets/og/ishare-logo.png"},"address":{"@type":"PostalAddress","streetAddress":"Villapark 7","addressCountry":"NL","postalCode":"3051 BP","addressLocality":"Rotterdam"}},{"@type":"WebSite","@id":"https://ishare.eu/#website","url":"https://ishare.eu/","name":"iSHARE Foundation","publisher":{"@id":"https://ishare.eu/#organization"},"inLanguage":["en","nl"]},{"@type":"FAQPage","@id":"https://ishare.eu/for/developers/","url":"https://ishare.eu/for/developers/","name":"For developers and architects","inLanguage":"en","isPartOf":{"@id":"https://ishare.eu/#website"},"description":"The technical picture: the parties in a request, what happens step by step, what to build, and where the specifications and test environment are.","mainEntity":[{"@type":"Question","name":"Where is a sample request, with tokens and headers?","acceptedAnswer":{"@type":"Answer","text":"On the Developer Portal, not here. It has the OpenAPI descriptions, Postman collections and reference pages on authentication, authorisation rules and credential schemas. This page only gives the picture you need before you open them."}},{"@type":"Question","name":"Do both my organisation and our partner have to join?","acceptedAnswer":{"@type":"Answer","text":"Yes. The service provider checks that the consumer is a registered iSHARE participant, so both sides are admitted and both have signed the Accession Agreement."}},{"@type":"Question","name":"How do we get into the test environment?","acceptedAnswer":{"@type":"Answer","text":"The test participants and test certificates are documented on the Developer Portal. For an account on the test environment's user interface, e-mail the iSHARE Foundation at info@ishare.eu. The test environment is not fit for production use."}},{"@type":"Question","name":"Are there reference implementations or libraries?","acceptedAnswer":{"@type":"Answer","text":"Yes. iSHARE is an open specification with reference implementations in open-source repositories on GitHub. Check the repositories for what fits your stack."}},{"@type":"Question","name":"What does the conformance test check?","acceptedAnswer":{"@type":"Answer","text":"It is an automated check that your system follows the technical rules. Service providers must pass it before they join. The Conformance Test Tool is documented on the Developer Portal."}}]},{"@type":"BreadcrumbList","@id":"https://ishare.eu/for/developers/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ishare.eu/"},{"@type":"ListItem","position":2,"name":"Find your role","item":"https://ishare.eu/for/"},{"@type":"ListItem","position":3,"name":"For developers and architects","item":"https://ishare.eu/for/developers/"}]}]}</script></head>
+<body class="is-page">
+<!-- Google Tag Manager (noscript) -->
+<!-- End Google Tag Manager (noscript) --><a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header" data-header>
+  <div class="wrap header-inner">
+    <a class="brand" href="/ishare-preview/" aria-label="iSHARE Home"><picture><source media="(min-width: 1024px) and (max-width: 1199.98px)" srcset="/ishare-preview/assets/brand/assets/logo/ishare-logomark-color.svg" width="56" height="60"><img class="brand-logo" src="/ishare-preview/assets/brand/assets/logo/ishare-logo-horizontal-color.svg" alt="iSHARE" width="199" height="68" decoding="async" loading="eager"></picture>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-menu-toggle>
+      <span class="menu-toggle-bars" aria-hidden="true"></span><span class="sr">Menu</span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Main" data-nav>
+      <ul class="nav-list">
+        <li class="nav-item has-sub">
+          <div class="nav-row">
+            <a class="nav-link" href="/ishare-preview/what-is-ishare/">What is iSHARE?</a>
+            <button class="sub-toggle" type="button" aria-expanded="false" aria-label="What is iSHARE? submenu" aria-controls="sub-1" data-sub-toggle>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+          </div>
+          <div class="sub sub-wide" id="sub-1">
+            <ul class="sub-list">
+              <li><a href="/ishare-preview/what-is-ishare/"><span class="sub-label">iSHARE in short</span><span class="sub-text">What iSHARE is and how a request works.</span></a></li>
+              <li><a href="/ishare-preview/about/delegated-access/"><span class="sub-label">How delegated access works</span><span class="sub-text">How you decide who may use your data, and for what.</span></a></li>
+              <li><a href="/ishare-preview/about/framework/"><span class="sub-label">The Trust Framework</span><span class="sub-text">The agreements, roles and checks behind iSHARE.</span></a></li>
+              <li><a href="/ishare-preview/use-cases/"><span class="sub-label">Use cases</span><span class="sub-text">Examples from the data spaces and projects that use iSHARE.</span></a></li>
+              <li><a href="/ishare-preview/about/standards/"><span class="sub-label">iSHARE and other standards</span><span class="sub-text">How iSHARE relates to IDSA, Gaia-X, eIDAS and others.</span></a></li>
+              <li><a href="/ishare-preview/glossary/"><span class="sub-label">Glossary</span><span class="sub-text">The terms used on this site, each in one sentence.</span></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="nav-item has-sub">
+          <div class="nav-row">
+            <a class="nav-link is-current" href="/ishare-preview/for/" aria-current="true">Find your role</a>
+            <button class="sub-toggle" type="button" aria-expanded="false" aria-label="Find your role submenu" aria-controls="sub-2" data-sub-toggle>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+          </div>
+          <div class="sub sub-wide" id="sub-2">
+            <ul class="sub-list">
+              <li><a href="/ishare-preview/for/data-rights-holders/"><span class="sub-label">Organisations sharing data</span><span class="sub-text">For organisations that hold data others ask for: what to do and where to start.</span></a></li>
+              <li><a href="/ishare-preview/for/data-spaces/"><span class="sub-label">Data space initiatives</span><span class="sub-text">What a data space initiative gets, does itself and pays.</span></a></li>
+              <li><a href="/ishare-preview/for/service-providers/"><span class="sub-label">Service and software providers</span><span class="sub-text">Which role your product plays, and the steps to go live.</span></a></li>
+              <li><a href="/ishare-preview/membership/certified-party/"><span class="sub-label">Issuers</span><span class="sub-text">Become a Certified Party to issue iSHARE credentials.</span></a></li>
+              <li><a href="/ishare-preview/for/governments/"><span class="sub-label">Governments</span><span class="sub-text">European rules, public data spaces and who governs iSHARE.</span></a></li>
+              <li><a href="/ishare-preview/for/developers/" aria-current="page"><span class="sub-label">Developers</span><span class="sub-text">Roles, the request flow, the specifications and the test environment.</span></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="nav-item has-sub">
+          <div class="nav-row">
+            <a class="nav-link" href="/ishare-preview/ecosystem/">Ecosystem</a>
+            <button class="sub-toggle" type="button" aria-expanded="false" aria-label="Ecosystem submenu" aria-controls="sub-3" data-sub-toggle>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+          </div>
+          <div class="sub" id="sub-3">
+            <ul class="sub-list">
+              <li><a href="/ishare-preview/ecosystem/data-spaces/"><span class="sub-label">Data spaces</span><span class="sub-text">The data spaces and projects that use iSHARE.</span></a></li>
+              <li><a href="/ishare-preview/ecosystem/collaborators-and-partners/"><span class="sub-label">Collaborators and partners</span><span class="sub-text">The organisations we work with.</span></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="nav-item has-sub sub-end">
+          <div class="nav-row">
+            <a class="nav-link" href="/ishare-preview/membership/">Join</a>
+            <button class="sub-toggle" type="button" aria-expanded="false" aria-label="Join submenu" aria-controls="sub-4" data-sub-toggle>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+          </div>
+          <div class="sub sub-wide" id="sub-4">
+            <ul class="sub-list">
+              <li><a href="/ishare-preview/membership/"><span class="sub-label">Memberships and fees</span><span class="sub-text">Which membership fits you, and what it costs.</span></a></li>
+              <li><a href="/ishare-preview/membership/certified-party/"><span class="sub-label">Certified Party membership</span><span class="sub-text">Steps, requirements and fees for issuers.</span></a></li>
+              <li><a href="/ishare-preview/membership/data-space/"><span class="sub-label">Data Space membership</span><span class="sub-text">The annual fee, the steps and the form for a Data Space Authority.</span></a></li>
+              <li><a href="/ishare-preview/membership/hub/"><span class="sub-label">Hub membership</span><span class="sub-text">For industry hubs, incubators and tech communities.</span></a></li>
+              <li><a href="/ishare-preview/membership/mission-partner/"><span class="sub-label">Mission Partner membership</span><span class="sub-text">For organisations that support iSHARE without running a data space or issuing credentials.</span></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="nav-item has-sub sub-end">
+          <div class="nav-row">
+            <a class="nav-link" href="/ishare-preview/knowledge-corner/">Resources</a>
+            <button class="sub-toggle" type="button" aria-expanded="false" aria-label="Resources submenu" aria-controls="sub-5" data-sub-toggle>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+          </div>
+          <div class="sub sub-wide" id="sub-5">
+            <ul class="sub-list">
+              <li><a href="/ishare-preview/knowledge-corner/"><span class="sub-label">Knowledge Corner</span><span class="sub-text">Guides, templates and documentation.</span></a></li>
+              <li><a href="/ishare-preview/knowledge-corner/cookbook/"><span class="sub-label">Cookbook</span><span class="sub-text">Building a data space, explained without jargon.</span></a></li>
+              <li><a href="https://dev.ishare.eu/"><span class="sub-label">Developer Portal<span class="ext" aria-hidden="true">↗</span><span class="sr"> (other website)</span></span><span class="sub-text">Specifications, test environment and code.</span></a></li>
+              <li><a href="https://docs.ishare.eu/"><span class="sub-label">Framework documentation<span class="ext" aria-hidden="true">↗</span><span class="sr"> (other website)</span></span><span class="sub-text">The documentation hub for the framework and its tools.</span></a></li>
+              <li><a href="https://licenses.ishare.eu/"><span class="sub-label">Licences<span class="ext" aria-hidden="true">↗</span><span class="sr"> (other website)</span></span><span class="sub-text">Standard licences for the terms of data use.</span></a></li>
+              <li><a href="/ishare-preview/media/news/"><span class="sub-label">News</span><span class="sub-text">Announcements from iSHARE and its partners.</span></a></li>
+              <li><a href="/ishare-preview/events/"><span class="sub-label">Events</span><span class="sub-text">Webinars and conferences where you can meet us.</span></a></li>
+              <li><a href="/ishare-preview/media/videos/"><span class="sub-label">Videos</span><span class="sub-text">Short explainers and recorded talks.</span></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="nav-item has-sub sub-end">
+          <div class="nav-row">
+            <a class="nav-link" href="/ishare-preview/about/">About</a>
+            <button class="sub-toggle" type="button" aria-expanded="false" aria-label="About submenu" aria-controls="sub-6" data-sub-toggle>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+          </div>
+          <div class="sub sub-wide" id="sub-6">
+            <ul class="sub-list">
+              <li><a href="/ishare-preview/about/foundation/"><span class="sub-label">Our Foundation</span><span class="sub-text">Who we are and how iSHARE is governed.</span></a></li>
+              <li><a href="/ishare-preview/about/foundation/manifesto/"><span class="sub-label">Manifesto</span><span class="sub-text">What the Foundation stands for.</span></a></li>
+              <li><a href="/ishare-preview/about/careers/"><span class="sub-label">Careers</span><span class="sub-text">Vacancies and open applications.</span></a></li>
+              <li><a href="/ishare-preview/press/"><span class="sub-label">Press</span><span class="sub-text">iSHARE in one paragraph, key facts and press contact.</span></a></li>
+              <li><a href="/ishare-preview/contact/"><span class="sub-label">Contact</span><span class="sub-text">E-mail, phone, the contact form and the support desk.</span></a></li>
+            </ul>
+          </div>
+        </li>
+      </ul>
+      <div class="nav-actions">
+        <a class="lang" href="/ishare-preview/nl/voor/ontwikkelaars/" hreflang="nl" lang="nl" title="Nederlands" aria-label="NL: Nederlands">NL</a><a class="btn btn-sm" href="/ishare-preview/contact/">Contact</a>      </div>
+    </nav><button class="search-toggle" type="button" aria-haspopup="dialog" aria-controls="site-search" data-search-open hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span class="sr">Search</span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+<nav class="crumbs" aria-label="Breadcrumb">
+  <div class="wrap"><ol><li><a href="/ishare-preview/">Home</a></li><li><a href="/ishare-preview/for/">Find your role</a></li><li><span aria-current="page">For developers and architects</span></li></ol></div>
+</nav>
+  <section class="hero hero-plain has-aside has-visual">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div class="hero-text">
+          <h1>For <span class="accent">developers and architects</span></h1><div class="lead"><p>You have been asked to implement iSHARE: who takes part in a request, what happens step by step, what to build, and where the specifications are.</p></div><div class="btn-row"><a class="btn" href="https://dev.ishare.eu/">Developer Portal<span class="ext" aria-hidden="true">↗</span><span class="sr"> (other website)</span></a></div>        </div><div class="hero-aside"><figure class="dg dg-request dg-hero dg-has-mid" id="diagram" data-dg>
+  <div class="dg-draw"><svg class="dg-svg dg-wide" viewBox="-4 -97 1404 184" width="1404" height="184" style="max-width:1615px" aria-hidden="true" focusable="false"><g class="dg-links"><g class="dg-link" style="--i:0"><path class="dg-line" pathLength="1" d="M196.0 23.8Q698.0 -92.8 1200.0 23.8"/><path class="dg-head" d="M1200.0 23.8L1189.0 26.9L1191.5 16.2Z"/></g><g class="dg-link" style="--i:1"><path class="dg-line" pathLength="1" d="M598.0 27.5L798.0 27.5"/><path class="dg-head" d="M798.0 27.5L788.0 33.0L788.0 22.0Z"/></g><g class="dg-link" style="--i:2"><path class="dg-line" pathLength="1" d="M1000.0 35.5L1200.0 35.5"/><path class="dg-head" d="M1200.0 35.5L1190.0 41.0L1190.0 30.0Z"/></g><g class="dg-link dg-ans" style="--i:3"><path class="dg-line" d="M798.0 43.5L598.0 43.5"/><path class="dg-head" d="M598.0 43.5L608.0 38.0L608.0 49.0Z"/></g></g><g class="dg-nodes"><g class="dg-node dg-c1"><rect class="dg-bar" x="0.0" y="0.0" width="190.0" height="71.0" rx="12"/><rect class="dg-bg" x="0.0" y="4.0" width="190.0" height="67.0" rx="12"/><rect class="dg-edge" x="0.0" y="0.0" width="190.0" height="71.0" rx="12"/><text class="dg-label" x="95.0" y="31.0" text-anchor="middle">Data rights holder</text><text class="dg-sub" x="95.0" y="53.0" text-anchor="middle">decides</text></g><g class="dg-node dg-c2"><rect class="dg-bar" x="402.0" y="0.0" width="190.0" height="71.0" rx="12"/><rect class="dg-bg" x="402.0" y="4.0" width="190.0" height="67.0" rx="12"/><rect class="dg-edge" x="402.0" y="0.0" width="190.0" height="71.0" rx="12"/><text class="dg-label" x="497.0" y="31.0" text-anchor="middle">Service Consumer</text><text class="dg-sub" x="497.0" y="53.0" text-anchor="middle">asks</text></g><g class="dg-node dg-c3 dg-you"><rect class="dg-bar" x="804.0" y="0.0" width="190.0" height="71.0" rx="12"/><rect class="dg-bg" x="804.0" y="4.0" width="190.0" height="67.0" rx="12"/><rect class="dg-edge" x="804.0" y="0.0" width="190.0" height="71.0" rx="12"/><text class="dg-label" x="899.0" y="31.0" text-anchor="middle">Service Provider</text><text class="dg-sub" x="899.0" y="53.0" text-anchor="middle">checks and answers</text></g><g class="dg-node dg-c4"><rect class="dg-bar" x="1206.0" y="0.0" width="190.0" height="71.0" rx="12"/><rect class="dg-bg" x="1206.0" y="4.0" width="190.0" height="67.0" rx="12"/><rect class="dg-edge" x="1206.0" y="0.0" width="190.0" height="71.0" rx="12"/><text class="dg-label" x="1301.0" y="31.0" text-anchor="middle">Registries</text><text class="dg-sub" x="1301.0" y="53.0" text-anchor="middle">admitted? entitled?</text></g></g><g class="dg-pills"><g class="dg-pill" style="--i:0"><rect x="606.0" y="-47.5" width="184" height="26" rx="13"/><text x="698.0" y="-30.0" text-anchor="middle">delegation + licence</text></g><g class="dg-pill" style="--i:1"><rect x="626.0" y="-12.5" width="144" height="26" rx="13"/><text x="698.0" y="5.0" text-anchor="middle">request + proof</text></g><g class="dg-pill" style="--i:2"><rect x="1067.0" y="22.5" width="66" height="26" rx="13"/><text x="1100.0" y="40.0" text-anchor="middle">check</text></g><g class="dg-pill dg-ans" style="--i:3"><rect x="661.5" y="57.5" width="73" height="26" rx="13"/><text x="698.0" y="75.0" text-anchor="middle">answer</text></g></g></svg><svg class="dg-svg dg-tall" viewBox="8 -4 290 458" width="290" height="458" style="max-width:345px" aria-hidden="true" focusable="false"><g class="dg-links"><g class="dg-link" style="--i:0"><path class="dg-line" pathLength="1" d="M22.0 35.5H20.0Q12.0 35.5 12.0 43.5V406.5Q12.0 414.5 20.0 414.5H20.0"/><path class="dg-head" d="M20.0 414.5L10.0 420.0L10.0 409.0Z"/></g><g class="dg-link" style="--i:1"><path class="dg-line" pathLength="1" d="M48.0 192.0V258.0"/><path class="dg-head" d="M48.0 258.0L42.5 248.0L53.5 248.0Z"/></g><g class="dg-link" style="--i:2"><path class="dg-line" pathLength="1" d="M159.0 341.0V373.0"/><path class="dg-head" d="M159.0 373.0L153.5 363.0L164.5 363.0Z"/></g><g class="dg-link dg-ans" style="--i:3"><path class="dg-line" d="M72.0 258.0V192.0"/><path class="dg-head" d="M72.0 192.0L77.5 202.0L66.5 202.0Z"/></g></g><g class="dg-nodes"><g class="dg-node dg-c1"><rect class="dg-bar" x="24.0" y="0.0" width="270.0" height="71.0" rx="12"/><rect class="dg-bg" x="24.0" y="4.0" width="270.0" height="67.0" rx="12"/><rect class="dg-edge" x="24.0" y="0.0" width="270.0" height="71.0" rx="12"/><text class="dg-label" x="159.0" y="31.0" text-anchor="middle">Data rights holder</text><text class="dg-sub" x="159.0" y="53.0" text-anchor="middle">decides</text></g><g class="dg-node dg-c2"><rect class="dg-bar" x="24.0" y="115.0" width="270.0" height="71.0" rx="12"/><rect class="dg-bg" x="24.0" y="119.0" width="270.0" height="67.0" rx="12"/><rect class="dg-edge" x="24.0" y="115.0" width="270.0" height="71.0" rx="12"/><text class="dg-label" x="159.0" y="146.0" text-anchor="middle">Service Consumer</text><text class="dg-sub" x="159.0" y="168.0" text-anchor="middle">asks</text></g><g class="dg-node dg-c3 dg-you"><rect class="dg-bar" x="24.0" y="264.0" width="270.0" height="71.0" rx="12"/><rect class="dg-bg" x="24.0" y="268.0" width="270.0" height="67.0" rx="12"/><rect class="dg-edge" x="24.0" y="264.0" width="270.0" height="71.0" rx="12"/><text class="dg-label" x="159.0" y="295.0" text-anchor="middle">Service Provider</text><text class="dg-sub" x="159.0" y="317.0" text-anchor="middle">checks and answers</text></g><g class="dg-node dg-c4"><rect class="dg-bar" x="24.0" y="379.0" width="270.0" height="71.0" rx="12"/><rect class="dg-bg" x="24.0" y="383.0" width="270.0" height="67.0" rx="12"/><rect class="dg-edge" x="24.0" y="379.0" width="270.0" height="71.0" rx="12"/><text class="dg-label" x="159.0" y="410.0" text-anchor="middle">Registries</text><text class="dg-sub" x="159.0" y="432.0" text-anchor="middle">admitted? entitled?</text></g></g><g class="dg-pills"><g class="dg-pill" style="--i:0"><rect x="38.0" y="80.0" width="184" height="26" rx="13"/><text x="130.0" y="97.5" text-anchor="middle">delegation + licence</text></g><g class="dg-pill" style="--i:1"><rect x="86.0" y="195.0" width="144" height="26" rx="13"/><text x="158.0" y="212.5" text-anchor="middle">request + proof</text></g><g class="dg-pill" style="--i:2"><rect x="173.0" y="344.0" width="66" height="26" rx="13"/><text x="206.0" y="361.5" text-anchor="middle">check</text></g><g class="dg-pill dg-ans" style="--i:3"><rect x="86.0" y="229.0" width="73" height="26" rx="13"/><text x="122.5" y="246.5" text-anchor="middle">answer</text></g></g></svg><svg class="dg-svg dg-mid" viewBox="8 -4 332 342" width="332" height="342" style="max-width:382px" aria-hidden="true" focusable="false"><g class="dg-links"><g class="dg-link" style="--i:0"><path class="dg-line" pathLength="1" d="M22.0 27.5H20.0Q12.0 27.5 12.0 35.5V298.5Q12.0 306.5 20.0 306.5H20.0"/><path class="dg-head" d="M20.0 306.5L10.0 312.0L10.0 301.0Z"/></g><g class="dg-link" style="--i:1"><path class="dg-line" pathLength="1" d="M156.0 154.0V180.0"/><path class="dg-head" d="M156.0 180.0L150.5 170.0L161.5 170.0Z"/></g><g class="dg-link" style="--i:2"><path class="dg-line" pathLength="1" d="M179.0 247.0V273.0"/><path class="dg-head" d="M179.0 273.0L173.5 263.0L184.5 263.0Z"/></g><g class="dg-link dg-ans" style="--i:3"><path class="dg-line" d="M180.0 180.0V154.0"/><path class="dg-head" d="M180.0 154.0L185.5 164.0L174.5 164.0Z"/></g></g><g class="dg-nodes"><g class="dg-node dg-c1"><rect class="dg-bar" x="24.0" y="0.0" width="310.0" height="55.0" rx="12"/><rect class="dg-bg" x="24.0" y="4.0" width="310.0" height="51.0" rx="12"/><rect class="dg-edge" x="24.0" y="0.0" width="310.0" height="55.0" rx="12"/><text class="dg-label" x="179.0" y="23.0" text-anchor="middle">Data rights holder</text><text class="dg-sub" x="179.0" y="45.0" text-anchor="middle">decides</text></g><g class="dg-node dg-c2"><rect class="dg-bar" x="24.0" y="93.0" width="310.0" height="55.0" rx="12"/><rect class="dg-bg" x="24.0" y="97.0" width="310.0" height="51.0" rx="12"/><rect class="dg-edge" x="24.0" y="93.0" width="310.0" height="55.0" rx="12"/><text class="dg-label" x="179.0" y="116.0" text-anchor="middle">Service Consumer</text><text class="dg-sub" x="179.0" y="138.0" text-anchor="middle">asks</text></g><g class="dg-node dg-c3 dg-you"><rect class="dg-bar" x="24.0" y="186.0" width="310.0" height="55.0" rx="12"/><rect class="dg-bg" x="24.0" y="190.0" width="310.0" height="51.0" rx="12"/><rect class="dg-edge" x="24.0" y="186.0" width="310.0" height="55.0" rx="12"/><text class="dg-label" x="179.0" y="209.0" text-anchor="middle">Service Provider</text><text class="dg-sub" x="179.0" y="231.0" text-anchor="middle">checks and answers</text></g><g class="dg-node dg-c4"><rect class="dg-bar" x="24.0" y="279.0" width="310.0" height="55.0" rx="12"/><rect class="dg-bg" x="24.0" y="283.0" width="310.0" height="51.0" rx="12"/><rect class="dg-edge" x="24.0" y="279.0" width="310.0" height="55.0" rx="12"/><text class="dg-label" x="179.0" y="302.0" text-anchor="middle">Registries</text><text class="dg-sub" x="179.0" y="324.0" text-anchor="middle">admitted? entitled?</text></g></g><g class="dg-pills"><g class="dg-pill" style="--i:0"><rect x="30.0" y="61.0" width="184" height="26" rx="13"/><text x="122.0" y="78.5" text-anchor="middle">delegation + licence</text></g><g class="dg-pill" style="--i:1"><rect x="192.0" y="154.0" width="144" height="26" rx="13"/><text x="264.0" y="171.5" text-anchor="middle">request + proof</text></g><g class="dg-pill" style="--i:2"><rect x="191.0" y="247.0" width="66" height="26" rx="13"/><text x="224.0" y="264.5" text-anchor="middle">check</text></g><g class="dg-pill dg-ans" style="--i:3"><rect x="71.0" y="154.0" width="73" height="26" rx="13"/><text x="107.5" y="171.5" text-anchor="middle">answer</text></g></g></svg></div>
+  <div class="sr">
+<p>The data rights holder records a delegation with a licence in the registries; the service consumer sends a request with proof to the service provider; the service provider checks the registries and answers.</p>    <p>Who takes part:</p>
+    <ul><li>Data rights holder (decides)</li><li>Service Consumer (asks)</li><li>Service Provider (checks and answers), that is you</li><li>Registries (admitted? entitled?)</li></ul>
+<p>What passes between them:</p>
+    <ol><li>Data rights holder to Registries: delegation + licence</li><li>Service Consumer to Service Provider: request + proof</li><li>Service Provider to Registries: check</li><li>Service Provider to Service Consumer: answer (the answer)</li></ol>  </div>
+</figure>
+
+
+</div>      </div>
+    </div>
+  </section>  <section class="section layout-stack">    <div class="wrap">
+      <div class="plain">
+      <div class="stack"><h2 class="h2">Your role in four points</h2>
+
+<ul class="facts" id="facts" data-n="4">
+  <li class="fact"><span class="fact-icon"><svg class="kit-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></span><p class="fact-label">What you get</p><p class="fact-text">Specifications, Developer Portal, test environment, open-source references, support desk.</p></li>
+  <li class="fact"><span class="fact-icon"><svg class="kit-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></span><p class="fact-label">What you do yourself</p><p class="fact-text">Implement your role, test it, pass the conformance test if you answer requests.</p></li>
+  <li class="fact"><span class="fact-icon"><svg class="kit-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.6A4.5 4.5 0 0 0 9 12a4.5 4.5 0 0 0 6.5 3.4M7.5 10.8h5M7.5 13.2h5"/></svg></span><p class="fact-label">What it costs</p><p class="fact-text">Specifications, portal and test environment are free. Participant fee: not published, ask.</p></li>
+  <li class="fact"><span class="fact-icon"><svg class="kit-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></svg></span><p class="fact-label">Your first step</p><p class="fact-text">Find your role and data space; read its getting-started guide.</p></li>
+</ul>
+
+
+<details class="disclosure">
+  <summary><span class="dc-more">More detail</span><span class="dc-less">Less detail</span></summary>
+  <div class="dc-body prose"><ul><li><strong>What you get:</strong> open specifications (APIs, credential schemas, licences), the Developer Portal, a test environment, open-source reference implementations and a support desk.</li><li><strong>What you do yourself:</strong> implement what your system's role requires, test it, and, if your system answers requests, pass the conformance test. Your organisation joins as a participant: it signs the <a href="/ishare-preview/glossary/#accession-agreement">Accession Agreement</a>, holds a party identifier and is admitted by a Participant Registry, usually that of a data space.</li><li><strong>What it costs:</strong> the specifications, the Developer Portal and the test environment are free; an account for the test environment's user interface is available on request: <a href="mailto:info@ishare.eu?subject=Test%20environment%20account">e-mail info@ishare.eu</a>. Whether a participant fee applies is not published: ask the Foundation.</li><li><strong>Your first step:</strong> find out which role your system plays and in which data space, then read the getting-started guide for that role on the Developer Portal.</li></ul></div>
+</details>
+
+
+</div>
+      </div>
+    </div>
+  </section>
+  <section class="section layout-stack">    <div class="wrap">
+      <div class="panel">
+      <div class="stack"><h2 class="h2">Two generations: tokens and credentials</h2>
+
+<div class="prose"><p>iSHARE exists in two generations. Build for the one your <a class="term" href="/ishare-preview/glossary/#data-space" data-def="A group of organisations that agree on common rules and technology to share data for a shared purpose." title="A group of organisations that agree on common rules and technology to share data for a shared purpose.">data space</a> uses: DVU, DMI, BDI and DSGO all use iSHARE 2 today.</p></div>
+<div class="tabs" data-tabs id="tabs">
+  <div class="tab-list" role="tablist" aria-label="The two generations">
+<button type="button" role="tab" id="tab-ishare-2" aria-controls="ishare-2" aria-selected="true">iSHARE 2</button><button type="button" role="tab" id="tab-version-3" aria-controls="version-3" aria-selected="false">Version 3</button>  </div>
+  <h3 class="tab-acc"><button type="button" id="acc-ishare-2" aria-expanded="true" aria-controls="ishare-2" data-tab-acc>iSHARE 2</button></h3>
+  <div class="tab-panel" role="tabpanel" id="ishare-2" aria-labelledby="tab-ishare-2">
+    <div class="tab-cols"><div class="tab-side">
+    <div class="tab-head">
+      <h3 class="tab-title">iSHARE 2</h3>
+    </div>
+    </div>
+    <div class="stack"><div class="prose"><p>The delegation and its usage licence travel in OAuth tokens (OAuth is a widely used standard for passing a permission along with a request), and the <a class="term" href="/ishare-preview/glossary/#authorisation-registry" data-def="The record of who has been given which permission, under which licence, with the evidence to prove it." title="The record of who has been given which permission, under which licence, with the evidence to prove it.">Authorisation Registry</a> provides the delegation evidence.</p></div>
+</div></div>
+  </div>
+  <h3 class="tab-acc"><button type="button" id="acc-version-3" aria-expanded="false" aria-controls="version-3" data-tab-acc>Version 3</button></h3>
+  <div class="tab-panel" role="tabpanel" id="version-3" aria-labelledby="tab-version-3" data-hidden>
+    <div class="tab-cols"><div class="tab-side">
+    <div class="tab-head">
+      <h3 class="tab-title">Version 3</h3>
+    </div>
+    </div>
+    <div class="stack"><div class="prose"><p>The same delegation travels as a W3C <a class="term" href="/ishare-preview/glossary/#verifiable-credential" data-def="A digital certificate that anyone can check for authenticity without asking the issuer each time." title="A digital certificate that anyone can check for authenticity without asking the issuer each time.">Verifiable Credential</a>, a digital certificate that anyone can check without asking the <a class="term" href="/ishare-preview/glossary/#issuer" data-def="An organisation that hands out digital proofs, called credentials, which others can check." title="An organisation that hands out digital proofs, called credentials, which others can check.">issuer</a> each time. This is in line with the European Digital Identity ecosystem.</p></div>
+</div></div>
+  </div>
+</div>
+<div class="tlk" id="timeline" data-n="5" data-row data-draw>
+  <ol class="tlk-track" data-row-track tabindex="0" aria-label="Releases">
+    <li class="tlk-item">
+      <p class="tlk-date">30 October 2023</p>
+      <h3 class="tlk-title">2.0</h3>
+    </li>
+    <li class="tlk-item">
+      <p class="tlk-date">7 March 2025</p>
+      <h3 class="tlk-title">2.1</h3>
+    </li>
+    <li class="tlk-item">
+      <p class="tlk-date">13 June 2025</p>
+      <h3 class="tlk-title">2.2</h3>
+    </li>
+    <li class="tlk-item">
+      <p class="tlk-date">21 November 2025</p>
+      <h3 class="tlk-title">3.0</h3>
+    </li>
+    <li class="tlk-item">
+      <p class="tlk-date">9 November 2026</p>
+      <h3 class="tlk-title">3.0.1, the current version</h3>
+<p class="tlk-text">The Developer Portal follows 3.0.1 and keeps the documentation for 2.2, 2.1.1, 2.1 and 2.0.1.</p><a class="link-arrow" href="https://framework.ishare.eu/releases/version-history" rel="noopener" target="_blank">Framework version history<span class="sr">: 3.0.1, the current version</span><span class="ext" aria-hidden="true">↗</span><span class="sr"> (other website)</span></a>    </li>
+  </ol>
+  <div class="row-nav">
+  <p class="row-status" data-row-status data-of="{i} of {n}" aria-live="polite">1 of 5</p>
+  <span class="row-dots" data-row-dots aria-hidden="true"></span>
+  <button type="button" class="carousel-btn" data-row-prev aria-label="Previous: Releases" disabled>←</button>
+  <button type="button" class="carousel-btn" data-row-next aria-label="Next: Releases">→</button>
+</div>
+
+</div>
+
+
+<div class="prose"><p>The Developer Portal documents both. Whether one service can support both, the Foundation advises per case: <a href="https://support.ishare.eu/support/tickets/new" rel="noopener" target="_blank">ask the support desk<span class="ext" aria-hidden="true">↗</span><span class="sr"> (other website)</span></a> or <a href="/ishare-preview/contact/?topic=developer#contact-form">ask a question</a>.</p></div>
+<div class="explainer" id="request-flow" data-explainer data-n="5" data-steps="5" data-step-word="Step" aria-labelledby="request-flow-title">
+  <div class="ex-head">
+<h2 class="h2 ex-title" id="request-flow-title">What a request looks like, step by step</h2><div class="prose ex-intro"><p>A service consumer asks a service provider for data on behalf of a data rights holder.</p></div>  </div>
+  <div class="ex-body">
+    <div class="ex-stage" data-ex-stage>
+      <ul class="ex-actors">
+        <li class="ex-actor" id="request-flow-a1" data-actor="holder"><span class="ex-actor-label">Data rights holder</span> <span class="ex-actor-sub">decides</span></li>
+        <li class="ex-actor" id="request-flow-a2" data-actor="consumer"><span class="ex-actor-label">Service Consumer</span> <span class="ex-actor-sub">asks</span></li>
+        <li class="ex-actor" id="request-flow-a3" data-actor="provider"><span class="ex-actor-label">Service Provider</span> <span class="ex-actor-sub">checks and answers</span></li>
+        <li class="ex-actor" id="request-flow-a4" data-actor="pr"><span class="ex-actor-label">Participant Registry</span> <span class="ex-actor-sub">who is admitted</span></li>
+        <li class="ex-actor" id="request-flow-a5" data-actor="ar"><span class="ex-actor-label">Authorisation Registry</span> <span class="ex-actor-sub">what was delegated</span></li>
+      </ul>
+    </div>
+    <div class="ex-panel">
+      <div class="ex-controls" data-ex-controls hidden>
+        <div class="ex-nav" role="group" aria-labelledby="request-flow-title">
+          <button type="button" class="ex-arrow" data-ex-prev aria-label="Previous step"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m15 6-6 6 6 6"/></svg></button>
+          <button type="button" class="ex-pill" data-ex-go="0" aria-controls="request-flow-s1" aria-label="Step 1: Delegate">1</button>
+          <button type="button" class="ex-pill" data-ex-go="1" aria-controls="request-flow-s2" aria-label="Step 2: Ask">2</button>
+          <button type="button" class="ex-pill" data-ex-go="2" aria-controls="request-flow-s3" aria-label="Step 3: Check the party">3</button>
+          <button type="button" class="ex-pill" data-ex-go="3" aria-controls="request-flow-s4" aria-label="Step 4: Check the rights">4</button>
+          <button type="button" class="ex-pill" data-ex-go="4" aria-controls="request-flow-s5" aria-label="Step 5: Answer, under licence">5</button>
+          <button type="button" class="ex-arrow" data-ex-next aria-label="Next step"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></button>
+        </div>
+        <div class="ex-play">
+          <button type="button" class="ex-btn" data-ex-toggle data-play="Play" data-pause="Pause"><svg class="ex-i-play" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5.5v13l10.5-6.5z"/></svg><svg class="ex-i-pause" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg><span data-ex-toggle-text>Play</span></button>
+          <button type="button" class="ex-btn" data-ex-replay><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="ex-i-line" d="M4.5 12a7.5 7.5 0 1 0 2.2-5.3M4.5 4v4h4"/></svg><span>Replay</span></button>
+        </div>
+      </div>
+      <ol class="ex-steps">
+        <li class="ex-step" id="request-flow-s1" data-from="holder" data-to="ar">
+          <h3 class="ex-step-title">1 · Delegate</h3>
+          <p class="ex-route"><span class="ex-route-who">Data rights holder</span> <span aria-hidden="true">→</span><span class="sr">to</span> <span class="ex-route-who">Authorisation Registry</span>: <span class="ex-route-what">delegation + licence</span></p>
+          <div class="ex-step-text"><p>The data rights holder decides who may access which data and attaches an iSHARE usage licence. The delegation is recorded in an Authorisation Registry, or issued as a Verifiable Credential by a certified party.</p></div>
+        </li>
+        <li class="ex-step" id="request-flow-s2" data-from="consumer" data-to="provider">
+          <h3 class="ex-step-title">2 · Ask</h3>
+          <p class="ex-route"><span class="ex-route-who">Service Consumer</span> <span aria-hidden="true">→</span><span class="sr">to</span> <span class="ex-route-who">Service Provider</span>: <span class="ex-route-what">request + proof</span></p>
+          <div class="ex-step-text"><p>The service consumer sends its request to the service provider. It proves who it is, on whose behalf it acts and under which delegation.</p></div>
+        </li>
+        <li class="ex-step" id="request-flow-s3" data-from="provider" data-to="pr">
+          <h3 class="ex-step-title">3 · Check the party</h3>
+          <p class="ex-route"><span class="ex-route-who">Service Provider</span> <span aria-hidden="true">→</span><span class="sr">to</span> <span class="ex-route-who">Participant Registry</span>: <span class="ex-route-what">admitted?</span></p>
+<p class="ex-route ex-route-back"><span class="ex-route-who">Participant Registry</span> <span aria-hidden="true">→</span><span class="sr">back to</span> <span class="ex-route-who">Service Provider</span>: <span class="ex-route-what">participant status</span></p>          <div class="ex-step-text"><p>The service provider checks that the consumer is a registered iSHARE participant.</p></div>
+        </li>
+        <li class="ex-step" id="request-flow-s4" data-from="provider" data-to="ar">
+          <h3 class="ex-step-title">4 · Check the rights</h3>
+          <p class="ex-route"><span class="ex-route-who">Service Provider</span> <span aria-hidden="true">→</span><span class="sr">to</span> <span class="ex-route-who">Authorisation Registry</span>: <span class="ex-route-what">entitled?</span></p>
+<p class="ex-route ex-route-back"><span class="ex-route-who">Authorisation Registry</span> <span aria-hidden="true">→</span><span class="sr">back to</span> <span class="ex-route-who">Service Provider</span>: <span class="ex-route-what">delegation evidence</span></p>          <div class="ex-step-text"><p>The service provider checks that the consumer is entitled to this data. In iSHARE 2 the delegation evidence comes from the Authorisation Registry; in v3 it is a Verifiable Credential.</p></div>
+        </li>
+        <li class="ex-step" id="request-flow-s5" data-from="provider" data-to="consumer">
+          <h3 class="ex-step-title">5 · Answer, under licence</h3>
+          <p class="ex-route"><span class="ex-route-who">Service Provider</span> <span aria-hidden="true">→</span><span class="sr">to</span> <span class="ex-route-who">Service Consumer</span>: <span class="ex-route-what">answer</span></p>
+          <div class="ex-step-text"><p>The service provider returns only what was delegated. The licence defines what the consumer may do with the answer, and it is legally binding.</p></div>
+        </li>
+      </ol>
+      <div class="ex-progress" aria-hidden="true" hidden><span></span></div>
+      <p class="sr" aria-live="polite" data-ex-live></p>
+    </div>
+  </div>
+<div class="ex-caption"><p>When a person asks instead of a system, an Identity Provider confirms who that person is first.</p></div></div>
+</div>
+      </div>
+    </div>
+  </section>
+  <section class="section layout-stack">    <div class="wrap">
+      <div class="plain">
+      <div class="stack"><h2 class="h2">Who takes part in a request</h2>
+
+<div class="prose"><p>One organisation can combine several roles. The first three are adhering roles: ordinary participants. The registries and <a class="term" href="/ishare-preview/glossary/#identity-provider" data-def="A service that confirms who a person is when a person, rather than a system, asks for data." title="A service that confirms who a person is when a person, rather than a system, asks for data.">identity providers</a> are certified roles: they need certification, role-specific criteria beyond the Terms of Use every participant follows.</p></div>
+<div class="kc" id="carousel" data-n="7" data-row role="region" aria-roledescription="carousel" aria-label="Roles in a request">
+  <ul class="kc-track" data-row-track tabindex="0">
+    <li class="kc-card is-link">
+<span class="kc-icon"><svg class="kit-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4"/><path d="m10.8 12.2 8.7-8.7M16.5 6.5l2.5 2.5M14 9l2 2"/></svg></span>
+      <div class="kc-body">
+        <h3 class="kc-title"><a href="/ishare-preview/glossary/#data-rights-holder">Data rights holder</a></h3>
+<p class="kc-text">The organisation or person entitled to decide who may access the data, for what purpose and on what terms.</p><details class="disclosure dc-small dc-card">
+  <summary><span class="dc-more">More detail</span><span class="dc-less">Less detail</span></summary>
+  <div class="dc-body prose"><p>Entitled Party in the specifications.</p></div>
+</details>
+<span class="kc-cta" aria-hidden="true">In the glossary →</span>      </div>
+    </li>
+    <li class="kc-card">
+<span class="kc-icon"><svg class="kit-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="8" rx="3"/><path d="M12 8V4.5M9.5 13h.01M14.5 13h.01M9.5 16.2h5M2.5 12.5v2.5M21.5 12.5v2.5"/><circle cx="12" cy="3.8" r=".9"/></svg></span>
+      <div class="kc-body">
+        <h3 class="kc-title">Service Consumer</h3>
+<p class="kc-text">The party, or its system or AI agent, that asks for data or a service.</p>      </div>
+    </li>
+    <li class="kc-card">
+<span class="kc-icon"><svg class="kit-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5.5" rx="7" ry="2.5"/><path d="M5 5.5v13c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-13M5 12c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5"/></svg></span>
+      <div class="kc-body">
+        <h3 class="kc-title">Service Provider</h3>
+<p class="kc-text">The system that holds the data or offers the service, and answers requests after the checks shown above.</p>      </div>
+    </li>
+    <li class="kc-card is-link">
+<span class="kc-icon"><svg class="kit-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8.5" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 5.2a3.5 3.5 0 0 1 0 6.6M18 14.3a6.5 6.5 0 0 1 3.5 5.7"/></svg></span>
+      <div class="kc-body">
+        <h3 class="kc-title"><a href="/ishare-preview/glossary/#participant-registry">Participant Registry</a></h3>
+<p class="kc-text">Admits participants and keeps the register anyone can check.</p><span class="kc-cta" aria-hidden="true">In the glossary →</span>      </div>
+    </li>
+    <li class="kc-card is-link">
+<span class="kc-icon"><svg class="kit-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10.5" rx="2"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3M12 14.5v2.5"/></svg></span>
+      <div class="kc-body">
+        <h3 class="kc-title"><a href="/ishare-preview/glossary/#authorisation-registry">Authorisation Registry</a></h3>
+<p class="kc-text">Records what data rights holders delegate, with the licence, and provides the evidence.</p><span class="kc-cta" aria-hidden="true">In the glossary →</span>      </div>
+    </li>
+    <li class="kc-card is-link">
+<span class="kc-icon"><svg class="kit-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" rx="2"/><circle cx="9" cy="11" r="2.2"/><path d="M5.8 16a3.4 3.4 0 0 1 6.4 0M14.5 10h4M14.5 13.5h3"/></svg></span>
+      <div class="kc-body">
+        <h3 class="kc-title"><a href="/ishare-preview/glossary/#identity-provider">Identity Provider</a></h3>
+<p class="kc-text">Confirms who a person is, when a person rather than a system asks.</p><details class="disclosure dc-small dc-card">
+  <summary><span class="dc-more">More detail</span><span class="dc-less">Less detail</span></summary>
+  <div class="dc-body prose"><p>An Identity Broker connects a service provider to several identity providers.</p></div>
+</details>
+<span class="kc-cta" aria-hidden="true">In the glossary →</span>      </div>
+    </li>
+    <li class="kc-card">
+<span class="kc-icon"><svg class="kit-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4.5 6v5.5c0 4.6 3.1 8.2 7.5 9.5 4.4-1.3 7.5-4.9 7.5-9.5V6z"/><path d="m8.8 12 2.2 2.2 4.2-4.4"/></svg></span>
+      <div class="kc-body">
+        <h3 class="kc-title">Scheme Owner</h3>
+<p class="kc-text">The iSHARE Foundation. It maintains the framework and admits Certified Parties.</p>      </div>
+    </li>
+  </ul>
+  <div class="row-nav">
+  <p class="row-status" data-row-status data-of="{i} of {n}" aria-live="polite">1 of 7</p>
+  <span class="row-dots" data-row-dots aria-hidden="true"></span>
+  <button type="button" class="carousel-btn" data-row-prev aria-label="Previous: Roles in a request" disabled>←</button>
+  <button type="button" class="carousel-btn" data-row-next aria-label="Next: Roles in a request">→</button>
+</div>
+
+</div>
+
+
+</div>
+      </div>
+    </div>
+  </section>
+  <section class="section layout-stack">    <div class="wrap">
+      <div class="panel">
+      <div class="stack"><h2 class="h2">What you need to build or arrange</h2>
+
+<div class="tabs" data-tabs id="tabs-2">
+  <div class="tab-list" role="tablist" aria-label="What you need to build or arrange">
+<button type="button" role="tab" id="tab-every-participant" aria-controls="every-participant" aria-selected="true">Every participant</button><button type="button" role="tab" id="tab-answering-requests" aria-controls="answering-requests" aria-selected="false">Answering requests</button><button type="button" role="tab" id="tab-asking-for-data" aria-controls="asking-for-data" aria-selected="false">Asking for data</button><button type="button" role="tab" id="tab-people-logging-in" aria-controls="people-logging-in" aria-selected="false">People logging in</button>  </div>
+  <h3 class="tab-acc"><button type="button" id="acc-every-participant" aria-expanded="true" aria-controls="every-participant" data-tab-acc>Every participant</button></h3>
+  <div class="tab-panel" role="tabpanel" id="every-participant" aria-labelledby="tab-every-participant">
+    <div class="tab-cols"><div class="tab-side">
+    <div class="tab-head">
+      <h3 class="tab-title">Every participant</h3>
+    </div>
+    </div>
+    <div class="stack"><dl class="kv" id="keyvalue">
+<div class="kv-row"><dt>Party identifier</dt><dd>Your organisation's unique identifier in iSHARE, derived automatically from your identification credential (<a href="https://framework.ishare.eu/detailed-descriptions/operational/operational-processes/admission" rel="noopener" target="_blank">admission process<span class="ext" aria-hidden="true">↗</span><span class="sr"> (other website)</span></a>).</dd></div><div class="kv-row"><dt>eIDAS certificate</dt><dd>A qualified certificate (electronic seal) for service providers and systems that ask automatically; others may register through a certified Identity Provider.</dd></div><div class="kv-row"><dt>Agreement</dt><dd>A signed Accession Agreement, and admission by a Participant Registry.</dd></div><div class="kv-row"><dt>Lead times</dt><dd>Participant verification up to 5 working days; Certified Party about 4 weeks. eIDAS certificate time and cost: not stated by iSHARE.</dd></div></dl>
+
+
+<details class="disclosure">
+  <summary><span class="dc-more">More detail</span><span class="dc-less">Less detail</span></summary>
+  <div class="dc-body prose"><ul><li>A <a href="/ishare-preview/glossary/#party-identifier">party identifier</a>: the unique identifier your organisation is known by in iSHARE. In the current framework it is derived automatically from your identification credential (<a href="https://framework.ishare.eu/detailed-descriptions/operational/operational-processes/admission" rel="noopener" target="_blank">admission process<span class="ext" aria-hidden="true">↗</span><span class="sr"> (other website)</span></a>); the test participants on the Developer Portal show the format.</li><li>An <a href="/ishare-preview/glossary/#eidas">eIDAS</a> qualified certificate (an electronic seal: an organisation's digital stamp, legally recognised in the EU) for service providers and for systems that ask for data automatically. Other participants may register through a certified Identity Provider. Test certificates are on the Developer Portal. Version 2.1 (March 2025) replaced PKIoverheid certificates with eIDAS-based ones (<a href="/ishare-preview/2025/03/20/where-trust-meets-transformation/">release of version 2.1</a>).</li><li>A signed Accession Agreement, and admission by a Participant Registry.</li><li>Lead times to plan for: verification of a participant takes up to 5 working days, and for a Certified Party about 4 weeks. Where to obtain an eIDAS qualified certificate, how long that takes and what it costs is not stated on iSHARE's sites, so allow for it separately.</li></ul></div>
+</details>
+
+
+</div></div>
+  </div>
+  <h3 class="tab-acc"><button type="button" id="acc-answering-requests" aria-expanded="false" aria-controls="answering-requests" data-tab-acc>Answering requests</button></h3>
+  <div class="tab-panel" role="tabpanel" id="answering-requests" aria-labelledby="tab-answering-requests" data-hidden>
+    <div class="tab-cols"><div class="tab-side">
+    <div class="tab-head">
+      <h3 class="tab-title">Answering requests</h3>
+    </div>
+    </div>
+    <div class="stack"><div class="prose"><p>If your system answers requests (<a class="term" href="/ishare-preview/glossary/#service-provider" data-def="The party that offers data or a service and answers requests." title="The party that offers data or a service and answers requests.">Service Provider</a>):</p></div>
+<div class="prose"><ul><li>The endpoints the Developer Portal specifies for the Service Provider role.</li><li>Before answering, two checks: is the consumer an admitted participant, and does the delegation evidence cover what it asks?</li><li>Answers that contain only what was delegated, under the licence that applies.</li><li>A passed conformance test, with the Conformance Test Tool.</li></ul></div>
+</div></div>
+  </div>
+  <h3 class="tab-acc"><button type="button" id="acc-asking-for-data" aria-expanded="false" aria-controls="asking-for-data" data-tab-acc>Asking for data</button></h3>
+  <div class="tab-panel" role="tabpanel" id="asking-for-data" aria-labelledby="tab-asking-for-data" data-hidden>
+    <div class="tab-cols"><div class="tab-side">
+    <div class="tab-head">
+      <h3 class="tab-title">Asking for data</h3>
+    </div>
+    </div>
+    <div class="stack"><div class="prose"><p>If your system asks for data (<a class="term" href="/ishare-preview/glossary/#service-consumer" data-def="The party that asks for data or a service for a specific purpose." title="The party that asks for data or a service for a specific purpose.">Service Consumer</a>):</p></div>
+<div class="prose"><ul><li>Authentication as your organisation.</li><li>The delegation evidence that shows on whose behalf you act.</li><li>Handling of the answer within the terms of its <a class="term" href="/ishare-preview/glossary/#licence" data-def="The terms attached to a delegation: what the receiving party may do with the data, for what purpose and on what terms." title="The terms attached to a delegation: what the receiving party may do with the data, for what purpose and on what terms.">licence</a>. The licences are published as a catalogue and as one machine-readable file.</li></ul></div>
+</div></div>
+  </div>
+  <h3 class="tab-acc"><button type="button" id="acc-people-logging-in" aria-expanded="false" aria-controls="people-logging-in" data-tab-acc>People logging in</button></h3>
+  <div class="tab-panel" role="tabpanel" id="people-logging-in" aria-labelledby="tab-people-logging-in" data-hidden>
+    <div class="tab-cols"><div class="tab-side">
+    <div class="tab-head">
+      <h3 class="tab-title">People logging in</h3>
+    </div>
+    </div>
+    <div class="stack"><div class="prose"><p>If people log in (human to machine):</p></div>
+<div class="prose"><ul><li>A connection to an Identity Provider, or to an Identity Broker that connects you to several.</li></ul></div>
+</div></div>
+  </div>
+</div>
+</div>
+      </div>
+    </div>
+  </section>
+  <section class="section layout-stack">    <div class="wrap">
+      <div class="plain">
+      <div class="stack"><h2 class="h2">Where everything is</h2>
+
+<ul class="cards cards-warm">
+  <li class="card is-link">
+    <div class="card-body">
+      <h3 class="card-title"><a href="https://dev.ishare.eu/" rel="noopener" target="_blank">Developer Portal<span class="ext" aria-hidden="true">↗</span><span class="sr"> (other website)</span></a></h3>
+<p>Getting started per role, endpoint definitions, OpenAPI descriptions, Postman collections, test certificates, test participants, credential schemas and the Conformance Test Tool.</p><span class="card-arrow" aria-hidden="true">→</span>    </div>
+  </li>
+  <li class="card is-link">
+    <div class="card-body">
+      <h3 class="card-title"><a href="https://framework.ishare.eu/" rel="noopener" target="_blank">Trust Framework<span class="ext" aria-hidden="true">↗</span><span class="sr"> (other website)</span></a></h3>
+<p>The full specifications: functional, operational, legal and technical.</p><span class="card-arrow" aria-hidden="true">→</span>    </div>
+  </li>
+  <li class="card is-link">
+    <div class="card-body">
+      <h3 class="card-title"><a href="mailto:info@ishare.eu?subject=Test%20environment%20account">Test environment</a></h3>
+<p>A test Participant Registry (sat-mw.uat.isharetest.net), a test Authorisation Registry (ar.isharetest.net) and test parties. Free; not for live use.</p><span class="card-arrow" aria-hidden="true">→</span>    </div>
+  </li>
+  <li class="card is-link">
+    <div class="card-body">
+      <h3 class="card-title"><a href="https://licenses.ishare.eu/" rel="noopener" target="_blank">Licences<span class="ext" aria-hidden="true">↗</span><span class="sr"> (other website)</span></a></h3>
+<p>The catalogue of usage licences, also as one machine-readable JSON file.</p><span class="card-arrow" aria-hidden="true">→</span>    </div>
+  </li>
+  <li class="card is-link">
+    <div class="card-body">
+      <h3 class="card-title"><a href="https://schemas.ishare.eu/" rel="noopener" target="_blank">Schemas<span class="ext" aria-hidden="true">↗</span><span class="sr"> (other website)</span></a></h3>
+<p>Credential schemas and the licence vocabulary.</p><span class="card-arrow" aria-hidden="true">→</span>    </div>
+  </li>
+  <li class="card is-link">
+    <div class="card-body">
+      <h3 class="card-title"><a href="https://github.com/iSHAREScheme/" rel="noopener" target="_blank">GitHub<span class="ext" aria-hidden="true">↗</span><span class="sr"> (other website)</span></a></h3>
+<p>Open-source reference implementations.</p><span class="card-arrow" aria-hidden="true">→</span>    </div>
+  </li>
+  <li class="card is-link">
+    <div class="card-body">
+      <h3 class="card-title"><a href="https://trustbok.ishare.eu/" rel="noopener" target="_blank">Trust Body of Knowledge<span class="ext" aria-hidden="true">↗</span><span class="sr"> (other website)</span></a></h3>
+<p>Answers to questions that come up during adoption, including how iSHARE roles map to IDSA and Dataspace Protocol roles.</p><span class="card-arrow" aria-hidden="true">→</span>    </div>
+  </li>
+  <li class="card is-link">
+    <div class="card-body">
+      <h3 class="card-title"><a href="https://support.ishare.eu/support/tickets/new" rel="noopener" target="_blank">Support desk<span class="ext" aria-hidden="true">↗</span><span class="sr"> (other website)</span></a></h3>
+<p>Ask the Foundation a technical question.</p><span class="card-arrow" aria-hidden="true">→</span>    </div>
+  </li>
+  <li class="card is-link">
+    <div class="card-body">
+      <h3 class="card-title"><a href="https://changes.ishare.eu/" rel="noopener" target="_blank">Change management<span class="ext" aria-hidden="true">↗</span><span class="sr"> (other website)</span></a></h3>
+<p>Propose a change to the framework, and follow how changes are decided.</p><span class="card-arrow" aria-hidden="true">→</span>    </div>
+  </li>
+</ul>
+
+<div class="prose"><p>Test environment: the Foundation issues an account for the user interface on request: <a href="mailto:info@ishare.eu?subject=Test%20environment%20account">ask for a test account</a>. Already work with the Dataspace Protocol, DCP, eIDAS or digital wallets? Read <a href="/ishare-preview/about/standards/">iSHARE and other standards</a>.</p></div>
+</div>
+      </div>
+    </div>
+  </section>
+  <section class="section layout-stack">    <div class="wrap">
+      <div class="panel">
+      <div class="stack"><h2 class="h2">Names you will meet</h2>
+
+<div class="prose"><p>The same role can have different names on this website and in the specifications. Use this table when you move between them.</p></div>
+<details class="disclosure">
+  <summary><span>Names on this site and in the specifications</span></summary>
+  <div class="dc-body prose"><table class="table-cards"><thead><tr><th scope="col">On this website</th><th scope="col">In the specifications</th></tr></thead><tbody><tr><th scope="row">Data rights holder</th><td data-label="In the specifications">Entitled Party. The framework's glossary adds that it may also be called Data Owner or Data Rights Holder.</td></tr><tr><th scope="row">Data provider, service provider</th><td data-label="In the specifications">Service Provider. The roles overview on the <a href="/ishare-preview/about/framework/">Trust Framework</a> page reads "Service / Data Provider".</td></tr><tr><th scope="row">Data consumer, service consumer</th><td data-label="In the specifications">Service Consumer. The same roles overview reads "Service / Data Consumer".</td></tr><tr><th scope="row">Data Space Authority</th><td data-label="In the specifications">Data Space Governance Body, the closest term in the specifications, which do not use "Authority".</td></tr><tr><th scope="row">Participant Registry</th><td data-label="In the specifications">Participant Registry. Older material, such as the i4Trust page, speaks of the "iSHARE Satellite" for the party that maintains the network of participants.</td></tr><tr><th scope="row">licence, Authorisation Registry</th><td data-label="In the specifications">license and Authorization Registry, the American spelling used on licenses.ishare.eu, in the Developer Portal and in the credential schemas.</td></tr></tbody></table></div>
+</details>
+
+
+</div>
+      </div>
+    </div>
+  </section>
+  <section class="section layout-stack">    <div class="wrap">
+      <div class="plain">
+      <div class="stack"><h2 class="h2">Questions</h2>
+
+<div class="faq">
+  <details><summary>Where is a sample request, with tokens and headers?</summary><div class="faq-a prose"><p>On the Developer Portal, not here. It has the OpenAPI descriptions, Postman collections and reference pages on authentication, authorisation rules and credential schemas. This page only gives the picture you need before you open them.</p></div></details>
+  <details><summary>Do both my organisation and our partner have to join?</summary><div class="faq-a prose"><p>Yes. The service provider checks that the consumer is a registered iSHARE participant, so both sides are admitted and both have signed the Accession Agreement.</p></div></details>
+  <details><summary>How do we get into the test environment?</summary><div class="faq-a prose"><p>The test participants and test certificates are documented on the Developer Portal. For an account on the test environment's user interface, e-mail the iSHARE Foundation at <a href="mailto:info@ishare.eu?subject=Test%20environment%20account">info@ishare.eu</a>. The test environment is not fit for production use.</p></div></details>
+  <details><summary>Are there reference implementations or libraries?</summary><div class="faq-a prose"><p>Yes. iSHARE is an open specification with reference implementations in open-source repositories on <a href="https://github.com/iSHAREScheme/" rel="noopener" target="_blank">GitHub<span class="ext" aria-hidden="true">↗</span><span class="sr"> (other website)</span></a>. Check the repositories for what fits your stack.</p></div></details>
+  <details><summary>What does the conformance test check?</summary><div class="faq-a prose"><p>It is an automated check that your system follows the technical rules. Service providers must pass it before they join. The Conformance Test Tool is documented on the Developer Portal.</p></div></details>
+</div>
+</div>
+      </div>
+    </div>
+  </section>
+<section class="section layout-next">
+    <div class="wrap"><div class="plain"><div class="stack"><div class="next">
+  <h2 class="next-title">Next step</h2>
+  <ul class="next-list">
+    <li class="next-item is-primary"><a href="mailto:info@ishare.eu?subject=Test%20environment%20account"><span class="next-label">Ask for a test account</span><span class="next-text">Free. The Foundation issues an account for the user interface of the test environment.</span><span class="next-arrow" aria-hidden="true">→</span></a></li>
+    <li class="next-item"><a href="https://support.ishare.eu/support/tickets/new" rel="noopener" target="_blank"><span class="next-label">Ask the support desk<span class="ext" aria-hidden="true">↗</span><span class="sr"> (other website)</span></span><span class="next-text">Technical questions about implementing iSHARE.</span><span class="next-arrow" aria-hidden="true">→</span></a></li>
+    <li class="next-item"><a href="/ishare-preview/about/framework/"><span class="next-label">The Trust Framework</span><span class="next-text">The roles and the four parts of the framework, on one page.</span><span class="next-arrow" aria-hidden="true">→</span></a></li>
+  </ul>
+</div>
+</div></div></div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <span class="ishare-rainbow-bar" aria-hidden="true"></span>
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <img class="footer-logo" src="/ishare-preview/assets/brand/assets/logo/ishare-logo-vertical-white.svg" alt="iSHARE" width="140" height="140" decoding="async" loading="lazy">
+      <p>The open, non-profit trust framework for delegated access to data.</p>
+      <p class="footer-h">Contact</p>
+      <p><a href="mailto:info@ishare.eu">info@ishare.eu</a></p>
+      <p class="footer-h">Address</p>
+      <address>Villapark 7<br>3051 BP Rotterdam<br>The Netherlands<br></address>
+      <ul class="social">
+<li><a href="https://www.linkedin.com/company/isharefoundation/" rel="noopener" target="_blank" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a></li><li><a href="https://www.youtube.com/channel/UCqkg3BorfgAjKISoOuNs25w" rel="noopener" target="_blank" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg></a></li><li><a href="https://github.com/iSHAREScheme" rel="noopener" target="_blank" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2 0-.4-.5-1.6.2-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.7 1.6.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg></a></li><li><a href="https://x.com/ishare_works" rel="noopener" target="_blank" aria-label="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.9 1.2h3.7l-8 9.2L24 22.8h-7.4l-5.8-7.6-6.6 7.6H.5L9 13 0 1.2h7.6l5.2 6.9 6.1-6.9zm-1.3 19.4h2L6.5 3.2H4.3l13.3 17.4z"/></svg></a></li>      </ul>
+    </div><nav class="footer-nav" aria-label="Footer menu">
+      <div class="footer-col">
+        <p class="footer-h"><a href="/ishare-preview/what-is-ishare/">What is iSHARE?</a></p>
+        <ul><li><a href="/ishare-preview/about/delegated-access/">How delegated access works</a></li><li><a href="/ishare-preview/about/framework/">The Trust Framework</a></li><li><a href="/ishare-preview/use-cases/">Use cases</a></li><li><a href="/ishare-preview/about/standards/">iSHARE and other standards</a></li><li><a href="/ishare-preview/glossary/">Glossary</a></li></ul>
+      </div>
+      <div class="footer-col">
+        <p class="footer-h"><a href="/ishare-preview/for/">Find your role</a></p>
+        <ul><li><a href="/ishare-preview/for/data-rights-holders/">Organisations sharing data</a></li><li><a href="/ishare-preview/for/data-spaces/">Data space initiatives</a></li><li><a href="/ishare-preview/for/service-providers/">Service and software providers</a></li><li><a href="/ishare-preview/membership/certified-party/">Issuers</a></li><li><a href="/ishare-preview/for/governments/">Governments</a></li><li><a href="/ishare-preview/for/developers/">Developers</a></li></ul>
+      </div>
+      <div class="footer-col">
+        <p class="footer-h"><a href="/ishare-preview/membership/">Join</a></p>
+        <ul><li><a href="/ishare-preview/membership/certified-party/">Certified Party membership</a></li><li><a href="/ishare-preview/membership/data-space/">Data Space membership</a></li><li><a href="/ishare-preview/membership/hub/">Hub membership</a></li><li><a href="/ishare-preview/membership/mission-partner/">Mission Partner membership</a></li></ul>
+      </div>
+      <div class="footer-col">
+        <p class="footer-h"><a href="/ishare-preview/knowledge-corner/">Resources</a></p>
+        <ul><li><a href="/ishare-preview/knowledge-corner/cookbook/">Cookbook</a></li><li><a href="https://dev.ishare.eu/">Developer Portal<span class="ext" aria-hidden="true">↗</span><span class="sr"> (other website)</span></a></li><li><a href="https://docs.ishare.eu/">Framework documentation<span class="ext" aria-hidden="true">↗</span><span class="sr"> (other website)</span></a></li><li><a href="https://licenses.ishare.eu/">Licences<span class="ext" aria-hidden="true">↗</span><span class="sr"> (other website)</span></a></li><li><a href="/ishare-preview/media/news/">News</a></li><li><a href="/ishare-preview/events/">Events</a></li><li><a href="/ishare-preview/media/videos/">Videos</a></li></ul>
+      </div>
+      <div class="footer-col">
+        <p class="footer-h"><a href="/ishare-preview/about/">About</a></p>
+        <ul><li><a href="/ishare-preview/about/foundation/">Our Foundation</a></li><li><a href="/ishare-preview/about/foundation/manifesto/">Manifesto</a></li><li><a href="/ishare-preview/about/careers/">Careers</a></li><li><a href="/ishare-preview/press/">Press</a></li><li><a href="/ishare-preview/contact/">Contact</a></li></ul>
+      </div>
+    </nav>
+  </div>
+  <div class="wrap footer-bottom">
+    <p class="footer-copy">©2026 iSHARE Foundation</p>
+    <ul><li><a href="/ishare-preview/privacy-statement/">Privacy Statement</a></li><li><a href="/ishare-preview/cookies-policy/">Cookie Policy</a></li><li><a href="https://ishare.trust.site/" rel="noopener">ISO 27001 Certified<span class="ext" aria-hidden="true">↗</span><span class="sr"> (other website)</span></a></li><li><a href="/ishare-preview/imprint/">Imprint</a></li><li hidden data-cookie-settings><button type="button" class="cookie-btn">Cookie settings</button></li></ul>
+    <div class="footer-eu">
+      <img src="/ishare-preview/assets/img/8b831cbb6a493605b34168e5b43710791f9363a6-300x120-df2685.webp" alt="Funded by the European Union" width="150" height="60" srcset="/ishare-preview/assets/img/8b831cbb6a493605b34168e5b43710791f9363a6-300x120-df2685-128.webp 128w, /ishare-preview/assets/img/8b831cbb6a493605b34168e5b43710791f9363a6-300x120-df2685-256.webp 256w, /ishare-preview/assets/img/8b831cbb6a493605b34168e5b43710791f9363a6-300x120-df2685.webp 300w" sizes="150px" decoding="async" loading="lazy">
+    </div>
+  </div>
+</footer>
+
+<dialog class="search" id="site-search" aria-labelledby="site-search-title" data-search data-index="/ishare-preview/assets/search-en.json"
+  data-text='{"count": "{n} results", "error": "Search is not available right now.", "hint": "Type at least two letters.", "links": [{"href": "/for/", "label": "Find your role"}, {"href": "/what-is-ishare/", "label": "What is iSHARE?"}, {"href": "/ecosystem/data-spaces/", "label": "Data spaces"}, {"href": "/membership/", "label": "Memberships and fees"}, {"href": "/contact/", "label": "Contact"}], "loading": "Loading\u2026", "news": "News", "none": "No results. Try another word.", "one": "1 result", "suggest": "Or start from one of these pages:"}'>
+  <div class="search-box">
+    <div class="search-head">
+      <h2 class="search-title" id="site-search-title">Search this site</h2>
+      <button type="button" class="search-close" data-search-close><span aria-hidden="true">×</span><span class="sr">Close</span></button>
+    </div>
+    <form class="search-form" role="search" data-search-form>
+      <label class="sr" for="site-search-input">Search this site</label>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+      <input id="site-search-input" type="search" autocomplete="off" spellcheck="false" enterkeyhint="go" aria-describedby="site-search-status" aria-controls="site-search-results">
+    </form>
+    <p class="search-status" id="site-search-status" role="status">Type at least two letters.</p>
+    <ul class="search-results" id="site-search-results" data-search-results></ul>
+  </div>
+</dialog>
+</body>
+</html>

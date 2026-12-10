@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.classList.add('js')</script>
+<!-- Google Tag Manager -->
+<!-- End Google Tag Manager -->
+<!-- Google Analytics 4 runs inside the GTM container (with CookieScript consent), not as a separate gtag snippet -->
+<!-- Hotjar: loaded only once CookieScript reports consent for the performance category.
+     CookieScript itself arrives through the GTM container above, so we wait for it to
+     appear and then read its state. No consent, no Hotjar: if the visitor never chooses,
+     or CookieScript fails to load, the snippet below never runs. -->
+<script>
+(function (w, d) {
+  var CATEGORY = 'performance';
+  var started = false;
+
+  function startHotjar() {
+    if (started) { return; }
+    started = true;
+    w.hj = w.hj || function () { (w.hj.q = w.hj.q || []).push(arguments); };
+    w._hjSettings = { hjid: 6572685, hjsv: 5 };
+    var head = d.getElementsByTagName('head')[0];
+    var s = d.createElement('script');
+    s.async = 1;
+    s.src = 'https://static.hotjar.com/c/hotjar-' + w._hjSettings.hjid + '.js?sv=' + w._hjSettings.hjsv;
+    head.appendChild(s);
+  }
+
+  function allowed() {
+    try {
+      var state = w.CookieScript && w.CookieScript.instance && w.CookieScript.instance.currentState();
+      if (state && state.categories) {
+        return state.categories.indexOf(CATEGORY) !== -1;
+      }
+    } catch (e) { /* fall through to the cookie */ }
+    var m = d.cookie.match(/(?:^|;\s*)CookieScriptConsent=([^;]*)/);
+    if (!m) { return false; }
+    try {
+      var saved = JSON.parse(decodeURIComponent(m[1]));
+      return Array.isArray(saved.categories)
+        ? saved.categories.indexOf(CATEGORY) !== -1
+        : String(saved.categories || '').indexOf(CATEGORY) !== -1;
+    } catch (e) { return false; }
+  }
+
+  if (allowed()) { startHotjar(); return; }
+
+  // CookieScript arrives with GTM and the visitor still has to choose, so keep looking
+  // for the whole pageview: someone who reads for five minutes and only then accepts
+  // should be counted from that moment, not ignored until their next page. Polling
+  // rather than CookieScript's events, because this container dispatches none
+  // (instance.dispatchEventNames is empty) - there is nothing to listen to. The banner
+  // is normally answered in the first seconds, so the frequent poll backs off after two
+  // minutes instead of stopping.
+  var start = Date.now();
+  var slowed = false;
+  var timer = setInterval(tick, 400);
+
+  function tick() {
+    if (allowed()) { clearInterval(timer); startHotjar(); return; }
+    if (!slowed && Date.now() - start > 120000) {
+      slowed = true;
+      clearInterval(timer);
+      timer = setInterval(tick, 2000);
+    }
+  }
+
+  // a backgrounded tab gets throttled, so re-check the moment it comes back
+  d.addEventListener('visibilitychange', function () { if (!d.hidden) { tick(); } });
+})(window, document);
+</script><title>Data Space membership: run your own data space | iSHARE</title>
+<meta name="description" content="The Data Space membership: what a Data Space Authority gets, six steps to set up a data space, the fee from 2027 and the multi-issuer rule."><link rel="canonical" href="https://ishare.eu/membership/data-space/"><link rel="alternate" hreflang="nl" href="https://ishare.eu/nl/lidmaatschap/data-space-dutch/">
+<link rel="alternate" hreflang="en" href="https://ishare.eu/membership/data-space/">
+<link rel="alternate" hreflang="x-default" href="https://ishare.eu/membership/data-space/"><meta property="og:site_name" content="iSHARE Foundation">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_GB">
+<meta property="og:locale:alternate" content="nl_NL">
+<meta property="og:title" content="Data Space membership: run your own data space | iSHARE">
+<meta property="og:description" content="The Data Space membership: what a Data Space Authority gets, six steps to set up a data space, the fee from 2027 and the multi-issuer rule."><meta property="og:url" content="https://ishare.eu/membership/data-space/"><meta property="og:image" content="https://ishare.eu/assets/og/membership-data-space-93f24075.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Data Space membership"><meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Data Space membership: run your own data space | iSHARE">
+<meta name="twitter:description" content="The Data Space membership: what a Data Space Authority gets, six steps to set up a data space, the fee from 2027 and the multi-issuer rule."><meta name="twitter:image" content="https://ishare.eu/assets/og/membership-data-space-93f24075.jpg">
+<meta name="twitter:image:alt" content="Data Space membership"><meta name="theme-color" content="#61265E">
+<link rel="icon" href="/ishare-preview/assets/brand/assets/favicon/favicon.ico" sizes="48x48">
+<link rel="icon" href="/ishare-preview/assets/brand/assets/favicon/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/ishare-preview/assets/brand/assets/favicon/apple-touch-icon.png">
+<link rel="manifest" href="/ishare-preview/assets/site.webmanifest">
+<link rel="preload" href="/ishare-preview/assets/fonts/lato-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/ishare-preview/assets/fonts/lato-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/ishare-preview/assets/fonts/montserrat-variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/ishare-preview/assets/fonts/montserrat-variable-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/ishare-preview/assets/css/site.46ab486743.css">
+<script src="/ishare-preview/assets/js/site.0a43c02a4f.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://ishare.eu/#organization","name":"iSHARE Foundation","url":"https://ishare.eu/","description":"iSHARE is a set of agreements that lets partners, software services and AI agents access your data on your terms.","sameAs":["https://www.linkedin.com/company/isharefoundation/","https://www.youtube.com/channel/UCqkg3BorfgAjKISoOuNs25w","https://github.com/iSHAREScheme","https://x.com/ishare_works"],"email":"info@ishare.eu","logo":{"@type":"ImageObject","url":"https://ishare.eu/assets/og/ishare-logo.png"},"address":{"@type":"PostalAddress","streetAddress":"Villapark 7","addressCountry":"NL","postalCode":"3051 BP","addressLocality":"Rotterdam"}},{"@type":"WebSite","@id":"https://ishare.eu/#website","url":"https://ishare.eu/","name":"iSHARE Foundation","publisher":{"@id":"https://ishare.eu/#organization"},"inLanguage":["en","nl"]},{"@type":"WebPage","@id":"https://ishare.eu/membership/data-space/","url":"https://ishare.eu/membership/data-space/","name":"Data Space membership","inLanguage":"en","isPartOf":{"@id":"https://ishare.eu/#website"},"description":"The Data Space membership: what a Data Space Authority gets, six steps to set up a data space, the fee from 2027 and the multi-issuer rule."},{"@type":"BreadcrumbList","@id":"https://ishare.eu/membership/data-space/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ishare.eu/"},{"@type":"ListItem","position":2,"name":"Join","item":"https://ishare.eu/membership/"},{"@type":"ListItem","position":3,"name":"Data Space membership","item":"https://ishare.eu/membership/data-space/"}]}]}</script></head>
+<body class="is-page page-data-space has-step-guide has-image-zoom">
+<!-- Google Tag Manager (noscript) -->
+<!-- End Google Tag Manager (noscript) --><a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header" data-header>
+  <div class="wrap header-inner">
+    <a class="brand" href="/ishare-preview/" aria-label="iSHARE Home"><picture><source media="(min-width: 1024px) and (max-width: 1199.98px)" srcset="/ishare-preview/assets/brand/assets/logo/ishare-logomark-color.svg" width="56" height="60"><img class="brand-logo" src="/ishare-preview/assets/brand/assets/logo/ishare-logo-horizontal-color.svg" alt="iSHARE" width="199" height="68" decoding="async" loading="eager"></picture>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-menu-toggle>
+      <span class="menu-toggle-bars" aria-hidden="true"></span><span class="sr">Menu</span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Main" data-nav>
+      <ul class="nav-list">
+        <li class="nav-item has-sub">
+          <div class="nav-row">
+            <a class="nav-link" href="/ishare-preview/what-is-ishare/">What is iSHARE?</a>
+            <button class="sub-toggle" type="button" aria-expanded="false" aria-label="What is iSHARE? submenu" aria-controls="sub-1" data-sub-toggle>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+          </div>
+          <div class="sub sub-wide" id="sub-1">
+            <ul class="sub-list">
+              <li><a href="/ishare-preview/what-is-ishare/"><span class="sub-label">iSHARE in short</span><span class="sub-text">What iSHARE is and how a request works.</span></a></li>
+              <li><a href="/ishare-preview/about/delegated-access/"><span class="sub-label">How delegated access works</span><span class="sub-text">How you decide who may use your data, and for what.</span></a></li>
+              <li><a href="/ishare-preview/about/framework/"><span class="sub-label">The Trust Framework</span><span class="sub-text">The agreements, roles and checks behind iSHARE.</span></a></li>
+              <li><a href="/ishare-preview/use-cases/"><span class="sub-label">Use cases</span><span class="sub-text">Examples from the data spaces and projects that use iSHARE.</span></a></li>
+              <li><a href="/ishare-preview/about/standards/"><span class="sub-label">iSHARE and other standards</span><span class="sub-text">How iSHARE relates to IDSA, Gaia-X, eIDAS and others.</span></a></li>
+              <li><a href="/ishare-preview/glossary/"><span class="sub-label">Glossary</span><span class="sub-text">The terms used on this site, each in one sentence.</span></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="nav-item has-sub">
+          <div class="nav-row">
+            <a class="nav-link" href="/ishare-preview/for/">Find your role</a>
+            <button class="sub-toggle" type="button" aria-expanded="false" aria-label="Find your role submenu" aria-controls="sub-2" data-sub-toggle>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+          </div>
+          <div class="sub sub-wide" id="sub-2">
+            <ul class="sub-list">
+              <li><a href="/ishare-preview/for/data-rights-holders/"><span class="sub-label">Organisations sharing data</span><span class="sub-text">For organisations that hold data others ask for: what to do and where to start.</span></a></li>
+              <li><a href="/ishare-preview/for/data-spaces/"><span class="sub-label">Data space initiatives</span><span class="sub-text">What a data space initiative gets, does itself and pays.</span></a></li>
+              <li><a href="/ishare-preview/for/service-providers/"><span class="sub-label">Service and software providers</span><span class="sub-text">Which role your product plays, and the steps to go live.</span></a></li>
+              <li><a href="/ishare-preview/membership/certified-party/"><span class="sub-label">Issuers</span><span class="sub-text">Become a Certified Party to issue iSHARE credentials.</span></a></li>
+              <li><a href="/ishare-preview/for/governments/"><span class="sub-label">Governments</span><span class="sub-text">European rules, public data spaces and who governs iSHARE.</span></a></li>
+              <li><a href="/ishare-preview/for/developers/"><span class="sub-label">Developers</span><span class="sub-text">Roles, the request flow, the specifications and the test environment.</span></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="nav-item has-sub">
+          <div class="nav-row">
+            <a class="nav-link" href="/ishare-preview/ecosystem/">Ecosystem</a>
+            <button class="sub-toggle" type="button" aria-expanded="false" aria-label="Ecosystem submenu" aria-controls="sub-3" data-sub-toggle>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+          </div>
+          <div class="sub" id="sub-3">
+            <ul class="sub-list">
+              <li><a href="/ishare-preview/ecosystem/data-spaces/"><span class="sub-label">Data spaces</span><span class="sub-text">The data spaces and projects that use iSHARE.</span></a></li>
+              <li><a href="/ishare-preview/ecosystem/collaborators-and-partners/"><span class="sub-label">Collaborators and partners</span><span class="sub-text">The organisations we work with.</span></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="nav-item has-sub sub-end">
+          <div class="nav-row">
+            <a class="nav-link is-current" href="/ishare-preview/membership/" aria-current="true">Join</a>
+            <button class="sub-toggle" type="button" aria-expanded="false" aria-label="Join submenu" aria-controls="sub-4" data-sub-toggle>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+          </div>
+          <div class="sub sub-wide" id="sub-4">
+            <ul class="sub-list">
+              <li><a href="/ishare-preview/membership/"><span class="sub-label">Memberships and fees</span><span class="sub-text">Which membership fits you, and what it costs.</span></a></li>
+              <li><a href="/ishare-preview/membership/certified-party/"><span class="sub-label">Certified Party membership</span><span class="sub-text">Steps, requirements and fees for issuers.</span></a></li>
+              <li><a href="/ishare-preview/membership/data-space/" aria-current="page"><span class="sub-label">Data Space membership</span><span class="sub-text">The annual fee, the steps and the form for a Data Space Authority.</span></a></li>
+              <li><a href="/ishare-preview/membership/hub/"><span class="sub-label">Hub membership</span><span class="sub-text">For industry hubs, incubators and tech communities.</span></a></li>
+              <li><a href="/ishare-preview/membership/mission-partner/"><span class="sub-label">Mission Partner membership</span><span class="sub-text">For organisations that support iSHARE without running a data space or issuing credentials.</span></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="nav-item has-sub sub-end">
+          <div class="nav-row">
+            <a class="nav-link" href="/ishare-preview/knowledge-corner/">Resources</a>
+            <button class="sub-toggle" type="button" aria-expanded="false" aria-label="Resources submenu" aria-controls="sub-5" data-sub-toggle>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+          </div>
+          <div class="sub sub-wide" id="sub-5">
+            <ul class="sub-list">
+              <li><a href="/ishare-preview/knowledge-corner/"><span class="sub-label">Knowledge Corner</span><span class="sub-text">Guides, templates and documentation.</span></a></li>
+              <li><a href="/ishare-preview/knowledge-corner/cookbook/"><span class="sub-label">Cookbook</span><span class="sub-text">Building a data space, explained without jargon.</span></a></li>
+              <li><a href="https://dev.ishare.eu/"><span class="sub-label">Developer Portal<span class="ext" aria-hidden="true">↗</span><span class="sr"> (other website)</span></span><span class="sub-text">Specifications, test environment and code.</span></a></li>
+              <li><a href="https://docs.ishare.eu/"><span class="sub-label">Framework documentation<span class="ext" aria-hidden="true">↗</span><span class="sr"> (other website)</span></span><span class="sub-text">The documentation hub for the framework and its tools.</span></a></li>
+              <li><a href="https://licenses.ishare.eu/"><span class="sub-label">Licences<span class="ext" aria-hidden="true">↗</span><span class="sr"> (other website)</span></span><span class="sub-text">Standard licences for the terms of data use.</span></a></li>
+              <li><a href="/ishare-preview/media/news/"><span class="sub-label">News</span><span class="sub-text">Announcements from iSHARE and its partners.</span></a></li>
+              <li><a href="/ishare-preview/events/"><span class="sub-label">Events</span><span class="sub-text">Webinars and conferences where you can meet us.</span></a></li>
+              <li><a href="/ishare-preview/media/videos/"><span class="sub-label">Videos</span><span class="sub-text">Short explainers and recorded talks.</span></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="nav-item has-sub sub-end">
+          <div class="nav-row">
+            <a class="nav-link" href="/ishare-preview/about/">About</a>
+            <button class="sub-toggle" type="button" aria-expanded="false" aria-label="About submenu" aria-controls="sub-6" data-sub-toggle>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+          </div>
+          <div class="sub sub-wide" id="sub-6">
+            <ul class="sub-list">
+              <li><a href="/ishare-preview/about/foundation/"><span class="sub-label">Our Foundation</span><span class="sub-text">Who we are and how iSHARE is governed.</span></a></li>
+              <li><a href="/ishare-preview/about/foundation/manifesto/"><span class="sub-label">Manifesto</span><span class="sub-text">What the Foundation stands for.</span></a></li>
+              <li><a href="/ishare-preview/about/careers/"><span class="sub-label">Careers</span><span class="sub-text">Vacancies and open applications.</span></a></li>
+              <li><a href="/ishare-preview/press/"><span class="sub-label">Press</span><span class="sub-text">iSHARE in one paragraph, key facts and press contact.</span></a></li>
+              <li><a href="/ishare-preview/contact/"><span class="sub-label">Contact</span><span class="sub-text">E-mail, phone, the contact form and the support desk.</span></a></li>
+            </ul>
+          </div>
+        </li>
+      </ul>
+      <div class="nav-actions">
+        <a class="lang" href="/ishare-preview/nl/lidmaatschap/data-space-dutch/" hreflang="nl" lang="nl" title="Nederlands" aria-label="NL: Nederlands">NL</a><a class="btn btn-sm" href="/ishare-preview/contact/">Contact</a>      </div>
+    </nav><button class="search-toggle" type="button" aria-haspopup="dialog" aria-controls="site-search" data-search-open hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span class="sr">Search</span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+<nav class="crumbs" aria-label="Breadcrumb">
+  <div class="wrap"><ol><li><a href="/ishare-preview/">Home</a></li><li><a href="/ishare-preview/membership/">Join</a></li><li><span aria-current="page">Data Space membership</span></li></ol></div>
+</nav>
+  <section class="hero hero-plain has-aside has-visual">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div class="hero-text">
+          <h1>Data Space membership</h1><div class="lead"><p>For a consortium that wants to launch or scale a <a class="term" href="/ishare-preview/glossary/#data-space" data-def="A group of organisations that agree on common rules and technology to share data for a shared purpose." title="A group of organisations that agree on common rules and technology to share data for a shared purpose.">data space</a>. Its <a class="term" href="/ishare-preview/glossary/#data-space-authority" data-def="The organisation that leads a data space and holds iSHARE&#x27;s Data Space membership." title="The organisation that leads a data space and holds iSHARE&#x27;s Data Space membership.">Data Space Authority</a> holds the membership; participants reuse credentials they already have.</p></div><div class="btn-row"><a class="btn" href="#start">Tell us about your plans</a></div>        </div><div class="hero-aside"><figure class="dg dg-hub dg-hero dg-has-mid" id="diagram" data-dg>
+  <div class="dg-draw"><svg class="dg-svg dg-wide" viewBox="-4 -4 860 409" width="860" height="409" style="max-width:989px" aria-hidden="true" focusable="false"><g class="dg-links"><g class="dg-link" style="--i:0"><path class="dg-line" pathLength="1" d="M196.0 92.8L325.0 153.7"/><path class="dg-head" d="M325.0 153.7L313.6 154.4L318.3 144.5Z"/></g><g class="dg-link" style="--i:1"><path class="dg-line" pathLength="1" d="M527.0 248.9L656.0 309.6"/><path class="dg-head" d="M656.0 309.6L644.6 310.3L649.3 300.3Z"/></g><g class="dg-link" style="--i:2"><path class="dg-line" pathLength="1" d="M196.0 357.0L656.0 357.0"/><path class="dg-head" d="M656.0 357.0L646.0 362.5L646.0 351.5Z"/></g></g><g class="dg-nodes"><g class="dg-node dg-c1 dg-you dg-hubc"><rect class="dg-bar" x="331.0" y="148.0" width="190.0" height="107.0" rx="12"/><rect class="dg-bg" x="331.0" y="152.0" width="190.0" height="103.0" rx="12"/><rect class="dg-edge" x="331.0" y="148.0" width="190.0" height="107.0" rx="12"/><text class="dg-label" x="426.0" y="179.0" text-anchor="middle">Your Data Space</text><text class="dg-label" x="426.0" y="198.0" text-anchor="middle">Authority</text><text class="dg-sub" x="426.0" y="220.0" text-anchor="middle">sets purpose, admits</text><text class="dg-sub" x="426.0" y="237.0" text-anchor="middle">participants</text></g><g class="dg-node dg-c2"><rect class="dg-bar" x="0.0" y="0.0" width="190.0" height="90.0" rx="12"/><rect class="dg-bg" x="0.0" y="4.0" width="190.0" height="86.0" rx="12"/><rect class="dg-edge" x="0.0" y="0.0" width="190.0" height="90.0" rx="12"/><text class="dg-label" x="95.0" y="32.0" text-anchor="middle">iSHARE Foundation</text><text class="dg-sub" x="95.0" y="54.0" text-anchor="middle">rules, licences,</text><text class="dg-sub" x="95.0" y="71.0" text-anchor="middle">support</text></g><g class="dg-node dg-c3"><rect class="dg-bar" x="662.0" y="0.0" width="190.0" height="90.0" rx="12"/><rect class="dg-bg" x="662.0" y="4.0" width="190.0" height="86.0" rx="12"/><rect class="dg-edge" x="662.0" y="0.0" width="190.0" height="90.0" rx="12"/><text class="dg-label" x="757.0" y="31.0" text-anchor="middle">Participant</text><text class="dg-label" x="757.0" y="50.0" text-anchor="middle">Registry</text><text class="dg-sub" x="757.0" y="72.0" text-anchor="middle">who is admitted</text></g><g class="dg-node dg-c4"><rect class="dg-bar" x="0.0" y="313.0" width="190.0" height="88.0" rx="12"/><rect class="dg-bg" x="0.0" y="317.0" width="190.0" height="84.0" rx="12"/><rect class="dg-edge" x="0.0" y="313.0" width="190.0" height="88.0" rx="12"/><text class="dg-label" x="95.0" y="352.5" text-anchor="middle">Accredited issuers</text><text class="dg-sub" x="95.0" y="374.5" text-anchor="middle">at least two</text></g><g class="dg-node dg-c5"><rect class="dg-bar" x="662.0" y="313.0" width="190.0" height="88.0" rx="12"/><rect class="dg-bg" x="662.0" y="317.0" width="190.0" height="84.0" rx="12"/><rect class="dg-edge" x="662.0" y="313.0" width="190.0" height="88.0" rx="12"/><text class="dg-label" x="757.0" y="344.0" text-anchor="middle">Participants</text><text class="dg-sub" x="757.0" y="366.0" text-anchor="middle">share data under your</text><text class="dg-sub" x="757.0" y="383.0" text-anchor="middle">rules</text></g></g><g class="dg-pills"><g class="dg-pill" style="--i:0"><rect x="212.0" y="110.2" width="97" height="26" rx="13"/><text x="260.5" y="127.8" text-anchor="middle">framework</text></g><g class="dg-pill" style="--i:1"><rect x="555.0" y="266.2" width="73" height="26" rx="13"/><text x="591.5" y="283.8" text-anchor="middle">admits</text></g><g class="dg-pill" style="--i:2"><rect x="369.5" y="344.0" width="113" height="26" rx="13"/><text x="426.0" y="361.5" text-anchor="middle">credentials</text></g></g></svg><svg class="dg-svg dg-tall" viewBox="8 -4 290 521" width="290" height="521" style="max-width:345px" aria-hidden="true" focusable="false"><g class="dg-links"><g class="dg-link" style="--i:0"><path class="dg-line" pathLength="1" d="M121.0 143.0V77.0"/><path class="dg-head" d="M121.0 77.0L126.5 87.0L115.5 87.0Z"/></g><g class="dg-link" style="--i:1"><path class="dg-line" pathLength="1" d="M22.0 35.5H20.0Q12.0 35.5 12.0 43.5V469.5Q12.0 477.5 20.0 477.5H20.0"/><path class="dg-head" d="M20.0 477.5L10.0 483.0L10.0 472.0Z"/></g><g class="dg-link" style="--i:2"><path class="dg-line" pathLength="1" d="M159.0 404.0V436.0"/><path class="dg-head" d="M159.0 436.0L153.5 426.0L164.5 426.0Z"/></g></g><g class="dg-nodes"><g class="dg-node dg-c1 dg-you"><rect class="dg-bar" x="24.0" y="0.0" width="270.0" height="71.0" rx="12"/><rect class="dg-bg" x="24.0" y="4.0" width="270.0" height="67.0" rx="12"/><rect class="dg-edge" x="24.0" y="0.0" width="270.0" height="71.0" rx="12"/><text class="dg-label" x="159.0" y="31.0" text-anchor="middle">Your Data Space Authority</text><text class="dg-sub" x="159.0" y="53.0" text-anchor="middle">sets purpose, admits participants</text></g><g class="dg-node dg-c2"><rect class="dg-bar" x="24.0" y="149.0" width="270.0" height="71.0" rx="12"/><rect class="dg-bg" x="24.0" y="153.0" width="270.0" height="67.0" rx="12"/><rect class="dg-edge" x="24.0" y="149.0" width="270.0" height="71.0" rx="12"/><text class="dg-label" x="159.0" y="180.0" text-anchor="middle">iSHARE Foundation</text><text class="dg-sub" x="159.0" y="202.0" text-anchor="middle">rules, licences, support</text></g><g class="dg-node dg-c3"><rect class="dg-bar" x="24.0" y="238.0" width="270.0" height="71.0" rx="12"/><rect class="dg-bg" x="24.0" y="242.0" width="270.0" height="67.0" rx="12"/><rect class="dg-edge" x="24.0" y="238.0" width="270.0" height="71.0" rx="12"/><text class="dg-label" x="159.0" y="269.0" text-anchor="middle">Participant Registry</text><text class="dg-sub" x="159.0" y="291.0" text-anchor="middle">who is admitted</text></g><g class="dg-node dg-c4"><rect class="dg-bar" x="24.0" y="327.0" width="270.0" height="71.0" rx="12"/><rect class="dg-bg" x="24.0" y="331.0" width="270.0" height="67.0" rx="12"/><rect class="dg-edge" x="24.0" y="327.0" width="270.0" height="71.0" rx="12"/><text class="dg-label" x="159.0" y="358.0" text-anchor="middle">Accredited issuers</text><text class="dg-sub" x="159.0" y="380.0" text-anchor="middle">at least two</text></g><g class="dg-node dg-c5"><rect class="dg-bar" x="24.0" y="442.0" width="270.0" height="71.0" rx="12"/><rect class="dg-bg" x="24.0" y="446.0" width="270.0" height="67.0" rx="12"/><rect class="dg-edge" x="24.0" y="442.0" width="270.0" height="71.0" rx="12"/><text class="dg-label" x="159.0" y="473.0" text-anchor="middle">Participants</text><text class="dg-sub" x="159.0" y="495.0" text-anchor="middle">share data under your rules</text></g></g><g class="dg-pills"><g class="dg-pill" style="--i:0"><rect x="135.0" y="97.0" width="97" height="26" rx="13"/><text x="183.5" y="114.5" text-anchor="middle">framework</text></g><g class="dg-pill" style="--i:1"><rect x="32.0" y="97.0" width="73" height="26" rx="13"/><text x="68.5" y="114.5" text-anchor="middle">admits</text></g><g class="dg-pill" style="--i:2"><rect x="173.0" y="407.0" width="113" height="26" rx="13"/><text x="229.5" y="424.5" text-anchor="middle">credentials</text></g></g></svg><svg class="dg-svg dg-mid" viewBox="8 -4 330 387" width="330" height="387" style="max-width:379px" aria-hidden="true" focusable="false"><g class="dg-links"><g class="dg-link" style="--i:0"><path class="dg-line" pathLength="1" d="M179.0 87.0V61.0"/><path class="dg-head" d="M179.0 61.0L184.5 71.0L173.5 71.0Z"/></g><g class="dg-link" style="--i:1"><path class="dg-line" pathLength="1" d="M22.0 27.5H20.0Q12.0 27.5 12.0 35.5V343.5Q12.0 351.5 20.0 351.5H20.0"/><path class="dg-head" d="M20.0 351.5L10.0 357.0L10.0 346.0Z"/></g><g class="dg-link" style="--i:2"><path class="dg-line" pathLength="1" d="M179.0 292.0V318.0"/><path class="dg-head" d="M179.0 318.0L173.5 308.0L184.5 308.0Z"/></g></g><g class="dg-nodes"><g class="dg-node dg-c1 dg-you"><rect class="dg-bar" x="24.0" y="0.0" width="310.0" height="55.0" rx="12"/><rect class="dg-bg" x="24.0" y="4.0" width="310.0" height="51.0" rx="12"/><rect class="dg-edge" x="24.0" y="0.0" width="310.0" height="55.0" rx="12"/><text class="dg-label" x="179.0" y="23.0" text-anchor="middle">Your Data Space Authority</text><text class="dg-sub" x="179.0" y="45.0" text-anchor="middle">sets purpose, admits participants</text></g><g class="dg-node dg-c2"><rect class="dg-bar" x="24.0" y="93.0" width="310.0" height="55.0" rx="12"/><rect class="dg-bg" x="24.0" y="97.0" width="310.0" height="51.0" rx="12"/><rect class="dg-edge" x="24.0" y="93.0" width="310.0" height="55.0" rx="12"/><text class="dg-label" x="179.0" y="116.0" text-anchor="middle">iSHARE Foundation</text><text class="dg-sub" x="179.0" y="138.0" text-anchor="middle">rules, licences, support</text></g><g class="dg-node dg-c3"><rect class="dg-bar" x="24.0" y="162.0" width="310.0" height="55.0" rx="12"/><rect class="dg-bg" x="24.0" y="166.0" width="310.0" height="51.0" rx="12"/><rect class="dg-edge" x="24.0" y="162.0" width="310.0" height="55.0" rx="12"/><text class="dg-label" x="179.0" y="185.0" text-anchor="middle">Participant Registry</text><text class="dg-sub" x="179.0" y="207.0" text-anchor="middle">who is admitted</text></g><g class="dg-node dg-c4"><rect class="dg-bar" x="24.0" y="231.0" width="310.0" height="55.0" rx="12"/><rect class="dg-bg" x="24.0" y="235.0" width="310.0" height="51.0" rx="12"/><rect class="dg-edge" x="24.0" y="231.0" width="310.0" height="55.0" rx="12"/><text class="dg-label" x="179.0" y="254.0" text-anchor="middle">Accredited issuers</text><text class="dg-sub" x="179.0" y="276.0" text-anchor="middle">at least two</text></g><g class="dg-node dg-c5"><rect class="dg-bar" x="24.0" y="324.0" width="310.0" height="55.0" rx="12"/><rect class="dg-bg" x="24.0" y="328.0" width="310.0" height="51.0" rx="12"/><rect class="dg-edge" x="24.0" y="324.0" width="310.0" height="55.0" rx="12"/><text class="dg-label" x="179.0" y="347.0" text-anchor="middle">Participants</text><text class="dg-sub" x="179.0" y="369.0" text-anchor="middle">share data under your rules</text></g></g><g class="dg-pills"><g class="dg-pill" style="--i:0"><rect x="191.0" y="61.0" width="97" height="26" rx="13"/><text x="239.5" y="78.5" text-anchor="middle">framework</text></g><g class="dg-pill" style="--i:1"><rect x="30.0" y="61.0" width="73" height="26" rx="13"/><text x="66.5" y="78.5" text-anchor="middle">admits</text></g><g class="dg-pill" style="--i:2"><rect x="191.0" y="292.0" width="113" height="26" rx="13"/><text x="247.5" y="309.5" text-anchor="middle">credentials</text></g></g></svg></div>
+  <div class="sr">
+<p>Your Data Space Authority sets the purpose and admits participants; the iSHARE Foundation provides the framework; at least two accredited issuers give participants their credentials; the Participant Registry records who is admitted.</p>    <p>Who takes part:</p>
+    <ul><li>Your Data Space Authority (sets purpose, admits participants), that is you</li><li>iSHARE Foundation (rules, licences, support)</li><li>Participant Registry (who is admitted)</li><li>Accredited issuers (at least two)</li><li>Participants (share data under your rules)</li></ul>
+<p>What passes between them:</p>
+    <ol><li>iSHARE Foundation to Your Data Space Authority: framework</li><li>Your Data Space Authority to Participants: admits</li><li>Accredited issuers to Participants: credentials</li></ol>  </div>
+</figure>
+
+
+</div>      </div>
+    </div>
+  </section>  <section class="section layout-stack"><span class="anchor" id="data-space-step-guide-title"></span>    <div class="wrap">
+      <div class="plain">
+      <div class="stack"><h2 class="h2">The membership in four points</h2>
+
+<ul class="facts" id="facts" data-n="4">
+  <li class="fact"><span class="fact-icon"><svg class="kit-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8 12.2 2.8 2.8L16.2 9.5"/></svg></span><p class="fact-label">What you get</p><p class="fact-text">Everything in the <a href="#fees">fee table</a>, including one certified issuer.</p></li>
+  <li class="fact"><span class="fact-icon"><svg class="kit-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8.5" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 5.2a3.5 3.5 0 0 1 0 6.6M18 14.3a6.5 6.5 0 0 1 3.5 5.7"/></svg></span><p class="fact-label">What you do yourself</p><p class="fact-text">Define your data space, admit participants, run on at least two issuers.</p></li>
+  <li class="fact"><span class="fact-icon"><svg class="kit-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.6A4.5 4.5 0 0 0 9 12a4.5 4.5 0 0 0 6.5 3.4M7.5 10.8h5M7.5 13.2h5"/></svg></span><p class="fact-label">What it costs</p><p class="fact-text">€25,000 a year per Data Space Authority from 1 Jan 2027; no sign-up fees.</p></li>
+  <li class="fact"><span class="fact-icon"><svg class="kit-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></svg></span><p class="fact-label">Your first step</p><p class="fact-text">Start with the <a href="https://template.ishare.eu/" rel="noopener" target="_blank">data space template<span class="ext" aria-hidden="true">↗</span><span class="sr"> (other website)</span></a>, or <a href="#start">tell us your plans</a>.</p></li>
+</ul>
+
+
+<details class="disclosure">
+  <summary><span class="dc-more">More detail</span><span class="dc-less">Less detail</span></summary>
+  <div class="dc-body prose"><p>The Data Space membership is for a consortium or group of organisations that wants to launch or scale a data space. It is held by the <a href="/ishare-preview/glossary/#data-space-authority">Data Space Authority</a>, the organisation that runs the data space.</p><p>Your participants reuse the credentials they already have for every data transaction. iSHARE provides the rules, open-source tooling and operational support.</p><p><strong>What you do yourself:</strong> define your data space, admit its participants and run it on at least two (preferably three or more) accredited issuers. One is included in the fee; ask us how the others are arranged and paid.</p><p><strong>What it costs:</strong> €25,000 per year per Data Space Authority from 1 January 2027, with no sign-up fees; the fee table explains the optional component licence.</p></div>
+</details>
+
+
+</div>
+      </div>
+    </div>
+  </section>
+  <section class="section layout-stack"><span class="anchor" id="steps"></span>    <div class="wrap">
+      <div class="panel">
+      <div class="stack"><h2 class="h2">Six steps to set up a data space</h2>
+
+<div class="prose"><p class="steps-intro">The framework describes the full <a href="https://framework.ishare.eu/detailed-descriptions/operational/operational-processes/admission" rel="noopener" target="_blank">admission process<span class="ext" aria-hidden="true">↗</span><span class="sr"> (other website)</span></a>.</p></div>
+<ol class="stepcards" data-n="6">
+  <li class="stepcard">
+    <span class="stepcard-num" aria-hidden="true">1</span>
+    <h3 class="stepcard-title"><span class="sr">1 · </span><a href="https://template.ishare.eu/" rel="noopener" target="_blank">Define your data space<span class="ext" aria-hidden="true">↗</span><span class="sr"> (other website)</span></a></h3>
+<p class="stepcard-text">Gather partners with shared data goals; set minimum requirements with the template.</p>  </li>
+  <li class="stepcard">
+    <span class="stepcard-num" aria-hidden="true">2</span>
+    <h3 class="stepcard-title"><span class="sr">2 · </span>Set security standards</h3>
+<p class="stepcard-text">Define security measures between data consumers and service providers.</p>  </li>
+  <li class="stepcard">
+    <span class="stepcard-num" aria-hidden="true">3</span>
+    <h3 class="stepcard-title"><span class="sr">3 · </span><a href="https://framework.ishare.eu/" rel="noopener" target="_blank">Establish legal contracts<span class="ext" aria-hidden="true">↗</span><span class="sr"> (other website)</span></a></h3>
+<p class="stepcard-text">Set up usage licences, legal agreements and digital contracts per data interaction.</p>  </li>
+  <li class="stepcard">
+    <span class="stepcard-num" aria-hidden="true">4</span>
+    <h3 class="stepcard-title"><span class="sr">4 · </span><a href="https://trustbok.ishare.eu/apply-ishare/participant-registry" rel="noopener" target="_blank">Admit participants<span class="ext" aria-hidden="true">↗</span><span class="sr"> (other website)</span></a></h3>
+<p class="stepcard-text">Use the Participant Registry to admit organisations and check they follow your rules.</p><details class="disclosure dc-step">
+  <summary><span class="dc-more">More detail</span><span class="dc-less">Less detail</span></summary>
+  <div class="dc-body prose"><p>Use the Participant Registry (the list of who is admitted) to admit organisations, grant access authorisations and check that they follow your data space rules.</p></div>
+</details>
+  </li>
+  <li class="stepcard">
+    <span class="stepcard-num" aria-hidden="true">5</span>
+    <h3 class="stepcard-title"><span class="sr">5 · </span>Take the membership</h3>
+<p class="stepcard-text">Take the membership, and the component licence if it applies.</p>  </li>
+  <li class="stepcard">
+    <span class="stepcard-num" aria-hidden="true">6</span>
+    <h3 class="stepcard-title"><span class="sr">6 · </span><a href="https://399850463-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FVbeX1IpIWRqMpyA3SdQH%2Fuploads%2Fgit-blob-aec46eb15177d87bf2ec69131b9a98bd72d60137%2FAccession%20Agreement%20for%20Adhering%20Parties.pdf?alt=media" rel="noopener" target="_blank">Integrate your service provider<span class="ext" aria-hidden="true">↗</span><span class="sr"> (other website)</span></a></h3>
+<p class="stepcard-text">Sign the agreements, deploy a connector, implement the APIs, pass the CTT.</p><details class="disclosure dc-step">
+  <summary><span class="dc-more">More detail</span><span class="dc-less">Less detail</span></summary>
+  <div class="dc-body prose"><p>Sign the Terms of Use and Accession Agreement. Deploy your connector (the software that connects your system to the data space) and implement the iSHARE API specifications. Set up your data service and test it with the Conformance Testing Tool (CTT), an automated check that your system follows the technical rules.</p></div>
+</details>
+  </li>
+</ol>
+
+</div>
+      </div>
+    </div>
+  </section>
+  <section class="section layout-stack"><span class="anchor" id="fees"></span>    <div class="wrap">
+      <div class="plain">
+      <div class="stack"><h2 class="h2">Membership fees</h2>
+
+<div class="prose"><p>From 1 January 2027, iSHARE charges a single, fixed annual fee per Data Space Authority (DSA), replacing the earlier tiered pricing. There are no sign-up fees.</p></div>
+<div class="fees" id="fees-2">
+  <div class="fees-group">
+    <div class="prose"><table class="table-cards"><caption class="sr">Data Space membership fees</caption><thead><tr><th scope="col">Plan</th><th scope="col">Annual fee (EUR / year)</th><th scope="col">What is included</th></tr></thead><tbody><tr><th scope="row">DSA Contract (Standard)</th><td data-label="Annual fee (EUR / year)">€25,000</td><td data-label="What is included"><ul><li>Complete iSHARE Trust Framework and legal contract templates</li><li>Includes 1 certified issuer</li><li>Voting seats on the Council of Participants and Change Advisory Board</li><li>Open-source software, technical support, and test facility access</li></ul></td></tr><tr><th scope="row">Framework &amp; Components Licence (Optional)</th><td data-label="Annual fee (EUR / year)">€25,000</td><td data-label="What is included">Only for an Authority that itself operates components of the framework; ask the Foundation which components count. The licence reflects actual component use; it is not a second membership.</td></tr></tbody></table></div>
+  </div>
+<ul class="fees-notes"><li>Not sure whether the component licence applies to your data space? Ask us through the <a href="#start">form below</a>.</li></ul></div>
+
+
+</div>
+      </div>
+    </div>
+  </section>
+  <section class="section layout-stack">    <div class="wrap">
+      <div class="panel">
+      <div class="stack"><h2 class="h2">At least two issuers per data space</h2>
+
+<div class="prose subtitle"><p>Every data space must run on at least two, preferably three or more, accredited <a class="term" href="/ishare-preview/glossary/#issuer" data-def="An organisation that hands out digital proofs, called credentials, which others can check." title="An organisation that hands out digital proofs, called credentials, which others can check.">issuers</a>. The reasons:</p></div>
+<ul class="facts" id="facts-2" data-n="3">
+  <li class="fact"><span class="fact-icon"><svg class="kit-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4.5 6v5.5c0 4.6 3.1 8.2 7.5 9.5 4.4-1.3 7.5-4.9 7.5-9.5V6z"/><path d="m8.8 12 2.2 2.2 4.2-4.4"/></svg></span><p class="fact-label">Continuity</p><p class="fact-text">An issuer that fails or exits must never leave a data space stranded.</p></li>
+  <li class="fact"><span class="fact-icon"><svg class="kit-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M7 21h10M5 7h14M5 7l-2.5 6a3 3 0 0 0 5 0zM19 7l-2.5 6a3 3 0 0 0 5 0z"/></svg></span><p class="fact-label">Choice</p><p class="fact-text">Competition between issuers, not a designated one, keeps onboarding fairly priced.</p></li>
+  <li class="fact"><span class="fact-icon"><svg class="kit-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8.5" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 5.2a3.5 3.5 0 0 1 0 6.6M18 14.3a6.5 6.5 0 0 1 3.5 5.7"/></svg></span><p class="fact-label">Coverage</p><p class="fact-text">Large enterprises and SMEs need different types of issuers for onboarding.</p></li>
+</ul>
+
+
+</div>
+      </div>
+    </div>
+  </section>
+  <section class="section layout-formsplit"><span class="anchor" id="start"></span>    <div class="wrap">
+      <div class="plain">
+      <div class="split split-form">
+        <div class="stack"><h2 class="h2">Start your data space</h2>
+
+<div class="prose subtitle"><p>Tell us about your plans, or ask which option fits your situation. Prefer e-mail? Write to <a href="mailto:info@ishare.eu">info@ishare.eu</a>.</p></div>
+</div>
+        <div><form class="form" method="post" data-endpoint="/api/forms/submit" data-form data-form-name="Data Space membership"
+  data-msgs='{"consent": "Please tick this box to send the form.", "email": "Please enter a valid e-mail address, such as name@example.com.", "invalid": "Please check the marked fields:", "required": "Please fill in this field."}'>
+<p class="form-legend">Fields marked * are required.</p>  <p class="form-note form-alert" data-form-invalid hidden role="alert" tabindex="-1"></p>
+<label for="f-input_1-1">Name *</label><input id="f-input_1-1" type="text" name="input_1" maxlength="200" required autocomplete="name">
+<label for="f-input_3-2">Email *</label><input id="f-input_3-2" type="email" name="input_3" maxlength="254" required autocomplete="email">
+<label for="f-organisation-3">Organisation (optional)</label><input id="f-organisation-3" type="text" name="organisation" maxlength="200" data-role="organisation" autocomplete="organization">
+  <label for="f-input_4-4">Write your message *</label><textarea id="f-input_4-4" name="input_4" rows="5" maxlength="5000" autocomplete="off" required></textarea>
+  <label class="check"><input type="checkbox" id="f-input_5-1-5" name="input_5.1" required data-consent> <span>I agree to the <a href="/ishare-preview/privacy-statement/">Privacy Statement</a>. *</span></label>
+  <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <button class="btn" type="submit" disabled>Send</button>
+  <noscript><p class="form-note">This form needs JavaScript. You can also write to us at <a href="mailto:info@ishare.eu">info@ishare.eu</a>.</p></noscript>
+  <p class="form-note" data-form-sent hidden role="status" tabindex="-1">Thank you. Your message has been sent. We&#39;ll get back to you soon.</p>
+  <p class="form-note" data-form-error hidden role="alert" tabindex="-1">Sorry, sending failed. Please try again or email us at <a href="mailto:info@ishare.eu">info@ishare.eu</a>.</p>
+</form>
+</div>
+      </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <span class="ishare-rainbow-bar" aria-hidden="true"></span>
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <img class="footer-logo" src="/ishare-preview/assets/brand/assets/logo/ishare-logo-vertical-white.svg" alt="iSHARE" width="140" height="140" decoding="async" loading="lazy">
+      <p>The open, non-profit trust framework for delegated access to data.</p>
+      <p class="footer-h">Contact</p>
+      <p><a href="mailto:info@ishare.eu">info@ishare.eu</a></p>
+      <p class="footer-h">Address</p>
+      <address>Villapark 7<br>3051 BP Rotterdam<br>The Netherlands<br></address>
+      <ul class="social">
+<li><a href="https://www.linkedin.com/company/isharefoundation/" rel="noopener" target="_blank" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a></li><li><a href="https://www.youtube.com/channel/UCqkg3BorfgAjKISoOuNs25w" rel="noopener" target="_blank" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg></a></li><li><a href="https://github.com/iSHAREScheme" rel="noopener" target="_blank" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2 0-.4-.5-1.6.2-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.7 1.6.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg></a></li><li><a href="https://x.com/ishare_works" rel="noopener" target="_blank" aria-label="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.9 1.2h3.7l-8 9.2L24 22.8h-7.4l-5.8-7.6-6.6 7.6H.5L9 13 0 1.2h7.6l5.2 6.9 6.1-6.9zm-1.3 19.4h2L6.5 3.2H4.3l13.3 17.4z"/></svg></a></li>      </ul>
+    </div><nav class="footer-nav" aria-label="Footer menu">
+      <div class="footer-col">
+        <p class="footer-h"><a href="/ishare-preview/what-is-ishare/">What is iSHARE?</a></p>
+        <ul><li><a href="/ishare-preview/about/delegated-access/">How delegated access works</a></li><li><a href="/ishare-preview/about/framework/">The Trust Framework</a></li><li><a href="/ishare-preview/use-cases/">Use cases</a></li><li><a href="/ishare-preview/about/standards/">iSHARE and other standards</a></li><li><a href="/ishare-preview/glossary/">Glossary</a></li></ul>
+      </div>
+      <div class="footer-col">
+        <p class="footer-h"><a href="/ishare-preview/for/">Find your role</a></p>
+        <ul><li><a href="/ishare-preview/for/data-rights-holders/">Organisations sharing data</a></li><li><a href="/ishare-preview/for/data-spaces/">Data space initiatives</a></li><li><a href="/ishare-preview/for/service-providers/">Service and software providers</a></li><li><a href="/ishare-preview/membership/certified-party/">Issuers</a></li><li><a href="/ishare-preview/for/governments/">Governments</a></li><li><a href="/ishare-preview/for/developers/">Developers</a></li></ul>
+      </div>
+      <div class="footer-col">
+        <p class="footer-h"><a href="/ishare-preview/membership/">Join</a></p>
+        <ul><li><a href="/ishare-preview/membership/certified-party/">Certified Party membership</a></li><li><a href="/ishare-preview/membership/data-space/">Data Space membership</a></li><li><a href="/ishare-preview/membership/hub/">Hub membership</a></li><li><a href="/ishare-preview/membership/mission-partner/">Mission Partner membership</a></li></ul>
+      </div>
+      <div class="footer-col">
+        <p class="footer-h"><a href="/ishare-preview/knowledge-corner/">Resources</a></p>
+        <ul><li><a href="/ishare-preview/knowledge-corner/cookbook/">Cookbook</a></li><li><a href="https://dev.ishare.eu/">Developer Portal<span class="ext" aria-hidden="true">↗</span><span class="sr"> (other website)</span></a></li><li><a href="https://docs.ishare.eu/">Framework documentation<span class="ext" aria-hidden="true">↗</span><span class="sr"> (other website)</span></a></li><li><a href="https://licenses.ishare.eu/">Licences<span class="ext" aria-hidden="true">↗</span><span class="sr"> (other website)</span></a></li><li><a href="/ishare-preview/media/news/">News</a></li><li><a href="/ishare-preview/events/">Events</a></li><li><a href="/ishare-preview/media/videos/">Videos</a></li></ul>
+      </div>
+      <div class="footer-col">
+        <p class="footer-h"><a href="/ishare-preview/about/">About</a></p>
+        <ul><li><a href="/ishare-preview/about/foundation/">Our Foundation</a></li><li><a href="/ishare-preview/about/foundation/manifesto/">Manifesto</a></li><li><a href="/ishare-preview/about/careers/">Careers</a></li><li><a href="/ishare-preview/press/">Press</a></li><li><a href="/ishare-preview/contact/">Contact</a></li></ul>
+      </div>
+    </nav>
+  </div>
+  <div class="wrap footer-bottom">
+    <p class="footer-copy">©2026 iSHARE Foundation</p>
+    <ul><li><a href="/ishare-preview/privacy-statement/">Privacy Statement</a></li><li><a href="/ishare-preview/cookies-policy/">Cookie Policy</a></li><li><a href="https://ishare.trust.site/" rel="noopener">ISO 27001 Certified<span class="ext" aria-hidden="true">↗</span><span class="sr"> (other website)</span></a></li><li><a href="/ishare-preview/imprint/">Imprint</a></li><li hidden data-cookie-settings><button type="button" class="cookie-btn">Cookie settings</button></li></ul>
+    <div class="footer-eu">
+      <img src="/ishare-preview/assets/img/8b831cbb6a493605b34168e5b43710791f9363a6-300x120-df2685.webp" alt="Funded by the European Union" width="150" height="60" srcset="/ishare-preview/assets/img/8b831cbb6a493605b34168e5b43710791f9363a6-300x120-df2685-128.webp 128w, /ishare-preview/assets/img/8b831cbb6a493605b34168e5b43710791f9363a6-300x120-df2685-256.webp 256w, /ishare-preview/assets/img/8b831cbb6a493605b34168e5b43710791f9363a6-300x120-df2685.webp 300w" sizes="150px" decoding="async" loading="lazy">
+    </div>
+  </div>
+</footer>
+
+<dialog class="search" id="site-search" aria-labelledby="site-search-title" data-search data-index="/ishare-preview/assets/search-en.json"
+  data-text='{"count": "{n} results", "error": "Search is not available right now.", "hint": "Type at least two letters.", "links": [{"href": "/for/", "label": "Find your role"}, {"href": "/what-is-ishare/", "label": "What is iSHARE?"}, {"href": "/ecosystem/data-spaces/", "label": "Data spaces"}, {"href": "/membership/", "label": "Memberships and fees"}, {"href": "/contact/", "label": "Contact"}], "loading": "Loading\u2026", "news": "News", "none": "No results. Try another word.", "one": "1 result", "suggest": "Or start from one of these pages:"}'>
+  <div class="search-box">
+    <div class="search-head">
+      <h2 class="search-title" id="site-search-title">Search this site</h2>
+      <button type="button" class="search-close" data-search-close><span aria-hidden="true">×</span><span class="sr">Close</span></button>
+    </div>
+    <form class="search-form" role="search" data-search-form>
+      <label class="sr" for="site-search-input">Search this site</label>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+      <input id="site-search-input" type="search" autocomplete="off" spellcheck="false" enterkeyhint="go" aria-describedby="site-search-status" aria-controls="site-search-results">
+    </form>
+    <p class="search-status" id="site-search-status" role="status">Type at least two letters.</p>
+    <ul class="search-results" id="site-search-results" data-search-results></ul>
+  </div>
+</dialog>
+</body>
+</html>

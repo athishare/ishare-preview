@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.classList.add('js')</script>
+<!-- Google Tag Manager -->
+<!-- End Google Tag Manager -->
+<!-- Google Analytics 4 runs inside the GTM container (with CookieScript consent), not as a separate gtag snippet -->
+<!-- Hotjar: loaded only once CookieScript reports consent for the performance category.
+     CookieScript itself arrives through the GTM container above, so we wait for it to
+     appear and then read its state. No consent, no Hotjar: if the visitor never chooses,
+     or CookieScript fails to load, the snippet below never runs. -->
+<script>
+(function (w, d) {
+  var CATEGORY = 'performance';
+  var started = false;
+
+  function startHotjar() {
+    if (started) { return; }
+    started = true;
+    w.hj = w.hj || function () { (w.hj.q = w.hj.q || []).push(arguments); };
+    w._hjSettings = { hjid: 6572685, hjsv: 5 };
+    var head = d.getElementsByTagName('head')[0];
+    var s = d.createElement('script');
+    s.async = 1;
+    s.src = 'https://static.hotjar.com/c/hotjar-' + w._hjSettings.hjid + '.js?sv=' + w._hjSettings.hjsv;
+    head.appendChild(s);
+  }
+
+  function allowed() {
+    try {
+      var state = w.CookieScript && w.CookieScript.instance && w.CookieScript.instance.currentState();
+      if (state && state.categories) {
+        return state.categories.indexOf(CATEGORY) !== -1;
+      }
+    } catch (e) { /* fall through to the cookie */ }
+    var m = d.cookie.match(/(?:^|;\s*)CookieScriptConsent=([^;]*)/);
+    if (!m) { return false; }
+    try {
+      var saved = JSON.parse(decodeURIComponent(m[1]));
+      return Array.isArray(saved.categories)
+        ? saved.categories.indexOf(CATEGORY) !== -1
+        : String(saved.categories || '').indexOf(CATEGORY) !== -1;
+    } catch (e) { return false; }
+  }
+
+  if (allowed()) { startHotjar(); return; }
+
+  // CookieScript arrives with GTM and the visitor still has to choose, so keep looking
+  // for the whole pageview: someone who reads for five minutes and only then accepts
+  // should be counted from that moment, not ignored until their next page. Polling
+  // rather than CookieScript's events, because this container dispatches none
+  // (instance.dispatchEventNames is empty) - there is nothing to listen to. The banner
+  // is normally answered in the first seconds, so the frequent poll backs off after two
+  // minutes instead of stopping.
+  var start = Date.now();
+  var slowed = false;
+  var timer = setInterval(tick, 400);
+
+  function tick() {
+    if (allowed()) { clearInterval(timer); startHotjar(); return; }
+    if (!slowed && Date.now() - start > 120000) {
+      slowed = true;
+      clearInterval(timer);
+      timer = setInterval(tick, 2000);
+    }
+  }
+
+  // a backgrounded tab gets throttled, so re-check the moment it comes back
+  d.addEventListener('visibilitychange', function () { if (!d.hidden) { tick(); } });
+})(window, document);
+</script><title>De bouw van de GDDS: van code naar realiteit | iSHARE</title>
+<meta name="description" content="Ontdek hoe SAGE de Green Deal Data Space vormgeeft door middel van praktische codesprints, waarbij vertrouwen, veilige gegevensuitwisseling en praktische…"><link rel="canonical" href="https://ishare.eu/nl/2026/04/20/de-bouw-van-de-gdds-van-code-naar-realiteit/"><link rel="alternate" hreflang="en" href="https://ishare.eu/2026/04/20/building-gdds-from-code-to-reality/">
+<link rel="alternate" hreflang="nl" href="https://ishare.eu/nl/2026/04/20/de-bouw-van-de-gdds-van-code-naar-realiteit/">
+<link rel="alternate" hreflang="x-default" href="https://ishare.eu/2026/04/20/building-gdds-from-code-to-reality/"><meta property="og:site_name" content="iSHARE Foundation">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="nl_NL">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:title" content="De bouw van de GDDS: van code naar realiteit">
+<meta property="og:description" content="Ontdek hoe SAGE de Green Deal Data Space vormgeeft door middel van praktische codesprints, waarbij vertrouwen, veilige gegevensuitwisseling en praktische…"><meta property="og:url" content="https://ishare.eu/nl/2026/04/20/de-bouw-van-de-gdds-van-code-naar-realiteit/"><meta property="og:image" content="https://ishare.eu/assets/og/post-nl-2026-04-20-de-bouw-van-de-gdds-van-code-naar-realiteit-7bf59d04.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="De bouw van de GDDS: van code naar realiteit"><meta property="article:published_time" content="2026-04-20T09:12:13+00:00"><meta property="article:modified_time" content="2026-04-20T10:01:37+00:00"><meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="De bouw van de GDDS: van code naar realiteit">
+<meta name="twitter:description" content="Ontdek hoe SAGE de Green Deal Data Space vormgeeft door middel van praktische codesprints, waarbij vertrouwen, veilige gegevensuitwisseling en praktische…"><meta name="twitter:image" content="https://ishare.eu/assets/og/post-nl-2026-04-20-de-bouw-van-de-gdds-van-code-naar-realiteit-7bf59d04.jpg">
+<meta name="twitter:image:alt" content="De bouw van de GDDS: van code naar realiteit"><meta name="theme-color" content="#61265E">
+<link rel="icon" href="/ishare-preview/assets/brand/assets/favicon/favicon.ico" sizes="48x48">
+<link rel="icon" href="/ishare-preview/assets/brand/assets/favicon/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/ishare-preview/assets/brand/assets/favicon/apple-touch-icon.png">
+<link rel="manifest" href="/ishare-preview/assets/site.webmanifest">
+<link rel="preload" href="/ishare-preview/assets/fonts/lato-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/ishare-preview/assets/fonts/lato-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/ishare-preview/assets/fonts/montserrat-variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/ishare-preview/assets/fonts/montserrat-variable-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/ishare-preview/assets/css/site.46ab486743.css">
+<script src="/ishare-preview/assets/js/site.0a43c02a4f.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://ishare.eu/#organization","name":"iSHARE Foundation","url":"https://ishare.eu/","description":"iSHARE is a set of agreements that lets partners, software services and AI agents access your data on your terms.","sameAs":["https://www.linkedin.com/company/isharefoundation/","https://www.youtube.com/channel/UCqkg3BorfgAjKISoOuNs25w","https://github.com/iSHAREScheme","https://x.com/ishare_works"],"email":"info@ishare.eu","logo":{"@type":"ImageObject","url":"https://ishare.eu/assets/og/ishare-logo.png"},"address":{"@type":"PostalAddress","streetAddress":"Villapark 7","addressCountry":"NL","postalCode":"3051 BP","addressLocality":"Rotterdam"}},{"@type":"WebSite","@id":"https://ishare.eu/#website","url":"https://ishare.eu/","name":"iSHARE Foundation","publisher":{"@id":"https://ishare.eu/#organization"},"inLanguage":["en","nl"]},{"@type":"NewsArticle","@id":"https://ishare.eu/nl/2026/04/20/de-bouw-van-de-gdds-van-code-naar-realiteit/#article","url":"https://ishare.eu/nl/2026/04/20/de-bouw-van-de-gdds-van-code-naar-realiteit/","headline":"De bouw van de GDDS: van code naar realiteit","inLanguage":"nl","isPartOf":{"@id":"https://ishare.eu/#website"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://ishare.eu/nl/2026/04/20/de-bouw-van-de-gdds-van-code-naar-realiteit/"},"publisher":{"@id":"https://ishare.eu/#organization"},"author":{"@id":"https://ishare.eu/#organization"},"datePublished":"2026-04-20T09:12:13+00:00","dateModified":"2026-04-20T10:01:37+00:00","image":"https://ishare.eu/assets/og/post-nl-2026-04-20-de-bouw-van-de-gdds-van-code-naar-realiteit-7bf59d04.jpg","description":"Ontdek hoe SAGE de Green Deal Data Space vormgeeft door middel van praktische codesprints, waarbij vertrouwen, veilige gegevensuitwisseling en praktische…"},{"@type":"BreadcrumbList","@id":"https://ishare.eu/nl/2026/04/20/de-bouw-van-de-gdds-van-code-naar-realiteit/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ishare.eu/nl/"},{"@type":"ListItem","position":2,"name":"Kennis","item":"https://ishare.eu/nl/kennisbank/"},{"@type":"ListItem","position":3,"name":"Nieuws","item":"https://ishare.eu/nl/media/nieuws/"},{"@type":"ListItem","position":4,"name":"De bouw van de GDDS: van code naar realiteit","item":"https://ishare.eu/nl/2026/04/20/de-bouw-van-de-gdds-van-code-naar-realiteit/"}]}]}</script></head>
+<body class="is-post">
+<!-- Google Tag Manager (noscript) -->
+<!-- End Google Tag Manager (noscript) --><a class="skip" href="#main">Naar de inhoud</a>
+
+<header class="site-header" data-header>
+  <div class="wrap header-inner">
+    <a class="brand" href="/ishare-preview/nl/" aria-label="iSHARE Home"><picture><source media="(min-width: 1024px) and (max-width: 1199.98px)" srcset="/ishare-preview/assets/brand/assets/logo/ishare-logomark-color.svg" width="56" height="60"><img class="brand-logo" src="/ishare-preview/assets/brand/assets/logo/ishare-logo-horizontal-color.svg" alt="iSHARE" width="199" height="68" decoding="async" loading="eager"></picture>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-menu-toggle>
+      <span class="menu-toggle-bars" aria-hidden="true"></span><span class="sr">Menu</span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Hoofdmenu" data-nav>
+      <ul class="nav-list">
+        <li class="nav-item has-sub">
+          <div class="nav-row">
+            <a class="nav-link" href="/ishare-preview/nl/wat-is-ishare/">Wat is iSHARE?</a>
+            <button class="sub-toggle" type="button" aria-expanded="false" aria-label="Wat is iSHARE? submenu" aria-controls="sub-1" data-sub-toggle>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+          </div>
+          <div class="sub sub-wide" id="sub-1">
+            <ul class="sub-list">
+              <li><a href="/ishare-preview/nl/wat-is-ishare/"><span class="sub-label">iSHARE in het kort</span><span class="sub-text">Wat iSHARE is en hoe een verzoek verloopt.</span></a></li>
+              <li><a href="/ishare-preview/nl/over-ons/gedelegeerde-toegang/"><span class="sub-label">Zo werkt gedelegeerde toegang</span><span class="sub-text">Hoe u bepaalt wie uw data mag gebruiken, en waarvoor.</span></a></li>
+              <li><a href="/ishare-preview/nl/over-ons/framework/"><span class="sub-label">Het Trust Framework</span><span class="sub-text">De afspraken, rollen en controles achter iSHARE.</span></a></li>
+              <li><a href="/ishare-preview/nl/toepassingen/"><span class="sub-label">Toepassingen</span><span class="sub-text">Voorbeelden uit de data spaces en projecten die iSHARE gebruiken.</span></a></li>
+              <li><a href="/ishare-preview/nl/over-ons/standaarden/"><span class="sub-label">iSHARE en andere standaarden</span><span class="sub-text">Hoe iSHARE zich verhoudt tot IDSA, Gaia-X, eIDAS en andere.</span></a></li>
+              <li><a href="/ishare-preview/nl/begrippen/"><span class="sub-label">Begrippen</span><span class="sub-text">De begrippen op deze site, elk in één zin.</span></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="nav-item has-sub">
+          <div class="nav-row">
+            <a class="nav-link" href="/ishare-preview/nl/voor/">Vind uw rol</a>
+            <button class="sub-toggle" type="button" aria-expanded="false" aria-label="Vind uw rol submenu" aria-controls="sub-2" data-sub-toggle>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+          </div>
+          <div class="sub sub-wide" id="sub-2">
+            <ul class="sub-list">
+              <li><a href="/ishare-preview/nl/voor/datarechthebbenden/"><span class="sub-label">Organisaties die data delen</span><span class="sub-text">Voor organisaties met data waar anderen om vragen: wat u doet en waar u begint.</span></a></li>
+              <li><a href="/ishare-preview/nl/voor/data-spaces/"><span class="sub-label">Data space-initiatieven</span><span class="sub-text">Wat een data space-initiatief krijgt, zelf doet en betaalt.</span></a></li>
+              <li><a href="/ishare-preview/nl/voor/dienstverleners/"><span class="sub-label">Dienstverleners en softwareleveranciers</span><span class="sub-text">Welke rol uw product speelt, en de stappen naar livegang.</span></a></li>
+              <li><a href="/ishare-preview/nl/lidmaatschap/certified-party-dutch/"><span class="sub-label">Issuers</span><span class="sub-text">Word Certified Party en geef iSHARE-credentials uit.</span></a></li>
+              <li><a href="/ishare-preview/nl/voor/overheden/"><span class="sub-label">Overheden</span><span class="sub-text">Europese regels, publieke data spaces en wie iSHARE bestuurt.</span></a></li>
+              <li><a href="/ishare-preview/nl/voor/ontwikkelaars/"><span class="sub-label">Ontwikkelaars</span><span class="sub-text">Rollen, het verloop van een verzoek, de specificaties en de testomgeving.</span></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="nav-item has-sub">
+          <div class="nav-row">
+            <a class="nav-link" href="/ishare-preview/nl/ecosysteem/">Ecosysteem</a>
+            <button class="sub-toggle" type="button" aria-expanded="false" aria-label="Ecosysteem submenu" aria-controls="sub-3" data-sub-toggle>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+          </div>
+          <div class="sub" id="sub-3">
+            <ul class="sub-list">
+              <li><a href="/ishare-preview/nl/ecosysteem/data-spaces/"><span class="sub-label">Data spaces</span><span class="sub-text">De data spaces en projecten die iSHARE gebruiken.</span></a></li>
+              <li><a href="/ishare-preview/nl/ecosysteem/partnerschappen/"><span class="sub-label">Samenwerkingen en partners</span><span class="sub-text">De organisaties waarmee iSHARE samenwerkt.</span></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="nav-item has-sub sub-end">
+          <div class="nav-row">
+            <a class="nav-link" href="/ishare-preview/nl/lidmaatschap/">Deelnemen</a>
+            <button class="sub-toggle" type="button" aria-expanded="false" aria-label="Deelnemen submenu" aria-controls="sub-4" data-sub-toggle>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+          </div>
+          <div class="sub sub-wide" id="sub-4">
+            <ul class="sub-list">
+              <li><a href="/ishare-preview/nl/lidmaatschap/"><span class="sub-label">Lidmaatschappen en tarieven</span><span class="sub-text">Welk lidmaatschap bij u past, en wat het kost.</span></a></li>
+              <li><a href="/ishare-preview/nl/lidmaatschap/certified-party-dutch/"><span class="sub-label">Certified Party-lidmaatschap</span><span class="sub-text">Stappen, eisen en tarieven voor issuers.</span></a></li>
+              <li><a href="/ishare-preview/nl/lidmaatschap/data-space-dutch/"><span class="sub-label">Data Space-lidmaatschap</span><span class="sub-text">Het jaartarief, de stappen en het formulier voor een Data Space Authority.</span></a></li>
+              <li><a href="/ishare-preview/nl/lidmaatschap/hub-dutch/"><span class="sub-label">Hub-lidmaatschap</span><span class="sub-text">Voor industriehubs, incubators en techcommunity&#39;s.</span></a></li>
+              <li><a href="/ishare-preview/nl/lidmaatschap/mission-partner-dutch/"><span class="sub-label">Mission Partner-lidmaatschap</span><span class="sub-text">Voor organisaties die iSHARE steunen zonder data space en zonder credentials uit te geven.</span></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="nav-item has-sub sub-end">
+          <div class="nav-row">
+            <a class="nav-link is-current" href="/ishare-preview/nl/kennisbank/" aria-current="true">Kennis</a>
+            <button class="sub-toggle" type="button" aria-expanded="false" aria-label="Kennis submenu" aria-controls="sub-5" data-sub-toggle>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+          </div>
+          <div class="sub sub-wide" id="sub-5">
+            <ul class="sub-list">
+              <li><a href="/ishare-preview/nl/kennisbank/"><span class="sub-label">Kennisbank</span><span class="sub-text">Handleidingen, sjablonen en documentatie.</span></a></li>
+              <li><a href="/ishare-preview/nl/kennisbank/cookbook-dutch/"><span class="sub-label">Cookbook</span><span class="sub-text">Een data space bouwen, uitgelegd zonder vakjargon.</span></a></li>
+              <li><a href="https://dev.ishare.eu/"><span class="sub-label">Developer Portal<span class="ext" aria-hidden="true">↗</span><span class="sr"> (andere website)</span></span><span class="sub-text">Specificaties, testomgeving en code (Engelstalig).</span></a></li>
+              <li><a href="https://docs.ishare.eu/"><span class="sub-label">Framework-documentatie<span class="ext" aria-hidden="true">↗</span><span class="sr"> (andere website)</span></span><span class="sub-text">De documentatiehub voor het stelsel en de tools (Engelstalig).</span></a></li>
+              <li><a href="https://licenses.ishare.eu/"><span class="sub-label">Licenties<span class="ext" aria-hidden="true">↗</span><span class="sr"> (andere website)</span></span><span class="sub-text">Standaardlicenties voor de voorwaarden van datagebruik.</span></a></li>
+              <li><a href="/ishare-preview/nl/media/nieuws/" aria-current="true"><span class="sub-label">Nieuws</span><span class="sub-text">Berichten van iSHARE en partners.</span></a></li>
+              <li><a href="/ishare-preview/nl/evenementen/"><span class="sub-label">Evenementen</span><span class="sub-text">Webinars en congressen waar iSHARE spreekt of aanwezig is.</span></a></li>
+              <li><a href="/ishare-preview/nl/media/videos/"><span class="sub-label">Video&#39;s</span><span class="sub-text">Korte uitlegvideo&#39;s en opgenomen presentaties.</span></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="nav-item has-sub sub-end">
+          <div class="nav-row">
+            <a class="nav-link" href="/ishare-preview/nl/over-ons/">Over ons</a>
+            <button class="sub-toggle" type="button" aria-expanded="false" aria-label="Over ons submenu" aria-controls="sub-6" data-sub-toggle>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+          </div>
+          <div class="sub sub-wide" id="sub-6">
+            <ul class="sub-list">
+              <li><a href="/ishare-preview/nl/over-ons/foundation/"><span class="sub-label">Onze stichting</span><span class="sub-text">Wie we zijn en hoe iSHARE wordt bestuurd.</span></a></li>
+              <li><a href="/ishare-preview/nl/over-ons/foundation/manifest/"><span class="sub-label">Manifest</span><span class="sub-text">Waar de stichting voor staat.</span></a></li>
+              <li><a href="/ishare-preview/nl/over-ons/careers/"><span class="sub-label">Werken bij</span><span class="sub-text">Vacatures en open sollicitaties.</span></a></li>
+              <li><a href="/ishare-preview/nl/pers/"><span class="sub-label">Pers</span><span class="sub-text">iSHARE in één alinea, kerngegevens en perscontact.</span></a></li>
+              <li><a href="/ishare-preview/nl/contact/"><span class="sub-label">Contact</span><span class="sub-text">Mail, telefoon, het contactformulier en de supportdesk.</span></a></li>
+            </ul>
+          </div>
+        </li>
+      </ul>
+      <div class="nav-actions">
+        <a class="lang" href="/ishare-preview/2026/04/20/building-gdds-from-code-to-reality/" hreflang="en" lang="en" title="English" aria-label="EN: English">EN</a><a class="btn btn-sm" href="/ishare-preview/nl/contact/">Contact</a>      </div>
+    </nav><button class="search-toggle" type="button" aria-haspopup="dialog" aria-controls="site-search" data-search-open hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span class="sr">Zoeken</span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+<nav class="crumbs" aria-label="Kruimelpad">
+  <div class="wrap"><ol><li><a href="/ishare-preview/nl/">Home</a></li><li><a href="/ishare-preview/nl/kennisbank/">Kennis</a></li><li><a href="/ishare-preview/nl/media/nieuws/">Nieuws</a></li><li><span aria-current="page">De bouw van de GDDS: van code naar realiteit</span></li></ol></div>
+</nav>
+  <article class="post">
+    <header class="post-head">
+      <div class="wrap narrow">
+<p class="tag">Nieuws</p>        <h1>De bouw van de GDDS: van code naar realiteit</h1><div class="post-lead"><p>Van Barcelona tot Rotterdam bouwt SAGE aan de Green Deal Data Space door middel van praktische codesprints, waarmee betrouwbare en veilige gegevensuitwisseling via iSHARE wordt gerealiseerd.</p></div><p class="post-date"><time datetime="2026-04-20">20 april 2026</time></p>      </div>
+    </header>
+    <div class="wrap narrow prose post-body">
+<div class="prose"><p>Bij SAGE plannen we niet alleen—we bouwen. Om de Green Deal Data Space (GDDS) van een concept om te zetten in een werkend instrument, nemen onze partners deel aan zogenaamde “codesprints”. Dit zijn intensieve, hands-on sessies waarin ontwikkelaars samenwerken aan de daadwerkelijke componenten van ons systeem.</p> <h2 class="h3">De reis tot nu toe</h2> <p>We bouwen de GDDS stap voor stap op. Onze voortgang volgt een duidelijke roadmap:</p> <ul> <li><strong>Barcelona (CREAF):</strong> Ontwikkeling van datacatalogi zodat informatie eenvoudig te vinden is.</li> <li><strong>Poznań (PCSS):</strong> Beveiliging van het systeem met robuuste gebruikersauthenticatie.</li> <li><strong>Rotterdam (iSHARE):</strong> Onze nieuwste mijlpaal, gericht op vertrouwen.</li> </ul> <h2>Het “vertrouwen”-vraagstuk oplossen</h2> <p>De grootste drempel bij het delen van milieudata is vertrouwen. In onze laatste sprint hebben we dit aangepakt door het iSHARE Trust Framework te integreren—waarbij essentiële data space-componenten samenkomen om efficiënte, praktische en betrouwbare data-uitwisseling mogelijk te maken.</p> <p><strong>De belangrijkste resultaten:</strong></p> <ul> <li><strong>Geautomatiseerde onboarding en contracten:</strong> Tools waarmee organisaties direct afspraken kunnen maken over datadeling, zonder handmatig papierwerk.</li> <li><strong>Verbeterde datatoegang en -uitwisseling:</strong> Trusted connectors maken veilige en gecontroleerde data-uitwisseling tussen deelnemers mogelijk.</li> <li><strong>Geverifieerde identiteit:</strong> Een veilige manier om vast te stellen wie er precies deelneemt aan de data space.</li> </ul> <p>Wie profiteert?</p> <ul> <li><strong>Dataproviders</strong> kunnen gevoelige informatie met vertrouwen delen. Zo kan een bedrijf dat hoge-resolutie satellietbeelden aanbiedt, gedetailleerde geospatiale data—zoals infrastructuurlocaties of ontbossingspatronen—alleen beschikbaar stellen aan vertrouwde partijen onder strikte gebruiksvoorwaarden.</li> <li><strong>Onderzoekers en bedrijven</strong> krijgen sneller en transparanter toegang tot AI-ready milieudata. Klimaatonderzoekers kunnen bijvoorbeeld direct werken met geharmoniseerde, machineleesbare datasets zonder maandenlange voorbereiding, terwijl consultants efficiënt CO₂-emissiedata kunnen raadplegen of delen voor specifieke sectoren, zoals vastgoed.</li> <li><p><strong>Alle deelnemers</strong>—of het nu aanbieders, afnemers of intermediairs zijn—kunnen op een praktische manier aansluiten op de GDDS en profiteren van een betrouwbare en gecontroleerde data-uitwisselingsomgeving.</p></li> </ul> <h2>Wat is de volgende stap?</h2> <p>We gaan van het bouwen van afzonderlijke onderdelen naar volledige integratie. Het SAGE-team bereidt zich nu voor op live demonstraties om deze veilige data-uitwisselingen in de praktijk te laten zien.</p><p>Blijf op de hoogte terwijl we de GDDS tot leven brengen met demonstraties in de echte wereld.</p> <figure> <figure> <img alt="" src="/ishare-preview/assets/img/1-1024x1024-78ff8f.webp" width="1024" height="1024" srcset="/ishare-preview/assets/img/1-1024x1024-78ff8f-128.webp 128w, /ishare-preview/assets/img/1-1024x1024-78ff8f-256.webp 256w, /ishare-preview/assets/img/1-1024x1024-78ff8f-512.webp 512w, /ishare-preview/assets/img/1-1024x1024-78ff8f-800.webp 800w, /ishare-preview/assets/img/1-1024x1024-78ff8f.webp 1024w" sizes="(max-width: 860px) 92vw, 800px" decoding="async" loading="lazy"> </figure> <figure> <img alt="" src="/ishare-preview/assets/img/2-1024x1024-918adf.webp" width="1024" height="1024" srcset="/ishare-preview/assets/img/2-1024x1024-918adf-128.webp 128w, /ishare-preview/assets/img/2-1024x1024-918adf-256.webp 256w, /ishare-preview/assets/img/2-1024x1024-918adf-512.webp 512w, /ishare-preview/assets/img/2-1024x1024-918adf-800.webp 800w, /ishare-preview/assets/img/2-1024x1024-918adf.webp 1024w" sizes="(max-width: 860px) 92vw, 800px" decoding="async" loading="lazy"> </figure> <figure> <img alt="" src="/ishare-preview/assets/img/3-1024x1024-73c9ee.webp" width="1024" height="1024" srcset="/ishare-preview/assets/img/3-1024x1024-73c9ee-128.webp 128w, /ishare-preview/assets/img/3-1024x1024-73c9ee-256.webp 256w, /ishare-preview/assets/img/3-1024x1024-73c9ee-512.webp 512w, /ishare-preview/assets/img/3-1024x1024-73c9ee-800.webp 800w, /ishare-preview/assets/img/3-1024x1024-73c9ee.webp 1024w" sizes="(max-width: 860px) 92vw, 800px" decoding="async" loading="lazy"> </figure> </figure></div>
+<div class="prose"><p>Blijf op de hoogte voor meer nieuws over onze MVP!</p></div>
+<div class="btn-row"><a class="btn" href="/ishare-preview/nl/contact/">Neem contact met ons op</a></div>
+<p class="post-related">Meer over <a href="/ishare-preview/nl/ecosysteem/data-spaces/gdds-dutch/">GDDS</a></p>    </div>
+  </article>
+  <section class="section">
+    <div class="wrap"><div class="panel">
+      <div class="section-head"><h2>Meer nieuws</h2><a class="link-arrow" href="/ishare-preview/nl/media/nieuws/">Al het nieuws</a></div>
+      <ul class="cards cards-media news-grid">
+  <li class="card is-link">
+    <div class="card-media"><img src="/ishare-preview/assets/img/20260507-swedendata-sharing-thumbnail-website-09933a.webp" alt="" width="1600" height="900" decoding="async" srcset="/ishare-preview/assets/img/20260507-swedendata-sharing-thumbnail-website-09933a-128.webp 128w, /ishare-preview/assets/img/20260507-swedendata-sharing-thumbnail-website-09933a-256.webp 256w, /ishare-preview/assets/img/20260507-swedendata-sharing-thumbnail-website-09933a-512.webp 512w, /ishare-preview/assets/img/20260507-swedendata-sharing-thumbnail-website-09933a-800.webp 800w, /ishare-preview/assets/img/20260507-swedendata-sharing-thumbnail-website-09933a.webp 1600w" sizes="(max-width: 700px) 92vw, 400px" loading="lazy"></div>
+    <div class="card-body">
+<p class="card-date">7 mei 2026</p>      <h3 class="card-title"><a href="/ishare-preview/nl/2026/05/07/zweden-innovatie-opschalen-via-betrouwbare-open-data/">Zweden: innovatie opschalen via betrouwbare, open data</a></h3>
+      <p>Dit Scandinavische land is hard op weg om een wereldwijde koploper op digitaal gebied te worden. Ontdek hoe het land met behulp van open data en innovaties op het gebied…</p>
+    </div>
+  </li>
+  <li class="card is-link">
+    <div class="card-media"><img src="/ishare-preview/assets/img/20260505-dst-aligned-with-dssc-blueprint-thumbnail-website-1-3c57be.webp" alt="" width="1600" height="900" decoding="async" srcset="/ishare-preview/assets/img/20260505-dst-aligned-with-dssc-blueprint-thumbnail-website-1-3c57be-128.webp 128w, /ishare-preview/assets/img/20260505-dst-aligned-with-dssc-blueprint-thumbnail-website-1-3c57be-256.webp 256w, /ishare-preview/assets/img/20260505-dst-aligned-with-dssc-blueprint-thumbnail-website-1-3c57be-512.webp 512w, /ishare-preview/assets/img/20260505-dst-aligned-with-dssc-blueprint-thumbnail-website-1-3c57be-800.webp 800w, /ishare-preview/assets/img/20260505-dst-aligned-with-dssc-blueprint-thumbnail-website-1-3c57be.webp 1600w" sizes="(max-width: 700px) 92vw, 400px" loading="lazy"></div>
+    <div class="card-body">
+<p class="card-date">5 mei 2026</p>      <h3 class="card-title"><a href="/ishare-preview/nl/2026/05/05/ishare-data-space-template-in-lijn-met-dssc-blueprint-3-0/">iSHARE Data Space Template in lijn met DSSC Blueprint 3.0</a></h3>
+      <p>In overeenstemming met DSSC Blueprint 3.0 zet de iSHARE Data Space Template concepten om in een duidelijke, praktische aanpak voor het ontwerpen en opschalen van…</p>
+    </div>
+  </li>
+  <li class="card is-link">
+    <div class="card-media"><img src="/ishare-preview/assets/img/20260410-mexicodata-sharing-thumbnail-website-fec8f6.webp" alt="" width="1600" height="900" decoding="async" srcset="/ishare-preview/assets/img/20260410-mexicodata-sharing-thumbnail-website-fec8f6-128.webp 128w, /ishare-preview/assets/img/20260410-mexicodata-sharing-thumbnail-website-fec8f6-256.webp 256w, /ishare-preview/assets/img/20260410-mexicodata-sharing-thumbnail-website-fec8f6-512.webp 512w, /ishare-preview/assets/img/20260410-mexicodata-sharing-thumbnail-website-fec8f6-800.webp 800w, /ishare-preview/assets/img/20260410-mexicodata-sharing-thumbnail-website-fec8f6.webp 1600w" sizes="(max-width: 700px) 92vw, 400px" loading="lazy"></div>
+    <div class="card-body">
+<p class="card-date">10 april 2026</p>      <h3 class="card-title"><a href="/ishare-preview/nl/2026/04/10/het-nationale-data-ecosysteem-regelgeving-innovatie-en-het-delen-van-gegevens/">Het nationale data-ecosysteem: regelgeving, innovatie en het delen van gegevens</a></h3>
+      <p>Het Noord-Amerikaanse land is bezig zijn data-ecosysteem te transformeren – van privacy tot open data en fintech, met interoperabiliteit als volgende stap.</p>
+    </div>
+  </li>
+</ul>
+
+    </div></div>
+  </section>
+<section class="section layout-next">
+    <div class="wrap"><div class="plain"><div class="stack"><div class="next">
+  <h2 class="next-title">Volgende stap</h2>
+  <ul class="next-list">
+    <li class="next-item is-primary"><a href="/ishare-preview/nl/wat-is-ishare/"><span class="next-label">Wat is iSHARE?</span><span class="next-text">Nieuw hier? Het idee, met een uitgewerkt voorbeeld.</span><span class="next-arrow" aria-hidden="true">→</span></a></li>
+    <li class="next-item"><a href="/ishare-preview/nl/voor/"><span class="next-label">Vind uw rol</span><span class="next-text">Wat iSHARE voor uw organisatie betekent, en waar u begint.</span><span class="next-arrow" aria-hidden="true">→</span></a></li>
+    <li class="next-item"><a href="/ishare-preview/nl/media/nieuws/"><span class="next-label">Al het nieuws</span><span class="next-text">Berichten van iSHARE en de data spaces die het gebruiken.</span><span class="next-arrow" aria-hidden="true">→</span></a></li>
+  </ul>
+</div>
+</div></div></div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <span class="ishare-rainbow-bar" aria-hidden="true"></span>
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <img class="footer-logo" src="/ishare-preview/assets/brand/assets/logo/ishare-logo-vertical-white.svg" alt="iSHARE" width="140" height="140" decoding="async" loading="lazy">
+      <p>Het open trust framework zonder winstoogmerk voor gedelegeerde toegang tot data.</p>
+      <p class="footer-h">Contact</p>
+      <p><a href="mailto:info@ishare.eu">info@ishare.eu</a></p>
+      <p class="footer-h">Adres</p>
+      <address>Villapark 7<br>3051 BP Rotterdam<br>Nederland<br></address>
+      <ul class="social">
+<li><a href="https://www.linkedin.com/company/isharefoundation/" rel="noopener" target="_blank" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a></li><li><a href="https://www.youtube.com/channel/UCqkg3BorfgAjKISoOuNs25w" rel="noopener" target="_blank" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg></a></li><li><a href="https://github.com/iSHAREScheme" rel="noopener" target="_blank" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2 0-.4-.5-1.6.2-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.7 1.6.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg></a></li><li><a href="https://x.com/ishare_works" rel="noopener" target="_blank" aria-label="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.9 1.2h3.7l-8 9.2L24 22.8h-7.4l-5.8-7.6-6.6 7.6H.5L9 13 0 1.2h7.6l5.2 6.9 6.1-6.9zm-1.3 19.4h2L6.5 3.2H4.3l13.3 17.4z"/></svg></a></li>      </ul>
+    </div><nav class="footer-nav" aria-label="Footermenu">
+      <div class="footer-col">
+        <p class="footer-h"><a href="/ishare-preview/nl/wat-is-ishare/">Wat is iSHARE?</a></p>
+        <ul><li><a href="/ishare-preview/nl/over-ons/gedelegeerde-toegang/">Zo werkt gedelegeerde toegang</a></li><li><a href="/ishare-preview/nl/over-ons/framework/">Het Trust Framework</a></li><li><a href="/ishare-preview/nl/toepassingen/">Toepassingen</a></li><li><a href="/ishare-preview/nl/over-ons/standaarden/">iSHARE en andere standaarden</a></li><li><a href="/ishare-preview/nl/begrippen/">Begrippen</a></li></ul>
+      </div>
+      <div class="footer-col">
+        <p class="footer-h"><a href="/ishare-preview/nl/voor/">Vind uw rol</a></p>
+        <ul><li><a href="/ishare-preview/nl/voor/datarechthebbenden/">Organisaties die data delen</a></li><li><a href="/ishare-preview/nl/voor/data-spaces/">Data space-initiatieven</a></li><li><a href="/ishare-preview/nl/voor/dienstverleners/">Dienstverleners en softwareleveranciers</a></li><li><a href="/ishare-preview/nl/lidmaatschap/certified-party-dutch/">Issuers</a></li><li><a href="/ishare-preview/nl/voor/overheden/">Overheden</a></li><li><a href="/ishare-preview/nl/voor/ontwikkelaars/">Ontwikkelaars</a></li></ul>
+      </div>
+      <div class="footer-col">
+        <p class="footer-h"><a href="/ishare-preview/nl/lidmaatschap/">Deelnemen</a></p>
+        <ul><li><a href="/ishare-preview/nl/lidmaatschap/certified-party-dutch/">Certified Party-lidmaatschap</a></li><li><a href="/ishare-preview/nl/lidmaatschap/data-space-dutch/">Data Space-lidmaatschap</a></li><li><a href="/ishare-preview/nl/lidmaatschap/hub-dutch/">Hub-lidmaatschap</a></li><li><a href="/ishare-preview/nl/lidmaatschap/mission-partner-dutch/">Mission Partner-lidmaatschap</a></li></ul>
+      </div>
+      <div class="footer-col">
+        <p class="footer-h"><a href="/ishare-preview/nl/kennisbank/">Kennis</a></p>
+        <ul><li><a href="/ishare-preview/nl/kennisbank/cookbook-dutch/">Cookbook</a></li><li><a href="https://dev.ishare.eu/">Developer Portal<span class="ext" aria-hidden="true">↗</span><span class="sr"> (andere website)</span></a></li><li><a href="https://docs.ishare.eu/">Framework-documentatie<span class="ext" aria-hidden="true">↗</span><span class="sr"> (andere website)</span></a></li><li><a href="https://licenses.ishare.eu/">Licenties<span class="ext" aria-hidden="true">↗</span><span class="sr"> (andere website)</span></a></li><li><a href="/ishare-preview/nl/media/nieuws/">Nieuws</a></li><li><a href="/ishare-preview/nl/evenementen/">Evenementen</a></li><li><a href="/ishare-preview/nl/media/videos/">Video&#39;s</a></li></ul>
+      </div>
+      <div class="footer-col">
+        <p class="footer-h"><a href="/ishare-preview/nl/over-ons/">Over ons</a></p>
+        <ul><li><a href="/ishare-preview/nl/over-ons/foundation/">Onze stichting</a></li><li><a href="/ishare-preview/nl/over-ons/foundation/manifest/">Manifest</a></li><li><a href="/ishare-preview/nl/over-ons/careers/">Werken bij</a></li><li><a href="/ishare-preview/nl/pers/">Pers</a></li><li><a href="/ishare-preview/nl/contact/">Contact</a></li></ul>
+      </div>
+    </nav>
+  </div>
+  <div class="wrap footer-bottom">
+    <p class="footer-copy">©2026 iSHARE Foundation</p>
+    <ul><li><a href="/ishare-preview/nl/privacybeleid/">Privacybeleid</a></li><li><a href="/ishare-preview/nl/cookiesbeleid/">Cookiebeleid</a></li><li><a href="https://ishare.trust.site/" rel="noopener">ISO 27001 gecertificeerd<span class="ext" aria-hidden="true">↗</span><span class="sr"> (andere website)</span></a></li><li><a href="/ishare-preview/nl/colofon/">Colofon</a></li><li hidden data-cookie-settings><button type="button" class="cookie-btn">Cookie-instellingen</button></li></ul>
+    <div class="footer-eu">
+      <img src="/ishare-preview/assets/img/8b831cbb6a493605b34168e5b43710791f9363a6-300x120-df2685.webp" alt="Gefinancierd door de Europese Unie" width="150" height="60" srcset="/ishare-preview/assets/img/8b831cbb6a493605b34168e5b43710791f9363a6-300x120-df2685-128.webp 128w, /ishare-preview/assets/img/8b831cbb6a493605b34168e5b43710791f9363a6-300x120-df2685-256.webp 256w, /ishare-preview/assets/img/8b831cbb6a493605b34168e5b43710791f9363a6-300x120-df2685.webp 300w" sizes="150px" decoding="async" loading="lazy">
+    </div>
+  </div>
+</footer>
+
+<dialog class="search" id="site-search" aria-labelledby="site-search-title" data-search data-index="/ishare-preview/assets/search-nl.json"
+  data-text='{"count": "{n} resultaten", "error": "Zoeken is nu niet beschikbaar.", "hint": "Typ minstens twee letters.", "links": [{"href": "/nl/voor/", "label": "Vind uw rol"}, {"href": "/nl/wat-is-ishare/", "label": "Wat is iSHARE?"}, {"href": "/nl/ecosysteem/data-spaces/", "label": "Data spaces"}, {"href": "/nl/lidmaatschap/", "label": "Lidmaatschappen en tarieven"}, {"href": "/nl/contact/", "label": "Contact"}], "loading": "Laden\u2026", "news": "Nieuws", "none": "Geen resultaten. Probeer een ander woord.", "one": "1 resultaat", "suggest": "Of begin bij een van deze pagina\u0027s:"}'>
+  <div class="search-box">
+    <div class="search-head">
+      <h2 class="search-title" id="site-search-title">Zoeken op deze site</h2>
+      <button type="button" class="search-close" data-search-close><span aria-hidden="true">×</span><span class="sr">Sluiten</span></button>
+    </div>
+    <form class="search-form" role="search" data-search-form>
+      <label class="sr" for="site-search-input">Zoeken op deze site</label>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+      <input id="site-search-input" type="search" autocomplete="off" spellcheck="false" enterkeyhint="go" aria-describedby="site-search-status" aria-controls="site-search-results">
+    </form>
+    <p class="search-status" id="site-search-status" role="status">Typ minstens twee letters.</p>
+    <ul class="search-results" id="site-search-results" data-search-results></ul>
+  </div>
+</dialog>
+</body>
+</html>
