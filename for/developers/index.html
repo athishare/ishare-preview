@@ -244,9 +244,13 @@
 
 </div>      </div>
     </div>
-  </section>  <section class="section layout-stack">    <div class="wrap">
+  </section><nav class="wrap toc-chips" aria-labelledby="toc-title">
+    <p class="toc-chips-h" id="toc-title">On this page</p>
+    <ol><li><a href="#your-role-in-four-points">Your role in four points</a></li><li><a href="#where-everything-is">Where everything is</a></li><li><a href="#who-takes-part-in-a-request">Who takes part in a request</a></li><li><a href="#what-you-need-to-build-or-arrange">What you need to build or arrange</a></li><li><a href="#questions">Questions</a></li></ol>
+  </nav>
+  <section class="section layout-stack">    <div class="wrap">
       <div class="plain">
-      <div class="stack"><h2 class="h2">Your role in four points</h2>
+      <div class="stack"><h2 class="h2" id="your-role-in-four-points">Your role in four points</h2>
 
 <ul class="facts" id="facts" data-n="4">
   <li class="fact"><span class="fact-icon"><svg class="kit-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></span><p class="fact-label">What you get</p><p class="fact-text">Specifications, Developer Portal, test environment, open-source references, support desk.</p></li>
@@ -268,67 +272,99 @@
   </section>
   <section class="section layout-stack">    <div class="wrap">
       <div class="panel">
-      <div class="stack"><h2 class="h2">Two generations: tokens and credentials</h2>
+      <div class="stack"><h2 class="h2" id="where-everything-is">Where everything is</h2>
 
-<div class="prose"><p>iSHARE exists in two generations. Build for the one your <a class="term" href="/ishare-preview/glossary/#data-space" data-def="A group of organisations that agree on common rules and technology to share data for a shared purpose." title="A group of organisations that agree on common rules and technology to share data for a shared purpose.">data space</a> uses: DVU, DMI, BDI and DSGO all use iSHARE 2 today.</p></div>
-<div class="tabs" data-tabs id="tabs">
-  <div class="tab-list" role="tablist" aria-label="The two generations">
-<button type="button" role="tab" id="tab-ishare-2" aria-controls="ishare-2" aria-selected="true">iSHARE 2</button><button type="button" role="tab" id="tab-version-3" aria-controls="version-3" aria-selected="false">Version 3</button>  </div>
-  <h3 class="tab-acc"><button type="button" id="acc-ishare-2" aria-expanded="true" aria-controls="ishare-2" data-tab-acc>iSHARE 2</button></h3>
-  <div class="tab-panel" role="tabpanel" id="ishare-2" aria-labelledby="tab-ishare-2">
-    <div class="tab-cols"><div class="tab-side">
-    <div class="tab-head">
-      <h3 class="tab-title">iSHARE 2</h3>
-    </div>
-    </div>
-    <div class="stack"><div class="prose"><p>The delegation and its usage licence travel in OAuth tokens (OAuth is a widely used standard for passing a permission along with a request), and the <a class="term" href="/ishare-preview/glossary/#authorisation-registry" data-def="The record of who has been given which permission, under which licence, with the evidence to prove it." title="The record of who has been given which permission, under which licence, with the evidence to prove it.">Authorisation Registry</a> provides the delegation evidence.</p></div>
-</div></div>
-  </div>
-  <h3 class="tab-acc"><button type="button" id="acc-version-3" aria-expanded="false" aria-controls="version-3" data-tab-acc>Version 3</button></h3>
-  <div class="tab-panel" role="tabpanel" id="version-3" aria-labelledby="tab-version-3" data-hidden>
-    <div class="tab-cols"><div class="tab-side">
-    <div class="tab-head">
-      <h3 class="tab-title">Version 3</h3>
-    </div>
-    </div>
-    <div class="stack"><div class="prose"><p>The same delegation travels as a W3C <a class="term" href="/ishare-preview/glossary/#verifiable-credential" data-def="A digital certificate that anyone can check for authenticity without asking the issuer each time." title="A digital certificate that anyone can check for authenticity without asking the issuer each time.">Verifiable Credential</a>, a digital certificate that anyone can check without asking the <a class="term" href="/ishare-preview/glossary/#issuer" data-def="An organisation that hands out digital proofs, called credentials, which others can check." title="An organisation that hands out digital proofs, called credentials, which others can check.">issuer</a> each time. This is in line with the European Digital Identity ecosystem.</p></div>
-</div></div>
-  </div>
+<div class="audience">
+  <ul class="audience-list">
+    <li><a class="audience-card" href="https://dev.ishare.eu/"><span class="audience-label">Developer Portal<span class="ext" aria-hidden="true">↗</span><span class="sr"> (other website)</span></span><span class="audience-text">Getting started per role, endpoint definitions, OpenAPI descriptions, Postman collections, test certificates, test participants, credential schemas and the Conformance Test Tool.</span><span class="audience-cta">dev.ishare.eu <span aria-hidden="true">→</span></span></a></li>
+    <li><a class="audience-card" href="https://framework.ishare.eu/"><span class="audience-label">Trust Framework<span class="ext" aria-hidden="true">↗</span><span class="sr"> (other website)</span></span><span class="audience-text">The full specifications: functional, operational, legal and technical.</span><span class="audience-cta">framework.ishare.eu <span aria-hidden="true">→</span></span></a></li>
+    <li><a class="audience-card" href="mailto:info@ishare.eu?subject=Test%20environment%20account"><span class="audience-label">Test environment</span><span class="audience-text">A test Participant Registry (sat-mw.uat.isharetest.net), a test Authorisation Registry (ar.isharetest.net) and test parties. Free; not for live use.</span><span class="audience-cta">Ask for an account <span aria-hidden="true">→</span></span></a></li>
+    <li><a class="audience-card" href="https://licenses.ishare.eu/"><span class="audience-label">Licences<span class="ext" aria-hidden="true">↗</span><span class="sr"> (other website)</span></span><span class="audience-text">The catalogue of usage licences, also as one machine-readable JSON file.</span><span class="audience-cta">licenses.ishare.eu <span aria-hidden="true">→</span></span></a></li>
+    <li><a class="audience-card" href="https://schemas.ishare.eu/"><span class="audience-label">Schemas<span class="ext" aria-hidden="true">↗</span><span class="sr"> (other website)</span></span><span class="audience-text">Credential schemas and the licence vocabulary.</span><span class="audience-cta">schemas.ishare.eu <span aria-hidden="true">→</span></span></a></li>
+    <li><a class="audience-card" href="https://github.com/iSHAREScheme/"><span class="audience-label">GitHub<span class="ext" aria-hidden="true">↗</span><span class="sr"> (other website)</span></span><span class="audience-text">Open-source reference implementations.</span><span class="audience-cta">github.com <span aria-hidden="true">→</span></span></a></li>
+    <li><a class="audience-card" href="https://trustbok.ishare.eu/"><span class="audience-label">Trust Body of Knowledge<span class="ext" aria-hidden="true">↗</span><span class="sr"> (other website)</span></span><span class="audience-text">Answers to questions that come up during adoption, including how iSHARE roles map to IDSA and Dataspace Protocol roles.</span><span class="audience-cta">trustbok.ishare.eu <span aria-hidden="true">→</span></span></a></li>
+    <li><a class="audience-card" href="https://changes.ishare.eu/"><span class="audience-label">Change management<span class="ext" aria-hidden="true">↗</span><span class="sr"> (other website)</span></span><span class="audience-text">Propose a change to the framework, and follow how changes are decided.</span><span class="audience-cta">changes.ishare.eu <span aria-hidden="true">→</span></span></a></li>
+  </ul>
 </div>
-<div class="tlk" id="timeline" data-n="5" data-row data-draw>
-  <ol class="tlk-track" data-row-track tabindex="0" aria-label="Releases">
-    <li class="tlk-item">
-      <p class="tlk-date">30 October 2023</p>
-      <h3 class="tlk-title">2.0</h3>
+<div class="prose"><p>Test environment: the Foundation issues an account for the user interface on request: <a href="mailto:info@ishare.eu?subject=Test%20environment%20account">ask for a test account</a>. Already work with the Dataspace Protocol, DCP, eIDAS or digital wallets? Read <a href="/ishare-preview/about/standards/">iSHARE and other standards</a>.</p><p>Technical question? Ask the <a href="https://support.ishare.eu/support/tickets/new" rel="noopener" target="_blank">support desk<span class="ext" aria-hidden="true">↗</span><span class="sr"> (other website)</span></a>.</p></div>
+</div>
+      </div>
+    </div>
+  </section>
+  <section class="section layout-stack">    <div class="wrap">
+      <div class="plain">
+      <div class="stack"><h2 class="h2" id="who-takes-part-in-a-request">Who takes part in a request</h2>
+
+<div class="prose"><p>One organisation can combine several roles. The first three are adhering roles: ordinary participants. The registries and <a class="term" href="/ishare-preview/glossary/#identity-provider" data-def="A service that confirms who a person is when a person, rather than a system, asks for data." title="A service that confirms who a person is when a person, rather than a system, asks for data.">identity providers</a> are certified roles: they need certification, role-specific criteria beyond the Terms of Use every participant follows.</p></div>
+<div class="kc" id="carousel" data-n="7" data-row role="region" aria-roledescription="carousel" aria-label="Roles in a request">
+  <ul class="kc-track" data-row-track tabindex="0">
+    <li class="kc-card is-link">
+<span class="kc-icon"><svg class="kit-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4"/><path d="m10.8 12.2 8.7-8.7M16.5 6.5l2.5 2.5M14 9l2 2"/></svg></span>
+      <div class="kc-body">
+        <h3 class="kc-title"><a href="/ishare-preview/glossary/#data-rights-holder">Data rights holder</a></h3>
+<p class="kc-text">The organisation or person entitled to decide who may access the data, for what purpose and on what terms.</p><details class="disclosure dc-small dc-card">
+  <summary><span class="dc-more">More detail</span><span class="dc-less">Less detail</span></summary>
+  <div class="dc-body prose"><p>Entitled Party in the specifications.</p></div>
+</details>
+<span class="kc-cta" aria-hidden="true">In the glossary →</span>      </div>
     </li>
-    <li class="tlk-item">
-      <p class="tlk-date">7 March 2025</p>
-      <h3 class="tlk-title">2.1</h3>
+    <li class="kc-card is-link">
+<span class="kc-icon"><svg class="kit-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="8" rx="3"/><path d="M12 8V4.5M9.5 13h.01M14.5 13h.01M9.5 16.2h5M2.5 12.5v2.5M21.5 12.5v2.5"/><circle cx="12" cy="3.8" r=".9"/></svg></span>
+      <div class="kc-body">
+        <h3 class="kc-title"><a href="/ishare-preview/glossary/#service-consumer">Service Consumer</a></h3>
+<p class="kc-text">The party, or its system or AI agent, that asks for data or a service.</p><span class="kc-cta" aria-hidden="true">In the glossary →</span>      </div>
     </li>
-    <li class="tlk-item">
-      <p class="tlk-date">13 June 2025</p>
-      <h3 class="tlk-title">2.2</h3>
+    <li class="kc-card is-link">
+<span class="kc-icon"><svg class="kit-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5.5" rx="7" ry="2.5"/><path d="M5 5.5v13c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-13M5 12c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5"/></svg></span>
+      <div class="kc-body">
+        <h3 class="kc-title"><a href="/ishare-preview/glossary/#service-provider">Service Provider</a></h3>
+<p class="kc-text">The system that holds the data or offers the service, and answers requests after the checks shown below.</p><span class="kc-cta" aria-hidden="true">In the glossary →</span>      </div>
     </li>
-    <li class="tlk-item">
-      <p class="tlk-date">21 November 2025</p>
-      <h3 class="tlk-title">3.0</h3>
+    <li class="kc-card is-link">
+<span class="kc-icon"><svg class="kit-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8.5" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 5.2a3.5 3.5 0 0 1 0 6.6M18 14.3a6.5 6.5 0 0 1 3.5 5.7"/></svg></span>
+      <div class="kc-body">
+        <h3 class="kc-title"><a href="/ishare-preview/glossary/#participant-registry">Participant Registry</a></h3>
+<p class="kc-text">Admits participants and keeps the register anyone can check.</p><span class="kc-cta" aria-hidden="true">In the glossary →</span>      </div>
     </li>
-    <li class="tlk-item">
-      <p class="tlk-date">9 November 2026</p>
-      <h3 class="tlk-title">3.0.1, the current version</h3>
-<p class="tlk-text">The Developer Portal follows 3.0.1 and keeps the documentation for 2.2, 2.1.1, 2.1 and 2.0.1.</p><a class="link-arrow" href="https://framework.ishare.eu/releases/version-history" rel="noopener" target="_blank">Framework version history<span class="sr">: 3.0.1, the current version</span><span class="ext" aria-hidden="true">↗</span><span class="sr"> (other website)</span></a>    </li>
-  </ol>
+    <li class="kc-card is-link">
+<span class="kc-icon"><svg class="kit-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10.5" rx="2"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3M12 14.5v2.5"/></svg></span>
+      <div class="kc-body">
+        <h3 class="kc-title"><a href="/ishare-preview/glossary/#authorisation-registry">Authorisation Registry</a></h3>
+<p class="kc-text">Records what data rights holders delegate, with the licence, and provides the evidence.</p><span class="kc-cta" aria-hidden="true">In the glossary →</span>      </div>
+    </li>
+    <li class="kc-card is-link">
+<span class="kc-icon"><svg class="kit-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" rx="2"/><circle cx="9" cy="11" r="2.2"/><path d="M5.8 16a3.4 3.4 0 0 1 6.4 0M14.5 10h4M14.5 13.5h3"/></svg></span>
+      <div class="kc-body">
+        <h3 class="kc-title"><a href="/ishare-preview/glossary/#identity-provider">Identity Provider</a></h3>
+<p class="kc-text">Confirms who a person is, when a person rather than a system asks.</p><details class="disclosure dc-small dc-card">
+  <summary><span class="dc-more">More detail</span><span class="dc-less">Less detail</span></summary>
+  <div class="dc-body prose"><p>An Identity Broker connects a service provider to several identity providers.</p></div>
+</details>
+<span class="kc-cta" aria-hidden="true">In the glossary →</span>      </div>
+    </li>
+    <li class="kc-card is-link">
+<span class="kc-icon"><svg class="kit-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4.5 6v5.5c0 4.6 3.1 8.2 7.5 9.5 4.4-1.3 7.5-4.9 7.5-9.5V6z"/><path d="m8.8 12 2.2 2.2 4.2-4.4"/></svg></span>
+      <div class="kc-body">
+        <h3 class="kc-title"><a href="/ishare-preview/glossary/#scheme-owner">Scheme Owner</a></h3>
+<p class="kc-text">The iSHARE Foundation. It maintains the framework and admits Certified Parties.</p><span class="kc-cta" aria-hidden="true">In the glossary →</span>      </div>
+    </li>
+  </ul>
   <div class="row-nav">
-  <p class="row-status" data-row-status data-of="{i} of {n}" aria-live="polite">1 of 5</p>
+  <p class="row-status" data-row-status data-of="{i} of {n}" aria-live="polite">1 of 7</p>
   <span class="row-dots" data-row-dots aria-hidden="true"></span>
-  <button type="button" class="carousel-btn" data-row-prev aria-label="Previous: Releases" disabled>←</button>
-  <button type="button" class="carousel-btn" data-row-next aria-label="Next: Releases">→</button>
+  <button type="button" class="carousel-btn" data-row-prev aria-label="Previous: Roles in a request" disabled>←</button>
+  <button type="button" class="carousel-btn" data-row-next aria-label="Next: Roles in a request">→</button>
 </div>
 
 </div>
 
 
-<div class="prose"><p>The Developer Portal documents both. Whether one service can support both, the Foundation advises per case: <a href="https://support.ishare.eu/support/tickets/new" rel="noopener" target="_blank">ask the support desk<span class="ext" aria-hidden="true">↗</span><span class="sr"> (other website)</span></a> or <a href="/ishare-preview/contact/?topic=developer#contact-form">ask a question</a>.</p></div>
+<details class="disclosure">
+  <summary><span>Names on this site and in the specifications</span></summary>
+  <div class="dc-body prose"><p>The same role can have different names on this website and in the specifications. Use this table when you move between them.</p><table class="table-cards"><thead><tr><th scope="col">On this website</th><th scope="col">In the specifications</th></tr></thead><tbody><tr><th scope="row">Data rights holder</th><td data-label="In the specifications">Entitled Party. The framework's glossary adds that it may also be called Data Owner or Data Rights Holder.</td></tr><tr><th scope="row">Data provider, service provider</th><td data-label="In the specifications">Service Provider. The roles overview on the <a href="/ishare-preview/about/framework/">Trust Framework</a> page reads "Service / Data Provider".</td></tr><tr><th scope="row">Data consumer, service consumer</th><td data-label="In the specifications">Service Consumer. The same roles overview reads "Service / Data Consumer".</td></tr><tr><th scope="row">Data Space Authority</th><td data-label="In the specifications">Data Space Governance Body, the closest term in the specifications, which do not use "Authority".</td></tr><tr><th scope="row">Participant Registry</th><td data-label="In the specifications">Participant Registry. Older material, such as the i4Trust page, speaks of the "iSHARE Satellite" for the party that maintains the network of participants.</td></tr><tr><th scope="row">licence, Authorisation Registry</th><td data-label="In the specifications">license and Authorization Registry, the American spelling used on licenses.ishare.eu, in the Developer Portal and in the credential schemas.</td></tr></tbody></table></div>
+</details>
+
+
 <div class="explainer" id="request-flow" data-explainer data-n="5" data-steps="5" data-step-word="Step" aria-labelledby="request-flow-title">
   <div class="ex-head">
 <h2 class="h2 ex-title" id="request-flow-title">What a request looks like, step by step</h2><div class="prose ex-intro"><p>A service consumer asks a service provider for data on behalf of a data rights holder.</p></div>  </div>
@@ -395,82 +431,10 @@
     </div>
   </section>
   <section class="section layout-stack">    <div class="wrap">
-      <div class="plain">
-      <div class="stack"><h2 class="h2">Who takes part in a request</h2>
-
-<div class="prose"><p>One organisation can combine several roles. The first three are adhering roles: ordinary participants. The registries and <a class="term" href="/ishare-preview/glossary/#identity-provider" data-def="A service that confirms who a person is when a person, rather than a system, asks for data." title="A service that confirms who a person is when a person, rather than a system, asks for data.">identity providers</a> are certified roles: they need certification, role-specific criteria beyond the Terms of Use every participant follows.</p></div>
-<div class="kc" id="carousel" data-n="7" data-row role="region" aria-roledescription="carousel" aria-label="Roles in a request">
-  <ul class="kc-track" data-row-track tabindex="0">
-    <li class="kc-card is-link">
-<span class="kc-icon"><svg class="kit-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4"/><path d="m10.8 12.2 8.7-8.7M16.5 6.5l2.5 2.5M14 9l2 2"/></svg></span>
-      <div class="kc-body">
-        <h3 class="kc-title"><a href="/ishare-preview/glossary/#data-rights-holder">Data rights holder</a></h3>
-<p class="kc-text">The organisation or person entitled to decide who may access the data, for what purpose and on what terms.</p><details class="disclosure dc-small dc-card">
-  <summary><span class="dc-more">More detail</span><span class="dc-less">Less detail</span></summary>
-  <div class="dc-body prose"><p>Entitled Party in the specifications.</p></div>
-</details>
-<span class="kc-cta" aria-hidden="true">In the glossary →</span>      </div>
-    </li>
-    <li class="kc-card">
-<span class="kc-icon"><svg class="kit-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="8" rx="3"/><path d="M12 8V4.5M9.5 13h.01M14.5 13h.01M9.5 16.2h5M2.5 12.5v2.5M21.5 12.5v2.5"/><circle cx="12" cy="3.8" r=".9"/></svg></span>
-      <div class="kc-body">
-        <h3 class="kc-title">Service Consumer</h3>
-<p class="kc-text">The party, or its system or AI agent, that asks for data or a service.</p>      </div>
-    </li>
-    <li class="kc-card">
-<span class="kc-icon"><svg class="kit-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5.5" rx="7" ry="2.5"/><path d="M5 5.5v13c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-13M5 12c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5"/></svg></span>
-      <div class="kc-body">
-        <h3 class="kc-title">Service Provider</h3>
-<p class="kc-text">The system that holds the data or offers the service, and answers requests after the checks shown above.</p>      </div>
-    </li>
-    <li class="kc-card is-link">
-<span class="kc-icon"><svg class="kit-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8.5" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 5.2a3.5 3.5 0 0 1 0 6.6M18 14.3a6.5 6.5 0 0 1 3.5 5.7"/></svg></span>
-      <div class="kc-body">
-        <h3 class="kc-title"><a href="/ishare-preview/glossary/#participant-registry">Participant Registry</a></h3>
-<p class="kc-text">Admits participants and keeps the register anyone can check.</p><span class="kc-cta" aria-hidden="true">In the glossary →</span>      </div>
-    </li>
-    <li class="kc-card is-link">
-<span class="kc-icon"><svg class="kit-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10.5" rx="2"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3M12 14.5v2.5"/></svg></span>
-      <div class="kc-body">
-        <h3 class="kc-title"><a href="/ishare-preview/glossary/#authorisation-registry">Authorisation Registry</a></h3>
-<p class="kc-text">Records what data rights holders delegate, with the licence, and provides the evidence.</p><span class="kc-cta" aria-hidden="true">In the glossary →</span>      </div>
-    </li>
-    <li class="kc-card is-link">
-<span class="kc-icon"><svg class="kit-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" rx="2"/><circle cx="9" cy="11" r="2.2"/><path d="M5.8 16a3.4 3.4 0 0 1 6.4 0M14.5 10h4M14.5 13.5h3"/></svg></span>
-      <div class="kc-body">
-        <h3 class="kc-title"><a href="/ishare-preview/glossary/#identity-provider">Identity Provider</a></h3>
-<p class="kc-text">Confirms who a person is, when a person rather than a system asks.</p><details class="disclosure dc-small dc-card">
-  <summary><span class="dc-more">More detail</span><span class="dc-less">Less detail</span></summary>
-  <div class="dc-body prose"><p>An Identity Broker connects a service provider to several identity providers.</p></div>
-</details>
-<span class="kc-cta" aria-hidden="true">In the glossary →</span>      </div>
-    </li>
-    <li class="kc-card">
-<span class="kc-icon"><svg class="kit-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4.5 6v5.5c0 4.6 3.1 8.2 7.5 9.5 4.4-1.3 7.5-4.9 7.5-9.5V6z"/><path d="m8.8 12 2.2 2.2 4.2-4.4"/></svg></span>
-      <div class="kc-body">
-        <h3 class="kc-title">Scheme Owner</h3>
-<p class="kc-text">The iSHARE Foundation. It maintains the framework and admits Certified Parties.</p>      </div>
-    </li>
-  </ul>
-  <div class="row-nav">
-  <p class="row-status" data-row-status data-of="{i} of {n}" aria-live="polite">1 of 7</p>
-  <span class="row-dots" data-row-dots aria-hidden="true"></span>
-  <button type="button" class="carousel-btn" data-row-prev aria-label="Previous: Roles in a request" disabled>←</button>
-  <button type="button" class="carousel-btn" data-row-next aria-label="Next: Roles in a request">→</button>
-</div>
-
-</div>
-
-
-</div>
-      </div>
-    </div>
-  </section>
-  <section class="section layout-stack">    <div class="wrap">
       <div class="panel">
-      <div class="stack"><h2 class="h2">What you need to build or arrange</h2>
+      <div class="stack"><h2 class="h2" id="what-you-need-to-build-or-arrange">What you need to build or arrange</h2>
 
-<div class="tabs" data-tabs id="tabs-2">
+<div class="tabs" data-tabs id="tabs">
   <div class="tab-list" role="tablist" aria-label="What you need to build or arrange">
 <button type="button" role="tab" id="tab-every-participant" aria-controls="every-participant" aria-selected="true">Every participant</button><button type="button" role="tab" id="tab-answering-requests" aria-controls="answering-requests" aria-selected="false">Answering requests</button><button type="button" role="tab" id="tab-asking-for-data" aria-controls="asking-for-data" aria-selected="false">Asking for data</button><button type="button" role="tab" id="tab-people-logging-in" aria-controls="people-logging-in" aria-selected="false">People logging in</button>  </div>
   <h3 class="tab-acc"><button type="button" id="acc-every-participant" aria-expanded="true" aria-controls="every-participant" data-tab-acc>Every participant</button></h3>
@@ -526,85 +490,72 @@
 </div></div>
   </div>
 </div>
+<div class="prose"><p><strong>Two generations: tokens and credentials.</strong> Build for the one your <a class="term" href="/ishare-preview/glossary/#data-space" data-def="A group of organisations that agree on common rules and technology to share data for a shared purpose." title="A group of organisations that agree on common rules and technology to share data for a shared purpose.">data space</a> uses: DVU, DMI, BDI and DSGO all use iSHARE 2 today.</p></div>
+<div class="tabs" data-tabs id="tabs-2">
+  <div class="tab-list" role="tablist" aria-label="The two generations">
+<button type="button" role="tab" id="tab-ishare-2" aria-controls="ishare-2" aria-selected="true">iSHARE 2</button><button type="button" role="tab" id="tab-version-3" aria-controls="version-3" aria-selected="false">Version 3</button>  </div>
+  <h3 class="tab-acc"><button type="button" id="acc-ishare-2" aria-expanded="true" aria-controls="ishare-2" data-tab-acc>iSHARE 2</button></h3>
+  <div class="tab-panel" role="tabpanel" id="ishare-2" aria-labelledby="tab-ishare-2">
+    <div class="tab-cols"><div class="tab-side">
+    <div class="tab-head">
+      <h3 class="tab-title">iSHARE 2</h3>
+    </div>
+    </div>
+    <div class="stack"><div class="prose"><p>The delegation and its usage licence travel in OAuth tokens (OAuth is a widely used standard for passing a permission along with a request), and the <a class="term" href="/ishare-preview/glossary/#authorisation-registry" data-def="The record of who has been given which permission, under which licence, with the evidence to prove it." title="The record of who has been given which permission, under which licence, with the evidence to prove it.">Authorisation Registry</a> provides the delegation evidence.</p></div>
+</div></div>
+  </div>
+  <h3 class="tab-acc"><button type="button" id="acc-version-3" aria-expanded="false" aria-controls="version-3" data-tab-acc>Version 3</button></h3>
+  <div class="tab-panel" role="tabpanel" id="version-3" aria-labelledby="tab-version-3" data-hidden>
+    <div class="tab-cols"><div class="tab-side">
+    <div class="tab-head">
+      <h3 class="tab-title">Version 3</h3>
+    </div>
+    </div>
+    <div class="stack"><div class="prose"><p>The same delegation travels as a W3C <a class="term" href="/ishare-preview/glossary/#verifiable-credential" data-def="A digital certificate that anyone can check for authenticity without asking the issuer each time." title="A digital certificate that anyone can check for authenticity without asking the issuer each time.">Verifiable Credential</a>, a digital certificate that anyone can check without asking the <a class="term" href="/ishare-preview/glossary/#issuer" data-def="An organisation that hands out digital proofs, called credentials, which others can check." title="An organisation that hands out digital proofs, called credentials, which others can check.">issuer</a> each time. This is in line with the European Digital Identity ecosystem.</p></div>
+</div></div>
+  </div>
+</div>
+<div class="tlk" id="timeline" data-n="5" data-row data-draw>
+  <ol class="tlk-track" data-row-track tabindex="0" aria-label="Releases">
+    <li class="tlk-item">
+      <p class="tlk-date">30 October 2023</p>
+      <h3 class="tlk-title">2.0</h3>
+    </li>
+    <li class="tlk-item">
+      <p class="tlk-date">7 March 2025</p>
+      <h3 class="tlk-title">2.1</h3>
+    </li>
+    <li class="tlk-item">
+      <p class="tlk-date">13 June 2025</p>
+      <h3 class="tlk-title">2.2</h3>
+    </li>
+    <li class="tlk-item">
+      <p class="tlk-date">21 November 2025</p>
+      <h3 class="tlk-title">3.0</h3>
+    </li>
+    <li class="tlk-item">
+      <p class="tlk-date">9 November 2026</p>
+      <h3 class="tlk-title">3.0.1, the current version</h3>
+<p class="tlk-text">The Developer Portal follows 3.0.1 and keeps the documentation for 2.2, 2.1.1, 2.1 and 2.0.1.</p><a class="link-arrow" href="https://framework.ishare.eu/releases/version-history" rel="noopener" target="_blank">Framework version history<span class="sr">: 3.0.1, the current version</span><span class="ext" aria-hidden="true">↗</span><span class="sr"> (other website)</span></a>    </li>
+  </ol>
+  <div class="row-nav">
+  <p class="row-status" data-row-status data-of="{i} of {n}" aria-live="polite">1 of 5</p>
+  <span class="row-dots" data-row-dots aria-hidden="true"></span>
+  <button type="button" class="carousel-btn" data-row-prev aria-label="Previous: Releases" disabled>←</button>
+  <button type="button" class="carousel-btn" data-row-next aria-label="Next: Releases">→</button>
+</div>
+
+</div>
+
+
+<div class="prose"><p>The Developer Portal documents both. Whether one service can support both, the Foundation advises per case: <a href="https://support.ishare.eu/support/tickets/new" rel="noopener" target="_blank">ask the support desk<span class="ext" aria-hidden="true">↗</span><span class="sr"> (other website)</span></a> or <a href="/ishare-preview/contact/?topic=developer#contact-form">ask a question</a>.</p></div>
 </div>
       </div>
     </div>
   </section>
   <section class="section layout-stack">    <div class="wrap">
       <div class="plain">
-      <div class="stack"><h2 class="h2">Where everything is</h2>
-
-<ul class="cards cards-warm">
-  <li class="card is-link">
-    <div class="card-body">
-      <h3 class="card-title"><a href="https://dev.ishare.eu/" rel="noopener" target="_blank">Developer Portal<span class="ext" aria-hidden="true">↗</span><span class="sr"> (other website)</span></a></h3>
-<p>Getting started per role, endpoint definitions, OpenAPI descriptions, Postman collections, test certificates, test participants, credential schemas and the Conformance Test Tool.</p><span class="card-arrow" aria-hidden="true">→</span>    </div>
-  </li>
-  <li class="card is-link">
-    <div class="card-body">
-      <h3 class="card-title"><a href="https://framework.ishare.eu/" rel="noopener" target="_blank">Trust Framework<span class="ext" aria-hidden="true">↗</span><span class="sr"> (other website)</span></a></h3>
-<p>The full specifications: functional, operational, legal and technical.</p><span class="card-arrow" aria-hidden="true">→</span>    </div>
-  </li>
-  <li class="card is-link">
-    <div class="card-body">
-      <h3 class="card-title"><a href="mailto:info@ishare.eu?subject=Test%20environment%20account">Test environment</a></h3>
-<p>A test Participant Registry (sat-mw.uat.isharetest.net), a test Authorisation Registry (ar.isharetest.net) and test parties. Free; not for live use.</p><span class="card-arrow" aria-hidden="true">→</span>    </div>
-  </li>
-  <li class="card is-link">
-    <div class="card-body">
-      <h3 class="card-title"><a href="https://licenses.ishare.eu/" rel="noopener" target="_blank">Licences<span class="ext" aria-hidden="true">↗</span><span class="sr"> (other website)</span></a></h3>
-<p>The catalogue of usage licences, also as one machine-readable JSON file.</p><span class="card-arrow" aria-hidden="true">→</span>    </div>
-  </li>
-  <li class="card is-link">
-    <div class="card-body">
-      <h3 class="card-title"><a href="https://schemas.ishare.eu/" rel="noopener" target="_blank">Schemas<span class="ext" aria-hidden="true">↗</span><span class="sr"> (other website)</span></a></h3>
-<p>Credential schemas and the licence vocabulary.</p><span class="card-arrow" aria-hidden="true">→</span>    </div>
-  </li>
-  <li class="card is-link">
-    <div class="card-body">
-      <h3 class="card-title"><a href="https://github.com/iSHAREScheme/" rel="noopener" target="_blank">GitHub<span class="ext" aria-hidden="true">↗</span><span class="sr"> (other website)</span></a></h3>
-<p>Open-source reference implementations.</p><span class="card-arrow" aria-hidden="true">→</span>    </div>
-  </li>
-  <li class="card is-link">
-    <div class="card-body">
-      <h3 class="card-title"><a href="https://trustbok.ishare.eu/" rel="noopener" target="_blank">Trust Body of Knowledge<span class="ext" aria-hidden="true">↗</span><span class="sr"> (other website)</span></a></h3>
-<p>Answers to questions that come up during adoption, including how iSHARE roles map to IDSA and Dataspace Protocol roles.</p><span class="card-arrow" aria-hidden="true">→</span>    </div>
-  </li>
-  <li class="card is-link">
-    <div class="card-body">
-      <h3 class="card-title"><a href="https://support.ishare.eu/support/tickets/new" rel="noopener" target="_blank">Support desk<span class="ext" aria-hidden="true">↗</span><span class="sr"> (other website)</span></a></h3>
-<p>Ask the Foundation a technical question.</p><span class="card-arrow" aria-hidden="true">→</span>    </div>
-  </li>
-  <li class="card is-link">
-    <div class="card-body">
-      <h3 class="card-title"><a href="https://changes.ishare.eu/" rel="noopener" target="_blank">Change management<span class="ext" aria-hidden="true">↗</span><span class="sr"> (other website)</span></a></h3>
-<p>Propose a change to the framework, and follow how changes are decided.</p><span class="card-arrow" aria-hidden="true">→</span>    </div>
-  </li>
-</ul>
-
-<div class="prose"><p>Test environment: the Foundation issues an account for the user interface on request: <a href="mailto:info@ishare.eu?subject=Test%20environment%20account">ask for a test account</a>. Already work with the Dataspace Protocol, DCP, eIDAS or digital wallets? Read <a href="/ishare-preview/about/standards/">iSHARE and other standards</a>.</p></div>
-</div>
-      </div>
-    </div>
-  </section>
-  <section class="section layout-stack">    <div class="wrap">
-      <div class="panel">
-      <div class="stack"><h2 class="h2">Names you will meet</h2>
-
-<div class="prose"><p>The same role can have different names on this website and in the specifications. Use this table when you move between them.</p></div>
-<details class="disclosure">
-  <summary><span>Names on this site and in the specifications</span></summary>
-  <div class="dc-body prose"><table class="table-cards"><thead><tr><th scope="col">On this website</th><th scope="col">In the specifications</th></tr></thead><tbody><tr><th scope="row">Data rights holder</th><td data-label="In the specifications">Entitled Party. The framework's glossary adds that it may also be called Data Owner or Data Rights Holder.</td></tr><tr><th scope="row">Data provider, service provider</th><td data-label="In the specifications">Service Provider. The roles overview on the <a href="/ishare-preview/about/framework/">Trust Framework</a> page reads "Service / Data Provider".</td></tr><tr><th scope="row">Data consumer, service consumer</th><td data-label="In the specifications">Service Consumer. The same roles overview reads "Service / Data Consumer".</td></tr><tr><th scope="row">Data Space Authority</th><td data-label="In the specifications">Data Space Governance Body, the closest term in the specifications, which do not use "Authority".</td></tr><tr><th scope="row">Participant Registry</th><td data-label="In the specifications">Participant Registry. Older material, such as the i4Trust page, speaks of the "iSHARE Satellite" for the party that maintains the network of participants.</td></tr><tr><th scope="row">licence, Authorisation Registry</th><td data-label="In the specifications">license and Authorization Registry, the American spelling used on licenses.ishare.eu, in the Developer Portal and in the credential schemas.</td></tr></tbody></table></div>
-</details>
-
-
-</div>
-      </div>
-    </div>
-  </section>
-  <section class="section layout-stack">    <div class="wrap">
-      <div class="plain">
-      <div class="stack"><h2 class="h2">Questions</h2>
+      <div class="stack"><h2 class="h2" id="questions">Questions</h2>
 
 <div class="faq">
   <details><summary>Where is a sample request, with tokens and headers?</summary><div class="faq-a prose"><p>On the Developer Portal, not here. It has the OpenAPI descriptions, Postman collections and reference pages on authentication, authorisation rules and credential schemas. This page only gives the picture you need before you open them.</p></div></details>

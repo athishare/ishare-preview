@@ -244,9 +244,13 @@
 
 </div>      </div>
     </div>
-  </section>  <section class="section layout-stack">    <div class="wrap">
+  </section><nav class="wrap toc-chips" aria-labelledby="toc-title">
+    <p class="toc-chips-h" id="toc-title">Op deze pagina</p>
+    <ol><li><a href="#uw-rol-in-vier-punten">Uw rol in vier punten</a></li><li><a href="#waar-alles-staat">Waar alles staat</a></li><li><a href="#wie-er-meedoet-aan-een-verzoek">Wie er meedoet aan een verzoek</a></li><li><a href="#wat-u-moet-bouwen-of-regelen">Wat u moet bouwen of regelen</a></li><li><a href="#vragen">Vragen</a></li></ol>
+  </nav>
+  <section class="section layout-stack">    <div class="wrap">
       <div class="plain">
-      <div class="stack"><h2 class="h2">Uw rol in vier punten</h2>
+      <div class="stack"><h2 class="h2" id="uw-rol-in-vier-punten">Uw rol in vier punten</h2>
 
 <ul class="facts" id="facts" data-n="4">
   <li class="fact"><span class="fact-icon"><svg class="kit-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></span><p class="fact-label">Wat u krijgt</p><p class="fact-text">Specificaties, Developer Portal, testomgeving, open-source referenties, supportdesk.</p></li>
@@ -268,67 +272,99 @@
   </section>
   <section class="section layout-stack">    <div class="wrap">
       <div class="panel">
-      <div class="stack"><h2 class="h2">Twee generaties: tokens en credentials</h2>
+      <div class="stack"><h2 class="h2" id="waar-alles-staat">Waar alles staat</h2>
 
-<div class="prose"><p>iSHARE bestaat in twee generaties. Bouw voor de generatie die uw <a class="term" href="/ishare-preview/nl/begrippen/#data-space" data-def="Een groep organisaties die gezamenlijke regels en techniek afspreken om data te delen voor een gezamenlijk doel." title="Een groep organisaties die gezamenlijke regels en techniek afspreken om data te delen voor een gezamenlijk doel.">data space</a> gebruikt: DVU, DMI, BDI en DSGO gebruiken nu allemaal iSHARE 2.</p></div>
-<div class="tabs" data-tabs id="tabs">
-  <div class="tab-list" role="tablist" aria-label="De twee generaties">
-<button type="button" role="tab" id="tab-ishare-2" aria-controls="ishare-2" aria-selected="true">iSHARE 2</button><button type="button" role="tab" id="tab-versie-3" aria-controls="versie-3" aria-selected="false">Versie 3</button>  </div>
-  <h3 class="tab-acc"><button type="button" id="acc-ishare-2" aria-expanded="true" aria-controls="ishare-2" data-tab-acc>iSHARE 2</button></h3>
-  <div class="tab-panel" role="tabpanel" id="ishare-2" aria-labelledby="tab-ishare-2">
-    <div class="tab-cols"><div class="tab-side">
-    <div class="tab-head">
-      <h3 class="tab-title">iSHARE 2</h3>
-    </div>
-    </div>
-    <div class="stack"><div class="prose"><p>De delegatie en de bijbehorende gebruikslicentie reizen mee in OAuth-tokens (OAuth is een veelgebruikte standaard om een toestemming met een verzoek mee te sturen), en het <a class="term" href="/ishare-preview/nl/begrippen/#authorisation-registry" data-def="Het register van wie welke machtiging heeft gekregen, onder welke licentie, met het bewijs daarvan." title="Het register van wie welke machtiging heeft gekregen, onder welke licentie, met het bewijs daarvan.">Authorisation Registry</a> (het register van machtigingen) levert het bewijs van de delegatie.</p></div>
-</div></div>
-  </div>
-  <h3 class="tab-acc"><button type="button" id="acc-versie-3" aria-expanded="false" aria-controls="versie-3" data-tab-acc>Versie 3</button></h3>
-  <div class="tab-panel" role="tabpanel" id="versie-3" aria-labelledby="tab-versie-3" data-hidden>
-    <div class="tab-cols"><div class="tab-side">
-    <div class="tab-head">
-      <h3 class="tab-title">Versie 3</h3>
-    </div>
-    </div>
-    <div class="stack"><div class="prose"><p>Dezelfde delegatie reist mee als W3C <a class="term" href="/ishare-preview/nl/begrippen/#verifiable-credential" data-def="Een digitaal bewijs waarvan iedereen de echtheid kan controleren zonder telkens de issuer te raadplegen." title="Een digitaal bewijs waarvan iedereen de echtheid kan controleren zonder telkens de issuer te raadplegen.">Verifiable Credential</a>: een digitaal bewijs waarvan iedereen de echtheid kan controleren zonder telkens de uitgever (<a class="term" href="/ishare-preview/nl/begrippen/#issuer" data-def="Een organisatie die digitale bewijzen uitgeeft, credentials genoemd, die anderen kunnen controleren." title="Een organisatie die digitale bewijzen uitgeeft, credentials genoemd, die anderen kunnen controleren.">issuer</a>) te raadplegen. Dit sluit aan op het Europese ecosysteem voor digitale identiteit.</p></div>
-</div></div>
-  </div>
+<div class="audience">
+  <ul class="audience-list">
+    <li><a class="audience-card" href="https://dev.ishare.eu/"><span class="audience-label">Developer Portal<span class="ext" aria-hidden="true">↗</span><span class="sr"> (andere website)</span></span><span class="audience-text">Aan de slag per rol, endpointdefinities, OpenAPI-beschrijvingen, Postman-collecties, testcertificaten, testdeelnemers, credential-schema&#39;s en de Conformance Test Tool.</span><span class="audience-cta">dev.ishare.eu <span aria-hidden="true">→</span></span></a></li>
+    <li><a class="audience-card" href="https://framework.ishare.eu/"><span class="audience-label">Trust Framework<span class="ext" aria-hidden="true">↗</span><span class="sr"> (andere website)</span></span><span class="audience-text">De volledige specificaties: functioneel, operationeel, juridisch en technisch.</span><span class="audience-cta">framework.ishare.eu <span aria-hidden="true">→</span></span></a></li>
+    <li><a class="audience-card" href="mailto:info@ishare.eu?subject=Test%20environment%20account"><span class="audience-label">Testomgeving</span><span class="audience-text">Een test-Participant Registry (sat-mw.uat.isharetest.net), een test-Authorisation Registry (ar.isharetest.net) en testpartijen. Gratis; niet voor productiegebruik.</span><span class="audience-cta">Vraag een account aan <span aria-hidden="true">→</span></span></a></li>
+    <li><a class="audience-card" href="https://licenses.ishare.eu/"><span class="audience-label">Licenties<span class="ext" aria-hidden="true">↗</span><span class="sr"> (andere website)</span></span><span class="audience-text">De catalogus van gebruikslicenties, ook als één machineleesbaar JSON-bestand.</span><span class="audience-cta">licenses.ishare.eu <span aria-hidden="true">→</span></span></a></li>
+    <li><a class="audience-card" href="https://schemas.ishare.eu/"><span class="audience-label">Schema&#39;s<span class="ext" aria-hidden="true">↗</span><span class="sr"> (andere website)</span></span><span class="audience-text">Credential-schema&#39;s en de licentiewoordenlijst.</span><span class="audience-cta">schemas.ishare.eu <span aria-hidden="true">→</span></span></a></li>
+    <li><a class="audience-card" href="https://github.com/iSHAREScheme/"><span class="audience-label">GitHub<span class="ext" aria-hidden="true">↗</span><span class="sr"> (andere website)</span></span><span class="audience-text">Open-source referentie-implementaties.</span><span class="audience-cta">github.com <span aria-hidden="true">→</span></span></a></li>
+    <li><a class="audience-card" href="https://trustbok.ishare.eu/"><span class="audience-label">Trust Body of Knowledge<span class="ext" aria-hidden="true">↗</span><span class="sr"> (andere website)</span></span><span class="audience-text">Antwoorden op vragen die tijdens de invoering opkomen, waaronder hoe iSHARE-rollen zich verhouden tot de rollen van IDSA en het Dataspace Protocol.</span><span class="audience-cta">trustbok.ishare.eu <span aria-hidden="true">→</span></span></a></li>
+    <li><a class="audience-card" href="https://changes.ishare.eu/"><span class="audience-label">Wijzigingsbeheer<span class="ext" aria-hidden="true">↗</span><span class="sr"> (andere website)</span></span><span class="audience-text">Stel een wijziging van het framework voor, en volg hoe over wijzigingen wordt besloten.</span><span class="audience-cta">changes.ishare.eu <span aria-hidden="true">→</span></span></a></li>
+  </ul>
 </div>
-<div class="tlk" id="timeline" data-n="5" data-row data-draw>
-  <ol class="tlk-track" data-row-track tabindex="0" aria-label="Releases">
-    <li class="tlk-item">
-      <p class="tlk-date">30 oktober 2023</p>
-      <h3 class="tlk-title">2.0</h3>
+<div class="prose"><p>Testomgeving: de Foundation maakt op verzoek een account voor de gebruikersinterface aan: <a href="mailto:info@ishare.eu?subject=Test%20environment%20account">vraag een testaccount aan</a>. Werkt u al met het Dataspace Protocol, DCP, eIDAS of digitale wallets? Lees <a href="/ishare-preview/nl/over-ons/standaarden/">iSHARE en andere standaarden</a>.</p><p>Technische vraag? Stel die aan de <a href="https://support.ishare.eu/support/tickets/new" rel="noopener" target="_blank">supportdesk<span class="ext" aria-hidden="true">↗</span><span class="sr"> (andere website)</span></a>.</p></div>
+</div>
+      </div>
+    </div>
+  </section>
+  <section class="section layout-stack">    <div class="wrap">
+      <div class="plain">
+      <div class="stack"><h2 class="h2" id="wie-er-meedoet-aan-een-verzoek">Wie er meedoet aan een verzoek</h2>
+
+<div class="prose"><p>Eén organisatie kan meerdere rollen combineren. De eerste drie zijn deelnemende rollen (adhering roles): gewone deelnemers. De registers en <a class="term" href="/ishare-preview/nl/begrippen/#identity-provider" data-def="Een dienst die bevestigt wie een persoon is wanneer een persoon, en niet een systeem, om data vraagt." title="Een dienst die bevestigt wie een persoon is wanneer een persoon, en niet een systeem, om data vraagt.">identity providers</a> zijn gecertificeerde rollen: zij hebben certificering nodig, met rolspecifieke criteria bovenop de Terms of Use (gebruiksvoorwaarden) die elke deelnemer volgt.</p></div>
+<div class="kc" id="carousel" data-n="7" data-row role="region" aria-roledescription="carrousel" aria-label="Rollen in een verzoek">
+  <ul class="kc-track" data-row-track tabindex="0">
+    <li class="kc-card is-link">
+<span class="kc-icon"><svg class="kit-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4"/><path d="m10.8 12.2 8.7-8.7M16.5 6.5l2.5 2.5M14 9l2 2"/></svg></span>
+      <div class="kc-body">
+        <h3 class="kc-title"><a href="/ishare-preview/nl/begrippen/#data-rights-holder"><span class="hy">Datarechthebbende</span></a></h3>
+<p class="kc-text">De organisatie of persoon die mag bepalen wie de data mag gebruiken, voor welk doel en onder welke voorwaarden.</p><details class="disclosure dc-small dc-card">
+  <summary><span class="dc-more">Meer detail</span><span class="dc-less">Minder detail</span></summary>
+  <div class="dc-body prose"><p>Entitled Party in de specificaties.</p></div>
+</details>
+<span class="kc-cta" aria-hidden="true">In de begrippenlijst →</span>      </div>
     </li>
-    <li class="tlk-item">
-      <p class="tlk-date">7 maart 2025</p>
-      <h3 class="tlk-title">2.1</h3>
+    <li class="kc-card is-link">
+<span class="kc-icon"><svg class="kit-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="8" rx="3"/><path d="M12 8V4.5M9.5 13h.01M14.5 13h.01M9.5 16.2h5M2.5 12.5v2.5M21.5 12.5v2.5"/><circle cx="12" cy="3.8" r=".9"/></svg></span>
+      <div class="kc-body">
+        <h3 class="kc-title"><a href="/ishare-preview/nl/begrippen/#service-consumer">Service Consumer</a></h3>
+<p class="kc-text">De partij, of haar systeem of AI-agent, die om data of een dienst vraagt.</p><span class="kc-cta" aria-hidden="true">In de begrippenlijst →</span>      </div>
     </li>
-    <li class="tlk-item">
-      <p class="tlk-date">13 juni 2025</p>
-      <h3 class="tlk-title">2.2</h3>
+    <li class="kc-card is-link">
+<span class="kc-icon"><svg class="kit-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5.5" rx="7" ry="2.5"/><path d="M5 5.5v13c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-13M5 12c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5"/></svg></span>
+      <div class="kc-body">
+        <h3 class="kc-title"><a href="/ishare-preview/nl/begrippen/#service-provider">Service Provider</a></h3>
+<p class="kc-text">Het systeem dat de data bewaart of de dienst levert, en verzoeken beantwoordt na de controles die hieronder staan.</p><span class="kc-cta" aria-hidden="true">In de begrippenlijst →</span>      </div>
     </li>
-    <li class="tlk-item">
-      <p class="tlk-date">21 november 2025</p>
-      <h3 class="tlk-title">3.0</h3>
+    <li class="kc-card is-link">
+<span class="kc-icon"><svg class="kit-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8.5" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 5.2a3.5 3.5 0 0 1 0 6.6M18 14.3a6.5 6.5 0 0 1 3.5 5.7"/></svg></span>
+      <div class="kc-body">
+        <h3 class="kc-title"><a href="/ishare-preview/nl/begrippen/#participant-registry">Participant Registry</a></h3>
+<p class="kc-text">Laat deelnemers toe en houdt het register bij dat iedereen kan raadplegen.</p><span class="kc-cta" aria-hidden="true">In de begrippenlijst →</span>      </div>
     </li>
-    <li class="tlk-item">
-      <p class="tlk-date">9 november 2026</p>
-      <h3 class="tlk-title">3.0.1, de huidige versie</h3>
-<p class="tlk-text">Het Developer Portal volgt 3.0.1 en bewaart de documentatie voor 2.2, 2.1.1, 2.1 en 2.0.1.</p><a class="link-arrow" href="https://framework.ishare.eu/releases/version-history" rel="noopener" target="_blank">Versiegeschiedenis van het framework<span class="sr">: 3.0.1, de huidige versie</span><span class="ext" aria-hidden="true">↗</span><span class="sr"> (andere website)</span></a>    </li>
-  </ol>
+    <li class="kc-card is-link">
+<span class="kc-icon"><svg class="kit-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10.5" rx="2"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3M12 14.5v2.5"/></svg></span>
+      <div class="kc-body">
+        <h3 class="kc-title"><a href="/ishare-preview/nl/begrippen/#authorisation-registry">Authorisation Registry</a></h3>
+<p class="kc-text">Legt vast wat datarechthebbenden delegeren, met de licentie, en levert het bewijs.</p><span class="kc-cta" aria-hidden="true">In de begrippenlijst →</span>      </div>
+    </li>
+    <li class="kc-card is-link">
+<span class="kc-icon"><svg class="kit-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" rx="2"/><circle cx="9" cy="11" r="2.2"/><path d="M5.8 16a3.4 3.4 0 0 1 6.4 0M14.5 10h4M14.5 13.5h3"/></svg></span>
+      <div class="kc-body">
+        <h3 class="kc-title"><a href="/ishare-preview/nl/begrippen/#identity-provider">Identity Provider</a></h3>
+<p class="kc-text">Bevestigt wie een persoon is, als een persoon vraagt in plaats van een systeem.</p><details class="disclosure dc-small dc-card">
+  <summary><span class="dc-more">Meer detail</span><span class="dc-less">Minder detail</span></summary>
+  <div class="dc-body prose"><p>Een Identity Broker verbindt een service provider met meerdere identity providers.</p></div>
+</details>
+<span class="kc-cta" aria-hidden="true">In de begrippenlijst →</span>      </div>
+    </li>
+    <li class="kc-card is-link">
+<span class="kc-icon"><svg class="kit-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4.5 6v5.5c0 4.6 3.1 8.2 7.5 9.5 4.4-1.3 7.5-4.9 7.5-9.5V6z"/><path d="m8.8 12 2.2 2.2 4.2-4.4"/></svg></span>
+      <div class="kc-body">
+        <h3 class="kc-title"><a href="/ishare-preview/nl/begrippen/#scheme-owner">Scheme Owner</a></h3>
+<p class="kc-text">De iSHARE Foundation. Zij onderhoudt het framework en laat Certified Parties toe.</p><span class="kc-cta" aria-hidden="true">In de begrippenlijst →</span>      </div>
+    </li>
+  </ul>
   <div class="row-nav">
-  <p class="row-status" data-row-status data-of="{i} van {n}" aria-live="polite">1 van 5</p>
+  <p class="row-status" data-row-status data-of="{i} van {n}" aria-live="polite">1 van 7</p>
   <span class="row-dots" data-row-dots aria-hidden="true"></span>
-  <button type="button" class="carousel-btn" data-row-prev aria-label="Vorige: Releases" disabled>←</button>
-  <button type="button" class="carousel-btn" data-row-next aria-label="Volgende: Releases">→</button>
+  <button type="button" class="carousel-btn" data-row-prev aria-label="Vorige: Rollen in een verzoek" disabled>←</button>
+  <button type="button" class="carousel-btn" data-row-next aria-label="Volgende: Rollen in een verzoek">→</button>
 </div>
 
 </div>
 
 
-<div class="prose"><p>Het Developer Portal beschrijft beide. Of één dienst beide kan ondersteunen, daarover adviseert de Foundation per geval: <a href="https://support.ishare.eu/support/tickets/new" rel="noopener" target="_blank">vraag het de supportdesk<span class="ext" aria-hidden="true">↗</span><span class="sr"> (andere website)</span></a> of <a href="/ishare-preview/nl/contact/?topic=developer#contact-form">stel een vraag</a>.</p></div>
+<details class="disclosure">
+  <summary><span>Namen op deze site en in de specificaties</span></summary>
+  <div class="dc-body prose"><p>Dezelfde rol kan op deze website en in de specificaties een andere naam hebben. Gebruik deze tabel als u tussen beide wisselt.</p><table class="table-cards"><thead><tr><th scope="col">Op deze website</th><th scope="col">In de specificaties</th></tr></thead><tbody><tr><th scope="row">Datarechthebbende</th><td data-label="In de specificaties">Entitled Party. De woordenlijst van het framework vermeldt dat dit in sommige contexten ook Data Owner of Data Rights Holder heet.</td></tr><tr><th scope="row">Dataleverancier (data provider), service provider</th><td data-label="In de specificaties">Service Provider. Het rollenoverzicht op de pagina <a href="/ishare-preview/nl/over-ons/framework/">Trust Framework</a> noemt deze rol "Service / Data Provider".</td></tr><tr><th scope="row">Data consumer, service consumer</th><td data-label="In de specificaties">Service Consumer. Hetzelfde rollenoverzicht noemt deze rol "Service / Data Consumer".</td></tr><tr><th scope="row">Data Space Authority</th><td data-label="In de specificaties">Data Space Governance Body, de dichtstbijzijnde term in de specificaties, die het woord "Authority" niet gebruiken.</td></tr><tr><th scope="row">Participant Registry</th><td data-label="In de specificaties">Participant Registry. Ouder materiaal, zoals de i4Trust-pagina, spreekt van de "iSHARE Satellite" voor de partij die het netwerk van deelnemers bijhoudt.</td></tr><tr><th scope="row">licentie (licence), Authorisation Registry</th><td data-label="In de specificaties">license en Authorization Registry, de Amerikaanse spelling op licenses.ishare.eu, in het Developer Portal en in de credential-schema's.</td></tr></tbody></table></div>
+</details>
+
+
 <div class="explainer" id="verzoek-stappen" data-explainer data-n="5" data-steps="5" data-step-word="Stap" aria-labelledby="verzoek-stappen-title">
   <div class="ex-head">
 <h2 class="h2 ex-title" id="verzoek-stappen-title">Zo verloopt een verzoek, stap voor stap</h2><div class="prose ex-intro"><p>Een service consumer vraagt een service provider om data, namens een datarechthebbende.</p></div>  </div>
@@ -395,82 +431,10 @@
     </div>
   </section>
   <section class="section layout-stack">    <div class="wrap">
-      <div class="plain">
-      <div class="stack"><h2 class="h2">Wie er meedoet aan een verzoek</h2>
-
-<div class="prose"><p>Eén organisatie kan meerdere rollen combineren. De eerste drie zijn deelnemende rollen (adhering roles): gewone deelnemers. De registers en <a class="term" href="/ishare-preview/nl/begrippen/#identity-provider" data-def="Een dienst die bevestigt wie een persoon is wanneer een persoon, en niet een systeem, om data vraagt." title="Een dienst die bevestigt wie een persoon is wanneer een persoon, en niet een systeem, om data vraagt.">identity providers</a> zijn gecertificeerde rollen: zij hebben certificering nodig, met rolspecifieke criteria bovenop de Terms of Use (gebruiksvoorwaarden) die elke deelnemer volgt.</p></div>
-<div class="kc" id="carousel" data-n="7" data-row role="region" aria-roledescription="carrousel" aria-label="Rollen in een verzoek">
-  <ul class="kc-track" data-row-track tabindex="0">
-    <li class="kc-card is-link">
-<span class="kc-icon"><svg class="kit-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4"/><path d="m10.8 12.2 8.7-8.7M16.5 6.5l2.5 2.5M14 9l2 2"/></svg></span>
-      <div class="kc-body">
-        <h3 class="kc-title"><a href="/ishare-preview/nl/begrippen/#data-rights-holder"><span class="hy">Datarechthebbende</span></a></h3>
-<p class="kc-text">De organisatie of persoon die mag bepalen wie de data mag gebruiken, voor welk doel en onder welke voorwaarden.</p><details class="disclosure dc-small dc-card">
-  <summary><span class="dc-more">Meer detail</span><span class="dc-less">Minder detail</span></summary>
-  <div class="dc-body prose"><p>Entitled Party in de specificaties.</p></div>
-</details>
-<span class="kc-cta" aria-hidden="true">In de begrippenlijst →</span>      </div>
-    </li>
-    <li class="kc-card">
-<span class="kc-icon"><svg class="kit-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="8" rx="3"/><path d="M12 8V4.5M9.5 13h.01M14.5 13h.01M9.5 16.2h5M2.5 12.5v2.5M21.5 12.5v2.5"/><circle cx="12" cy="3.8" r=".9"/></svg></span>
-      <div class="kc-body">
-        <h3 class="kc-title">Service Consumer</h3>
-<p class="kc-text">De partij, of haar systeem of AI-agent, die om data of een dienst vraagt.</p>      </div>
-    </li>
-    <li class="kc-card">
-<span class="kc-icon"><svg class="kit-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5.5" rx="7" ry="2.5"/><path d="M5 5.5v13c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-13M5 12c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5"/></svg></span>
-      <div class="kc-body">
-        <h3 class="kc-title">Service Provider</h3>
-<p class="kc-text">Het systeem dat de data bewaart of de dienst levert, en verzoeken beantwoordt na de controles die hierboven staan.</p>      </div>
-    </li>
-    <li class="kc-card is-link">
-<span class="kc-icon"><svg class="kit-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8.5" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 5.2a3.5 3.5 0 0 1 0 6.6M18 14.3a6.5 6.5 0 0 1 3.5 5.7"/></svg></span>
-      <div class="kc-body">
-        <h3 class="kc-title"><a href="/ishare-preview/nl/begrippen/#participant-registry">Participant Registry</a></h3>
-<p class="kc-text">Laat deelnemers toe en houdt het register bij dat iedereen kan raadplegen.</p><span class="kc-cta" aria-hidden="true">In de begrippenlijst →</span>      </div>
-    </li>
-    <li class="kc-card is-link">
-<span class="kc-icon"><svg class="kit-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10.5" rx="2"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3M12 14.5v2.5"/></svg></span>
-      <div class="kc-body">
-        <h3 class="kc-title"><a href="/ishare-preview/nl/begrippen/#authorisation-registry">Authorisation Registry</a></h3>
-<p class="kc-text">Legt vast wat datarechthebbenden delegeren, met de licentie, en levert het bewijs.</p><span class="kc-cta" aria-hidden="true">In de begrippenlijst →</span>      </div>
-    </li>
-    <li class="kc-card is-link">
-<span class="kc-icon"><svg class="kit-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" rx="2"/><circle cx="9" cy="11" r="2.2"/><path d="M5.8 16a3.4 3.4 0 0 1 6.4 0M14.5 10h4M14.5 13.5h3"/></svg></span>
-      <div class="kc-body">
-        <h3 class="kc-title"><a href="/ishare-preview/nl/begrippen/#identity-provider">Identity Provider</a></h3>
-<p class="kc-text">Bevestigt wie een persoon is, als een persoon vraagt in plaats van een systeem.</p><details class="disclosure dc-small dc-card">
-  <summary><span class="dc-more">Meer detail</span><span class="dc-less">Minder detail</span></summary>
-  <div class="dc-body prose"><p>Een Identity Broker verbindt een service provider met meerdere identity providers.</p></div>
-</details>
-<span class="kc-cta" aria-hidden="true">In de begrippenlijst →</span>      </div>
-    </li>
-    <li class="kc-card">
-<span class="kc-icon"><svg class="kit-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4.5 6v5.5c0 4.6 3.1 8.2 7.5 9.5 4.4-1.3 7.5-4.9 7.5-9.5V6z"/><path d="m8.8 12 2.2 2.2 4.2-4.4"/></svg></span>
-      <div class="kc-body">
-        <h3 class="kc-title">Scheme Owner</h3>
-<p class="kc-text">De iSHARE Foundation. Zij onderhoudt het framework en laat Certified Parties toe.</p>      </div>
-    </li>
-  </ul>
-  <div class="row-nav">
-  <p class="row-status" data-row-status data-of="{i} van {n}" aria-live="polite">1 van 7</p>
-  <span class="row-dots" data-row-dots aria-hidden="true"></span>
-  <button type="button" class="carousel-btn" data-row-prev aria-label="Vorige: Rollen in een verzoek" disabled>←</button>
-  <button type="button" class="carousel-btn" data-row-next aria-label="Volgende: Rollen in een verzoek">→</button>
-</div>
-
-</div>
-
-
-</div>
-      </div>
-    </div>
-  </section>
-  <section class="section layout-stack">    <div class="wrap">
       <div class="panel">
-      <div class="stack"><h2 class="h2">Wat u moet bouwen of regelen</h2>
+      <div class="stack"><h2 class="h2" id="wat-u-moet-bouwen-of-regelen">Wat u moet bouwen of regelen</h2>
 
-<div class="tabs" data-tabs id="tabs-2">
+<div class="tabs" data-tabs id="tabs">
   <div class="tab-list" role="tablist" aria-label="Wat u moet bouwen of regelen">
 <button type="button" role="tab" id="tab-elke-deelnemer" aria-controls="elke-deelnemer" aria-selected="true">Elke deelnemer</button><button type="button" role="tab" id="tab-verzoeken-beantwoorden" aria-controls="verzoeken-beantwoorden" aria-selected="false">Verzoeken beantwoorden</button><button type="button" role="tab" id="tab-data-opvragen" aria-controls="data-opvragen" aria-selected="false">Data opvragen</button><button type="button" role="tab" id="tab-inloggen-door-mensen" aria-controls="inloggen-door-mensen" aria-selected="false">Inloggen door mensen</button>  </div>
   <h3 class="tab-acc"><button type="button" id="acc-elke-deelnemer" aria-expanded="true" aria-controls="elke-deelnemer" data-tab-acc>Elke deelnemer</button></h3>
@@ -526,85 +490,72 @@
 </div></div>
   </div>
 </div>
+<div class="prose"><p><strong>Twee generaties: tokens en credentials.</strong> Bouw voor de generatie die uw <a class="term" href="/ishare-preview/nl/begrippen/#data-space" data-def="Een groep organisaties die gezamenlijke regels en techniek afspreken om data te delen voor een gezamenlijk doel." title="Een groep organisaties die gezamenlijke regels en techniek afspreken om data te delen voor een gezamenlijk doel.">data space</a> gebruikt: DVU, DMI, BDI en DSGO gebruiken nu allemaal iSHARE 2.</p></div>
+<div class="tabs" data-tabs id="tabs-2">
+  <div class="tab-list" role="tablist" aria-label="De twee generaties">
+<button type="button" role="tab" id="tab-ishare-2" aria-controls="ishare-2" aria-selected="true">iSHARE 2</button><button type="button" role="tab" id="tab-versie-3" aria-controls="versie-3" aria-selected="false">Versie 3</button>  </div>
+  <h3 class="tab-acc"><button type="button" id="acc-ishare-2" aria-expanded="true" aria-controls="ishare-2" data-tab-acc>iSHARE 2</button></h3>
+  <div class="tab-panel" role="tabpanel" id="ishare-2" aria-labelledby="tab-ishare-2">
+    <div class="tab-cols"><div class="tab-side">
+    <div class="tab-head">
+      <h3 class="tab-title">iSHARE 2</h3>
+    </div>
+    </div>
+    <div class="stack"><div class="prose"><p>De delegatie en de bijbehorende gebruikslicentie reizen mee in OAuth-tokens (OAuth is een veelgebruikte standaard om een toestemming met een verzoek mee te sturen), en het <a class="term" href="/ishare-preview/nl/begrippen/#authorisation-registry" data-def="Het register van wie welke machtiging heeft gekregen, onder welke licentie, met het bewijs daarvan." title="Het register van wie welke machtiging heeft gekregen, onder welke licentie, met het bewijs daarvan.">Authorisation Registry</a> (het register van machtigingen) levert het bewijs van de delegatie.</p></div>
+</div></div>
+  </div>
+  <h3 class="tab-acc"><button type="button" id="acc-versie-3" aria-expanded="false" aria-controls="versie-3" data-tab-acc>Versie 3</button></h3>
+  <div class="tab-panel" role="tabpanel" id="versie-3" aria-labelledby="tab-versie-3" data-hidden>
+    <div class="tab-cols"><div class="tab-side">
+    <div class="tab-head">
+      <h3 class="tab-title">Versie 3</h3>
+    </div>
+    </div>
+    <div class="stack"><div class="prose"><p>Dezelfde delegatie reist mee als W3C <a class="term" href="/ishare-preview/nl/begrippen/#verifiable-credential" data-def="Een digitaal bewijs waarvan iedereen de echtheid kan controleren zonder telkens de issuer te raadplegen." title="Een digitaal bewijs waarvan iedereen de echtheid kan controleren zonder telkens de issuer te raadplegen.">Verifiable Credential</a>: een digitaal bewijs waarvan iedereen de echtheid kan controleren zonder telkens de uitgever (<a class="term" href="/ishare-preview/nl/begrippen/#issuer" data-def="Een organisatie die digitale bewijzen uitgeeft, credentials genoemd, die anderen kunnen controleren." title="Een organisatie die digitale bewijzen uitgeeft, credentials genoemd, die anderen kunnen controleren.">issuer</a>) te raadplegen. Dit sluit aan op het Europese ecosysteem voor digitale identiteit.</p></div>
+</div></div>
+  </div>
+</div>
+<div class="tlk" id="timeline" data-n="5" data-row data-draw>
+  <ol class="tlk-track" data-row-track tabindex="0" aria-label="Releases">
+    <li class="tlk-item">
+      <p class="tlk-date">30 oktober 2023</p>
+      <h3 class="tlk-title">2.0</h3>
+    </li>
+    <li class="tlk-item">
+      <p class="tlk-date">7 maart 2025</p>
+      <h3 class="tlk-title">2.1</h3>
+    </li>
+    <li class="tlk-item">
+      <p class="tlk-date">13 juni 2025</p>
+      <h3 class="tlk-title">2.2</h3>
+    </li>
+    <li class="tlk-item">
+      <p class="tlk-date">21 november 2025</p>
+      <h3 class="tlk-title">3.0</h3>
+    </li>
+    <li class="tlk-item">
+      <p class="tlk-date">9 november 2026</p>
+      <h3 class="tlk-title">3.0.1, de huidige versie</h3>
+<p class="tlk-text">Het Developer Portal volgt 3.0.1 en bewaart de documentatie voor 2.2, 2.1.1, 2.1 en 2.0.1.</p><a class="link-arrow" href="https://framework.ishare.eu/releases/version-history" rel="noopener" target="_blank">Versiegeschiedenis van het framework<span class="sr">: 3.0.1, de huidige versie</span><span class="ext" aria-hidden="true">↗</span><span class="sr"> (andere website)</span></a>    </li>
+  </ol>
+  <div class="row-nav">
+  <p class="row-status" data-row-status data-of="{i} van {n}" aria-live="polite">1 van 5</p>
+  <span class="row-dots" data-row-dots aria-hidden="true"></span>
+  <button type="button" class="carousel-btn" data-row-prev aria-label="Vorige: Releases" disabled>←</button>
+  <button type="button" class="carousel-btn" data-row-next aria-label="Volgende: Releases">→</button>
+</div>
+
+</div>
+
+
+<div class="prose"><p>Het Developer Portal beschrijft beide. Of één dienst beide kan ondersteunen, daarover adviseert de Foundation per geval: <a href="https://support.ishare.eu/support/tickets/new" rel="noopener" target="_blank">vraag het de supportdesk<span class="ext" aria-hidden="true">↗</span><span class="sr"> (andere website)</span></a> of <a href="/ishare-preview/nl/contact/?topic=developer#contact-form">stel een vraag</a>.</p></div>
 </div>
       </div>
     </div>
   </section>
   <section class="section layout-stack">    <div class="wrap">
       <div class="plain">
-      <div class="stack"><h2 class="h2">Waar alles staat</h2>
-
-<ul class="cards cards-warm">
-  <li class="card is-link">
-    <div class="card-body">
-      <h3 class="card-title"><a href="https://dev.ishare.eu/" rel="noopener" target="_blank">Developer Portal<span class="ext" aria-hidden="true">↗</span><span class="sr"> (andere website)</span></a></h3>
-<p>Aan de slag per rol, endpointdefinities, OpenAPI-beschrijvingen, Postman-collecties, testcertificaten, testdeelnemers, credential-schema&#39;s en de Conformance Test Tool.</p><span class="card-arrow" aria-hidden="true">→</span>    </div>
-  </li>
-  <li class="card is-link">
-    <div class="card-body">
-      <h3 class="card-title"><a href="https://framework.ishare.eu/" rel="noopener" target="_blank">Trust Framework<span class="ext" aria-hidden="true">↗</span><span class="sr"> (andere website)</span></a></h3>
-<p>De volledige specificaties: functioneel, operationeel, juridisch en technisch.</p><span class="card-arrow" aria-hidden="true">→</span>    </div>
-  </li>
-  <li class="card is-link">
-    <div class="card-body">
-      <h3 class="card-title"><a href="mailto:info@ishare.eu?subject=Test%20environment%20account">Testomgeving</a></h3>
-<p>Een test-Participant Registry (sat-mw.uat.isharetest.net), een test-Authorisation Registry (ar.isharetest.net) en testpartijen. Gratis; niet voor productiegebruik.</p><span class="card-arrow" aria-hidden="true">→</span>    </div>
-  </li>
-  <li class="card is-link">
-    <div class="card-body">
-      <h3 class="card-title"><a href="https://licenses.ishare.eu/" rel="noopener" target="_blank">Licenties<span class="ext" aria-hidden="true">↗</span><span class="sr"> (andere website)</span></a></h3>
-<p>De catalogus van gebruikslicenties, ook als één machineleesbaar JSON-bestand.</p><span class="card-arrow" aria-hidden="true">→</span>    </div>
-  </li>
-  <li class="card is-link">
-    <div class="card-body">
-      <h3 class="card-title"><a href="https://schemas.ishare.eu/" rel="noopener" target="_blank">Schema&#39;s<span class="ext" aria-hidden="true">↗</span><span class="sr"> (andere website)</span></a></h3>
-<p>Credential-schema&#39;s en de licentiewoordenlijst.</p><span class="card-arrow" aria-hidden="true">→</span>    </div>
-  </li>
-  <li class="card is-link">
-    <div class="card-body">
-      <h3 class="card-title"><a href="https://github.com/iSHAREScheme/" rel="noopener" target="_blank">GitHub<span class="ext" aria-hidden="true">↗</span><span class="sr"> (andere website)</span></a></h3>
-<p>Open-source referentie-implementaties.</p><span class="card-arrow" aria-hidden="true">→</span>    </div>
-  </li>
-  <li class="card is-link">
-    <div class="card-body">
-      <h3 class="card-title"><a href="https://trustbok.ishare.eu/" rel="noopener" target="_blank">Trust Body of Knowledge<span class="ext" aria-hidden="true">↗</span><span class="sr"> (andere website)</span></a></h3>
-<p>Antwoorden op vragen die tijdens de invoering opkomen, waaronder hoe iSHARE-rollen zich verhouden tot de rollen van IDSA en het Dataspace Protocol.</p><span class="card-arrow" aria-hidden="true">→</span>    </div>
-  </li>
-  <li class="card is-link">
-    <div class="card-body">
-      <h3 class="card-title"><a href="https://support.ishare.eu/support/tickets/new" rel="noopener" target="_blank">Supportdesk<span class="ext" aria-hidden="true">↗</span><span class="sr"> (andere website)</span></a></h3>
-<p>Stel de Foundation een technische vraag.</p><span class="card-arrow" aria-hidden="true">→</span>    </div>
-  </li>
-  <li class="card is-link">
-    <div class="card-body">
-      <h3 class="card-title"><a href="https://changes.ishare.eu/" rel="noopener" target="_blank"><span class="hy">Wijzigingsbeheer</span><span class="ext" aria-hidden="true">↗</span><span class="sr"> (andere website)</span></a></h3>
-<p>Stel een wijziging van het framework voor, en volg hoe over wijzigingen wordt besloten.</p><span class="card-arrow" aria-hidden="true">→</span>    </div>
-  </li>
-</ul>
-
-<div class="prose"><p>Testomgeving: de Foundation maakt op verzoek een account voor de gebruikersinterface aan: <a href="mailto:info@ishare.eu?subject=Test%20environment%20account">vraag een testaccount aan</a>. Werkt u al met het Dataspace Protocol, DCP, eIDAS of digitale wallets? Lees <a href="/ishare-preview/nl/over-ons/standaarden/">iSHARE en andere standaarden</a>.</p></div>
-</div>
-      </div>
-    </div>
-  </section>
-  <section class="section layout-stack">    <div class="wrap">
-      <div class="panel">
-      <div class="stack"><h2 class="h2">Namen die u tegenkomt</h2>
-
-<div class="prose"><p>Dezelfde rol kan op deze website en in de specificaties een andere naam hebben. Gebruik deze tabel als u tussen beide wisselt.</p></div>
-<details class="disclosure">
-  <summary><span>Namen op deze site en in de specificaties</span></summary>
-  <div class="dc-body prose"><table class="table-cards"><thead><tr><th scope="col">Op deze website</th><th scope="col">In de specificaties</th></tr></thead><tbody><tr><th scope="row">Datarechthebbende</th><td data-label="In de specificaties">Entitled Party. De woordenlijst van het framework vermeldt dat dit in sommige contexten ook Data Owner of Data Rights Holder heet.</td></tr><tr><th scope="row">Dataleverancier (data provider), service provider</th><td data-label="In de specificaties">Service Provider. Het rollenoverzicht op de pagina <a href="/ishare-preview/nl/over-ons/framework/">Trust Framework</a> noemt deze rol "Service / Data Provider".</td></tr><tr><th scope="row">Data consumer, service consumer</th><td data-label="In de specificaties">Service Consumer. Hetzelfde rollenoverzicht noemt deze rol "Service / Data Consumer".</td></tr><tr><th scope="row">Data Space Authority</th><td data-label="In de specificaties">Data Space Governance Body, de dichtstbijzijnde term in de specificaties, die het woord "Authority" niet gebruiken.</td></tr><tr><th scope="row">Participant Registry</th><td data-label="In de specificaties">Participant Registry. Ouder materiaal, zoals de i4Trust-pagina, spreekt van de "iSHARE Satellite" voor de partij die het netwerk van deelnemers bijhoudt.</td></tr><tr><th scope="row">licentie (licence), Authorisation Registry</th><td data-label="In de specificaties">license en Authorization Registry, de Amerikaanse spelling op licenses.ishare.eu, in het Developer Portal en in de credential-schema's.</td></tr></tbody></table></div>
-</details>
-
-
-</div>
-      </div>
-    </div>
-  </section>
-  <section class="section layout-stack">    <div class="wrap">
-      <div class="plain">
-      <div class="stack"><h2 class="h2">Vragen</h2>
+      <div class="stack"><h2 class="h2" id="vragen">Vragen</h2>
 
 <div class="faq">
   <details><summary>Waar vind ik een voorbeeldverzoek, met tokens en headers?</summary><div class="faq-a prose"><p>Op het Developer Portal, niet hier. Daar staan de OpenAPI-beschrijvingen, Postman-collecties en naslagpagina's over authenticatie, autorisatieregels en credential-schema's. Deze pagina geeft alleen het beeld dat u nodig hebt voordat u die opent.</p></div></details>
