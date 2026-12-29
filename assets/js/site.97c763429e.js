@@ -807,7 +807,8 @@
   });
 
   // ---- round 3, E4: news index. Without this script every post shows and there is no filter
-  // (blocks.css hides it). With it: twelve posts, "Show more" adds twelve; the topic buttons in the
+  // (blocks.css hides it). With it: ten posts (the wide first one and three full rows; twelve when a
+  // topic leaves that one out), "Show more" adds twelve; the topic buttons in the
   // hero (aria-pressed) show one category, "All" resets; the choice is kept in the URL hash
   // (#topic-trends) and the number shown is announced politely.
   document.querySelectorAll('[data-news]').forEach(function (box) {
@@ -821,6 +822,7 @@
     var count = filter ? filter.querySelector('[role=status]') : null;
     var topics = btns.map(function (b) { return b.getAttribute('data-topic'); });
     var topic = '', limit = step;
+    var start = function () { return !topic || (cards[0] && cards[0].getAttribute('data-topic') === topic) ? Number(box.getAttribute('data-first')) || step : step; };
     var render = function (announce) {
       var match = cards.filter(function (c) { return !topic || c.getAttribute('data-topic') === topic; });
       cards.forEach(function (c) { c.hidden = true; });
@@ -840,7 +842,7 @@
     btns.forEach(function (b) {
       b.addEventListener('click', function () {
         topic = b.getAttribute('data-topic');
-        limit = step;
+        limit = start();
         if (history.replaceState) history.replaceState(null, '', topic ? '#' + topic : location.pathname + location.search);
         render(true);
       });
@@ -857,9 +859,10 @@
     window.addEventListener('hashchange', function () {
       var h = decodeURIComponent(location.hash.slice(1));
       if (h && topics.indexOf(h) < 0) return;  // another anchor on the page
-      if (h !== topic) { topic = h; limit = step; render(true); }
+      if (h !== topic) { topic = h; limit = start(); render(true); }
     });
     topic = fromHash();
+    limit = start();
     render(!!topic);
   });
 
@@ -894,22 +897,28 @@
     });
   });
 
-  // In-page contents ("toc": true): open as a side list on wide screens, collapsed on small
-  // ones; the entry of the section being read is marked.
+  // In-page contents ("toc": true): the bar of chips under the header (fresh-page.css). The chip of
+  // the section being read is marked and, where the line scrolls sideways, brought into view.
   var toc = document.querySelector('[data-toc]');
   if (toc) {
-    var wide = window.matchMedia('(min-width: 1200px)');
-    var syncToc = function () { toc.open = wide.matches; };
-    syncToc();
-    wide.addEventListener('change', syncToc);
+    var tocRow = toc.querySelector('ol'), tocAt = -1;
+    var calm = window.matchMedia('(prefers-reduced-motion: reduce)');
     var tocLinks = Array.prototype.slice.call(toc.querySelectorAll('a'));
     var heads = tocLinks.map(function (a) { return document.getElementById(decodeURIComponent(a.hash.slice(1))); });
     var queued = false;
     var mark = function () {
       queued = false;
-      var line = header.offsetHeight + 120, at = -1;
+      var line = header.offsetHeight + toc.offsetHeight + 120, at = -1;
       heads.forEach(function (h, i) { if (h && h.getBoundingClientRect().top < line) at = i; });
+      // from the moment the bar is at its place under the header there is always one current chip
+      if (at < 0 && toc.getBoundingClientRect().top <= header.offsetHeight + 1) at = 0;
+      if (at === tocAt) return;
+      tocAt = at;
       tocLinks.forEach(function (a, i) { if (i === at) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+      if (tocRow && tocRow.scrollWidth > tocRow.clientWidth) {
+        var chip = at < 0 ? null : tocLinks[at].getBoundingClientRect(), row = tocRow.getBoundingClientRect();
+        tocRow.scrollTo({ left: chip ? tocRow.scrollLeft + chip.left - row.left - (row.width - chip.width) / 2 : 0, behavior: calm.matches ? 'auto' : 'smooth' });
+      }
     };
     window.addEventListener('scroll', function () { if (!queued) { queued = true; requestAnimationFrame(mark); } }, { passive: true });
     mark();
@@ -1773,6 +1782,104 @@
     all('[data-row]').forEach(function (el, i) { guard('row ' + i, function () { row(el); }); });
     all('[data-tabs]').forEach(function (el, i) { guard('tabs ' + i, function () { tabs(el); }); });
     guard('draw', initDraw);
+  }
+  if (doc.readyState === 'loading') doc.addEventListener('DOMContentLoaded', start); else start();
+})();
+
+;
+// iSHARE — moments.js: the steps path, the switch and the picker (templates/moments.html,
+// css/fresh-moments.css, tools/BLOCKS.md). The page is complete without this file. Nothing plays
+// by itself; the only movement answers a choice, or fills the path's line once on arrival.
+(function () {
+  'use strict';
+  var doc = document;
+  var mq = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
+  function reduced() { return !!(mq && mq.matches); }
+  function all(sel, el) { return Array.prototype.slice.call((el || doc).querySelectorAll(sel)); }
+  function guard(name, fn) { try { fn(); } catch (e) { if (window.console) console.warn('moments.js (' + name + '):', e); } }
+
+  // ---------------------------------------------------------------- steps path
+  // The line fills step by step as the steps enter the view. The text is never dimmed. What the
+  // visitor has already scrolled past counts as seen; printing or reduced motion fills it all.
+  function paths() {
+    var lists = all('[data-steppath]').filter(function (el) { return el.getBoundingClientRect().top > window.innerHeight * 0.75; });
+    if (!lists.length || reduced() || !('IntersectionObserver' in window)) return;
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        io.unobserve(e.target);
+        e.target.classList.add('is-on');
+      });
+    }, { rootMargin: '100000px 0px -25% 0px', threshold: 0 });
+    function full() {
+      io.disconnect();
+      lists.forEach(function (el) { el.classList.remove('is-filling'); });
+    }
+    lists.forEach(function (el) {
+      el.classList.add('is-filling');
+      Array.prototype.forEach.call(el.children, function (li) { io.observe(li); });
+    });
+    window.addEventListener('beforeprint', full);
+    if (mq && mq.addEventListener) mq.addEventListener('change', function () { if (reduced()) full(); });
+  }
+
+  // The radio buttons decide; show(i, old) puts the chosen part in view. A browser may restore an
+  // earlier choice after the page has loaded (back button), so the state is read again then.
+  function radios(root, parts, show) {
+    var inputs = all('input[type="radio"]', root);
+    var cur = 0;
+    parts.forEach(function (p, i) { if (!p.hasAttribute('data-hidden')) cur = i; });
+    function sync(user) {
+      var i = inputs.findIndex(function (r) { return r.checked; });
+      if (i < 0 || i === cur) return;
+      var old = cur;
+      cur = i;
+      show(i, old, user);
+    }
+    root.addEventListener('change', function () { sync(true); });
+    window.addEventListener('pageshow', function () { sync(false); });
+    sync(false);
+  }
+
+  // ---------------------------------------------------------------- switch
+  function initSwitch(root) {
+    var panels = all('.sw-panel', root), timer;
+    radios(root, panels, function (i, old, user) {
+      clearTimeout(timer);
+      panels.forEach(function (p, k) {
+        p.classList.remove('is-drawing', 'is-leaving');
+        p.toggleAttribute('data-hidden', k !== i);
+      });
+      if (!user || reduced()) return;
+      panels[i].classList.add('is-drawing');
+      panels[old].classList.add('is-leaving');
+      timer = setTimeout(function () {
+        panels[old].classList.remove('is-leaving');
+        timer = setTimeout(function () { panels[i].classList.remove('is-drawing'); }, 500);
+      }, 300);
+    });
+  }
+
+  // ---------------------------------------------------------------- picker
+  function initPicker(root) {
+    var cards = all('.pk-card', root), rows = all('.pk-row', root);
+    var say = root.querySelector('[data-picker-say]');
+    radios(root, cards, function (i, old, user) {
+      var top = rows[i].getBoundingClientRect().top;
+      root.classList.toggle('is-changed', user);
+      cards.forEach(function (c, k) { c.toggleAttribute('data-hidden', k !== i); });
+      if (!user) return;
+      // in one column the card above closes: the chosen row stays where the visitor touched it
+      var by = rows[i].getBoundingClientRect().top - top;
+      if (Math.abs(by) > 1) window.scrollBy({ top: by, behavior: 'instant' });
+      if (say) say.textContent = cards[i].getAttribute('data-say') || '';
+    });
+  }
+
+  function start() {
+    guard('path', paths);
+    all('[data-switch]').forEach(function (el, i) { guard('switch ' + i, function () { initSwitch(el); }); });
+    all('[data-picker]').forEach(function (el, i) { guard('picker ' + i, function () { initPicker(el); }); });
   }
   if (doc.readyState === 'loading') doc.addEventListener('DOMContentLoaded', start); else start();
 })();
